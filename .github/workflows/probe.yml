@@ -1,0 +1,28 @@
+name: Runner probe
+on:
+  workflow_dispatch:
+jobs:
+  ubuntu:
+    runs-on: ubuntu-latest
+    steps:
+      - run: uname -a && df -h /
+  mac14:
+    runs-on: macos-14
+    steps:
+      - run: sw_vers && xcodebuild -version && df -h /
+  mac15:
+    runs-on: macos-15
+    steps:
+      - run: sw_vers && xcodebuild -version && df -h /
+  mac26:
+    runs-on: macos-26
+    steps:
+      - run: sw_vers && xcodebuild -version && df -h /
+  xcode27:
+    runs-on: xcode-27
+    steps:
+      - run: sw_vers && xcodebuild -version && df -h /
+  apple:
+    runs-on: macos-15-xlarge
+    steps:
+      - run: sw_vers && df -h /
