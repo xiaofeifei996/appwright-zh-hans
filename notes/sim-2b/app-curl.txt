@@ -1,0 +1,3 @@
+http=200 bytes=102529 time=0.011828s
+fetched bytes == in-app IPA (102529 B, sha256 743780495879a469…)
+wrong path: http=404

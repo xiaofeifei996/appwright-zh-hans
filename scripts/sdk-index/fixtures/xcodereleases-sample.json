@@ -1,0 +1,422 @@
+{
+ "capturedAt": "2026-12-14",
+ "source": "https://xcodereleases.com/data.json",
+ "note": "first 12 rows of the real data, trimmed to the fields detect.py reads, plus one row with no download link and one with no iOS SDK",
+ "rows": [
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27C47",
+    "number": "27.3",
+    "release": {
+     "rc": 1
+    }
+   },
+   "date": {
+    "day": 7,
+    "month": 12,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24C60",
+      "number": "27.3",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.3_Release_Candidate/Xcode_27.3_Release_Candidate.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27C5035i",
+    "number": "27.3",
+    "release": {
+     "beta": 2
+    }
+   },
+   "date": {
+    "day": 16,
+    "month": 11,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24C5049b",
+      "number": "27.3",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.3_beta_2/Xcode_27.3_beta_2.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27C5020n",
+    "number": "27.3",
+    "release": {
+     "beta": 1
+    }
+   },
+   "date": {
+    "day": 3,
+    "month": 11,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24C5037e",
+      "number": "27.3",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.3_beta/Xcode_27.3_beta.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27B52",
+    "number": "27.2",
+    "release": {
+     "release": true
+    }
+   },
+   "date": {
+    "day": 29,
+    "month": 10,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24B118",
+      "number": "27.2",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.2/Xcode_27.2.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27B48",
+    "number": "27.2",
+    "release": {
+     "rc": 1
+    }
+   },
+   "date": {
+    "day": 19,
+    "month": 10,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24B113",
+      "number": "27.2",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.2_Release_Candidate/Xcode_27.2_Release_Candidate.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27A9275",
+    "number": "27.1",
+    "release": {
+     "release": true
+    }
+   },
+   "date": {
+    "day": 15,
+    "month": 10,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24A94232",
+      "number": "27.1",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.1/Xcode_27.1.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27B5038j",
+    "number": "27.2",
+    "release": {
+     "beta": 3
+    }
+   },
+   "date": {
+    "day": 14,
+    "month": 10,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24B5109a",
+      "number": "27.2",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.2_beta_3/Xcode_27.2_beta_3.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27A9275",
+    "number": "27.1",
+    "release": {
+     "rc": 1
+    }
+   },
+   "date": {
+    "day": 5,
+    "month": 10,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24A94232",
+      "number": "27.1",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.1_Release_Candidate/Xcode_27.1_Release_Candidate.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27B5028f",
+    "number": "27.2",
+    "release": {
+     "beta": 2
+    }
+   },
+   "date": {
+    "day": 28,
+    "month": 9,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24B5089g",
+      "number": "27.2",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.2_beta_2/Xcode_27.2_beta_2.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27A9269",
+    "number": "27.1",
+    "release": {
+     "beta": 1
+    }
+   },
+   "date": {
+    "day": 18,
+    "month": 9,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24A94403",
+      "number": "27.0",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.1_beta/Xcode_27.1_beta.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27B5019j",
+    "number": "27.2",
+    "release": {
+     "beta": 1
+    }
+   },
+   "date": {
+    "day": 16,
+    "month": 9,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24B5084k",
+      "number": "27.2",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.2_beta/Xcode_27.2_beta.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "27A266a",
+    "number": "27.0",
+    "release": {
+     "release": true
+    }
+   },
+   "date": {
+    "day": 14,
+    "month": 9,
+    "year": 2026
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "24A430",
+      "number": "27.0",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {
+    "download": {
+     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27/Xcode_27.xip"
+    }
+   }
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "9M214v",
+    "number": "9.0",
+    "release": {
+     "beta": 6
+    }
+   },
+   "date": {
+    "day": 21,
+    "month": 8,
+    "year": 2017
+   },
+   "sdks": {
+    "iOS": [
+     {
+      "build": "15A5361a",
+      "release": {
+       "release": true
+      }
+     }
+    ]
+   },
+   "links": {}
+  },
+  {
+   "name": "Xcode",
+   "version": {
+    "build": "6E23",
+    "number": "6.4",
+    "release": {
+     "beta": 3
+    }
+   },
+   "date": {
+    "day": 11,
+    "month": 5,
+    "year": 2015
+   },
+   "sdks": {},
+   "links": {}
+  }
+ ]
+}

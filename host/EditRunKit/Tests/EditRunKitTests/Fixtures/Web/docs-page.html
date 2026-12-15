@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>TideKit Guide — Documentation</title>
+<style>
+.c0 { margin: 0px 0px; padding: 0px; color: #000000; display: flex; }
+.c1 { margin: 1px 1px; padding: 1px; color: #2880e3; display: flex; }
+.c2 { margin: 2px 2px; padding: 2px; color: #5101c6; display: flex; }
+.c3 { margin: 3px 3px; padding: 3px; color: #7982a9; display: flex; }
+.c4 { margin: 4px 4px; padding: 4px; color: #a2038c; display: flex; }
+.c5 { margin: 5px 0px; padding: 5px; color: #ca846f; display: flex; }
+.c6 { margin: 6px 1px; padding: 6px; color: #f30552; display: flex; }
+.c7 { margin: 7px 2px; padding: 0px; color: #1b8636; display: flex; }
+.c8 { margin: 8px 3px; padding: 1px; color: #440719; display: flex; }
+.c9 { margin: 0px 4px; padding: 2px; color: #6c87fc; display: flex; }
+.c10 { margin: 1px 0px; padding: 3px; color: #9508df; display: flex; }
+.c11 { margin: 2px 1px; padding: 4px; color: #bd89c2; display: flex; }
+.c12 { margin: 3px 2px; padding: 5px; color: #e60aa5; display: flex; }
+.c13 { margin: 4px 3px; padding: 6px; color: #0e8b89; display: flex; }
+.c14 { margin: 5px 4px; padding: 0px; color: #370c6c; display: flex; }
+.c15 { margin: 6px 0px; padding: 1px; color: #5f8d4f; display: flex; }
+.c16 { margin: 7px 1px; padding: 2px; color: #880e32; display: flex; }
+.c17 { margin: 8px 2px; padding: 3px; color: #b08f15; display: flex; }
+.c18 { margin: 0px 3px; padding: 4px; color: #d90ff8; display: flex; }
+.c19 { margin: 1px 4px; padding: 5px; color: #0190dc; display: flex; }
+.c20 { margin: 2px 0px; padding: 6px; color: #2a11bf; display: flex; }
+.c21 { margin: 3px 1px; padding: 0px; color: #5292a2; display: flex; }
+.c22 { margin: 4px 2px; padding: 1px; color: #7b1385; display: flex; }
+.c23 { margin: 5px 3px; padding: 2px; color: #a39468; display: flex; }
+.c24 { margin: 6px 4px; padding: 3px; color: #cc154b; display: flex; }
+.c25 { margin: 7px 0px; padding: 4px; color: #f4962e; display: flex; }
+.c26 { margin: 8px 1px; padding: 5px; color: #1d1712; display: flex; }
+.c27 { margin: 0px 2px; padding: 6px; color: #4597f5; display: flex; }
+.c28 { margin: 1px 3px; padding: 0px; color: #6e18d8; display: flex; }
+.c29 { margin: 2px 4px; padding: 1px; color: #9699bb; display: flex; }
+.c30 { margin: 3px 0px; padding: 2px; color: #bf1a9e; display: flex; }
+.c31 { margin: 4px 1px; padding: 3px; color: #e79b81; display: flex; }
+.c32 { margin: 5px 2px; padding: 4px; color: #101c65; display: flex; }
+.c33 { margin: 6px 3px; padding: 5px; color: #389d48; display: flex; }
+.c34 { margin: 7px 4px; padding: 6px; color: #611e2b; display: flex; }
+.c35 { margin: 8px 0px; padding: 0px; color: #899f0e; display: flex; }
+.c36 { margin: 0px 1px; padding: 1px; color: #b21ff1; display: flex; }
+.c37 { margin: 1px 2px; padding: 2px; color: #daa0d4; display: flex; }
+.c38 { margin: 2px 3px; padding: 3px; color: #0321b8; display: flex; }
+.c39 { margin: 3px 4px; padding: 4px; color: #2ba29b; display: flex; }
+.c40 { margin: 4px 0px; padding: 5px; color: #54237e; display: flex; }
+.c41 { margin: 5px 1px; padding: 6px; color: #7ca461; display: flex; }
+.c42 { margin: 6px 2px; padding: 0px; color: #a52544; display: flex; }
+.c43 { margin: 7px 3px; padding: 1px; color: #cda627; display: flex; }
+.c44 { margin: 8px 4px; padding: 2px; color: #f6270a; display: flex; }
+.c45 { margin: 0px 0px; padding: 3px; color: #1ea7ee; display: flex; }
+.c46 { margin: 1px 1px; padding: 4px; color: #4728d1; display: flex; }
+.c47 { margin: 2px 2px; padding: 5px; color: #6fa9b4; display: flex; }
+.c48 { margin: 3px 3px; padding: 6px; color: #982a97; display: flex; }
+.c49 { margin: 4px 4px; padding: 0px; color: #c0ab7a; display: flex; }
+.c50 { margin: 5px 0px; padding: 1px; color: #e92c5d; display: flex; }
+.c51 { margin: 6px 1px; padding: 2px; color: #11ad41; display: flex; }
+.c52 { margin: 7px 2px; padding: 3px; color: #3a2e24; display: flex; }
+.c53 { margin: 8px 3px; padding: 4px; color: #62af07; display: flex; }
+.c54 { margin: 0px 4px; padding: 5px; color: #8b2fea; display: flex; }
+.c55 { margin: 1px 0px; padding: 6px; color: #b3b0cd; display: flex; }
+.c56 { margin: 2px 1px; padding: 0px; color: #dc31b0; display: flex; }
+.c57 { margin: 3px 2px; padding: 1px; color: #04b294; display: flex; }
+.c58 { margin: 4px 3px; padding: 2px; color: #2d3377; display: flex; }
+.c59 { margin: 5px 4px; padding: 3px; color: #55b45a; display: flex; }
+.c60 { margin: 6px 0px; padding: 4px; color: #7e353d; display: flex; }
+.c61 { margin: 7px 1px; padding: 5px; color: #a6b620; display: flex; }
+.c62 { margin: 8px 2px; padding: 6px; color: #cf3703; display: flex; }
+.c63 { margin: 0px 3px; padding: 0px; color: #f7b7e6; display: flex; }
+.c64 { margin: 1px 4px; padding: 1px; color: #2038ca; display: flex; }
+.c65 { margin: 2px 0px; padding: 2px; color: #48b9ad; display: flex; }
+.c66 { margin: 3px 1px; padding: 3px; color: #713a90; display: flex; }
+.c67 { margin: 4px 2px; padding: 4px; color: #99bb73; display: flex; }
+.c68 { margin: 5px 3px; padding: 5px; color: #c23c56; display: flex; }
+.c69 { margin: 6px 4px; padding: 6px; color: #eabd39; display: flex; }
+.c70 { margin: 7px 0px; padding: 0px; color: #133e1d; display: flex; }
+.c71 { margin: 8px 1px; padding: 1px; color: #3bbf00; display: flex; }
+.c72 { margin: 0px 2px; padding: 2px; color: #643fe3; display: flex; }
+.c73 { margin: 1px 3px; padding: 3px; color: #8cc0c6; display: flex; }
+.c74 { margin: 2px 4px; padding: 4px; color: #b541a9; display: flex; }
+.c75 { margin: 3px 0px; padding: 5px; color: #ddc28c; display: flex; }
+.c76 { margin: 4px 1px; padding: 6px; color: #064370; display: flex; }
+.c77 { margin: 5px 2px; padding: 0px; color: #2ec453; display: flex; }
+.c78 { margin: 6px 3px; padding: 1px; color: #574536; display: flex; }
+.c79 { margin: 7px 4px; padding: 2px; color: #7fc619; display: flex; }
+.c80 { margin: 8px 0px; padding: 3px; color: #a846fc; display: flex; }
+.c81 { margin: 0px 1px; padding: 4px; color: #d0c7df; display: flex; }
+.c82 { margin: 1px 2px; padding: 5px; color: #f948c2; display: flex; }
+.c83 { margin: 2px 3px; padding: 6px; color: #21c9a6; display: flex; }
+.c84 { margin: 3px 4px; padding: 0px; color: #4a4a89; display: flex; }
+.c85 { margin: 4px 0px; padding: 1px; color: #72cb6c; display: flex; }
+.c86 { margin: 5px 1px; padding: 2px; color: #9b4c4f; display: flex; }
+.c87 { margin: 6px 2px; padding: 3px; color: #c3cd32; display: flex; }
+.c88 { margin: 7px 3px; padding: 4px; color: #ec4e15; display: flex; }
+.c89 { margin: 8px 4px; padding: 5px; color: #14cef9; display: flex; }
+.c90 { margin: 0px 0px; padding: 6px; color: #3d4fdc; display: flex; }
+.c91 { margin: 1px 1px; padding: 0px; color: #65d0bf; display: flex; }
+.c92 { margin: 2px 2px; padding: 1px; color: #8e51a2; display: flex; }
+.c93 { margin: 3px 3px; padding: 2px; color: #b6d285; display: flex; }
+.c94 { margin: 4px 4px; padding: 3px; color: #df5368; display: flex; }
+.c95 { margin: 5px 0px; padding: 4px; color: #07d44c; display: flex; }
+.c96 { margin: 6px 1px; padding: 5px; color: #30552f; display: flex; }
+.c97 { margin: 7px 2px; padding: 6px; color: #58d612; display: flex; }
+.c98 { margin: 8px 3px; padding: 0px; color: #8156f5; display: flex; }
+.c99 { margin: 0px 4px; padding: 1px; color: #a9d7d8; display: flex; }
+.c100 { margin: 1px 0px; padding: 2px; color: #d258bb; display: flex; }
+.c101 { margin: 2px 1px; padding: 3px; color: #fad99e; display: flex; }
+.c102 { margin: 3px 2px; padding: 4px; color: #235a82; display: flex; }
+.c103 { margin: 4px 3px; padding: 5px; color: #4bdb65; display: flex; }
+.c104 { margin: 5px 4px; padding: 6px; color: #745c48; display: flex; }
+.c105 { margin: 6px 0px; padding: 0px; color: #9cdd2b; display: flex; }
+.c106 { margin: 7px 1px; padding: 1px; color: #c55e0e; display: flex; }
+.c107 { margin: 8px 2px; padding: 2px; color: #eddef1; display: flex; }
+.c108 { margin: 0px 3px; padding: 3px; color: #165fd5; display: flex; }
+.c109 { margin: 1px 4px; padding: 4px; color: #3ee0b8; display: flex; }
+.c110 { margin: 2px 0px; padding: 5px; color: #67619b; display: flex; }
+.c111 { margin: 3px 1px; padding: 6px; color: #8fe27e; display: flex; }
+.c112 { margin: 4px 2px; padding: 0px; color: #b86361; display: flex; }
+.c113 { margin: 5px 3px; padding: 1px; color: #e0e444; display: flex; }
+.c114 { margin: 6px 4px; padding: 2px; color: #096528; display: flex; }
+.c115 { margin: 7px 0px; padding: 3px; color: #31e60b; display: flex; }
+.c116 { margin: 8px 1px; padding: 4px; color: #5a66ee; display: flex; }
+.c117 { margin: 0px 2px; padding: 5px; color: #82e7d1; display: flex; }
+.c118 { margin: 1px 3px; padding: 6px; color: #ab68b4; display: flex; }
+.c119 { margin: 2px 4px; padding: 0px; color: #d3e997; display: flex; }
+.c120 { margin: 3px 0px; padding: 1px; color: #fc6a7a; display: flex; }
+.c121 { margin: 4px 1px; padding: 2px; color: #24eb5e; display: flex; }
+.c122 { margin: 5px 2px; padding: 3px; color: #4d6c41; display: flex; }
+.c123 { margin: 6px 3px; padding: 4px; color: #75ed24; display: flex; }
+.c124 { margin: 7px 4px; padding: 5px; color: #9e6e07; display: flex; }
+.c125 { margin: 8px 0px; padding: 6px; color: #c6eeea; display: flex; }
+.c126 { margin: 0px 1px; padding: 0px; color: #ef6fcd; display: flex; }
+.c127 { margin: 1px 2px; padding: 1px; color: #17f0b1; display: flex; }
+.c128 { margin: 2px 3px; padding: 2px; color: #407194; display: flex; }
+.c129 { margin: 3px 4px; padding: 3px; color: #68f277; display: flex; }
+.c130 { margin: 4px 0px; padding: 4px; color: #91735a; display: flex; }
+.c131 { margin: 5px 1px; padding: 5px; color: #b9f43d; display: flex; }
+.c132 { margin: 6px 2px; padding: 6px; color: #e27520; display: flex; }
+.c133 { margin: 7px 3px; padding: 0px; color: #0af604; display: flex; }
+.c134 { margin: 8px 4px; padding: 1px; color: #3376e7; display: flex; }
+.c135 { margin: 0px 0px; padding: 2px; color: #5bf7ca; display: flex; }
+.c136 { margin: 1px 1px; padding: 3px; color: #8478ad; display: flex; }
+.c137 { margin: 2px 2px; padding: 4px; color: #acf990; display: flex; }
+.c138 { margin: 3px 3px; padding: 5px; color: #d57a73; display: flex; }
+.c139 { margin: 4px 4px; padding: 6px; color: #fdfb56; display: flex; }
+.c140 { margin: 5px 0px; padding: 0px; color: #267c3a; display: flex; }
+.c141 { margin: 6px 1px; padding: 1px; color: #4efd1d; display: flex; }
+.c142 { margin: 7px 2px; padding: 2px; color: #777e00; display: flex; }
+.c143 { margin: 8px 3px; padding: 3px; color: #9ffee3; display: flex; }
+.c144 { margin: 0px 4px; padding: 4px; color: #c87fc6; display: flex; }
+.c145 { margin: 1px 0px; padding: 5px; color: #f100a9; display: flex; }
+.c146 { margin: 2px 1px; padding: 6px; color: #19818d; display: flex; }
+.c147 { margin: 3px 2px; padding: 0px; color: #420270; display: flex; }
+.c148 { margin: 4px 3px; padding: 1px; color: #6a8353; display: flex; }
+.c149 { margin: 5px 4px; padding: 2px; color: #930436; display: flex; }
+.c150 { margin: 6px 0px; padding: 3px; color: #bb8519; display: flex; }
+.c151 { margin: 7px 1px; padding: 4px; color: #e405fc; display: flex; }
+.c152 { margin: 8px 2px; padding: 5px; color: #0c86e0; display: flex; }
+.c153 { margin: 0px 3px; padding: 6px; color: #3507c3; display: flex; }
+.c154 { margin: 1px 4px; padding: 0px; color: #5d88a6; display: flex; }
+.c155 { margin: 2px 0px; padding: 1px; color: #860989; display: flex; }
+.c156 { margin: 3px 1px; padding: 2px; color: #ae8a6c; display: flex; }
+.c157 { margin: 4px 2px; padding: 3px; color: #d70b4f; display: flex; }
+.c158 { margin: 5px 3px; padding: 4px; color: #ff8c32; display: flex; }
+.c159 { margin: 6px 4px; padding: 5px; color: #280d16; display: flex; }
+.c160 { margin: 7px 0px; padding: 6px; color: #508df9; display: flex; }
+.c161 { margin: 8px 1px; padding: 0px; color: #790edc; display: flex; }
+.c162 { margin: 0px 2px; padding: 1px; color: #a18fbf; display: flex; }
+.c163 { margin: 1px 3px; padding: 2px; color: #ca10a2; display: flex; }
+.c164 { margin: 2px 4px; padding: 3px; color: #f29185; display: flex; }
+.c165 { margin: 3px 0px; padding: 4px; color: #1b1269; display: flex; }
+.c166 { margin: 4px 1px; padding: 5px; color: #43934c; display: flex; }
+.c167 { margin: 5px 2px; padding: 6px; color: #6c142f; display: flex; }
+.c168 { margin: 6px 3px; padding: 0px; color: #949512; display: flex; }
+.c169 { margin: 7px 4px; padding: 1px; color: #bd15f5; display: flex; }
+.c170 { margin: 8px 0px; padding: 2px; color: #e596d8; display: flex; }
+.c171 { margin: 0px 1px; padding: 3px; color: #0e17bc; display: flex; }
+.c172 { margin: 1px 2px; padding: 4px; color: #36989f; display: flex; }
+.c173 { margin: 2px 3px; padding: 5px; color: #5f1982; display: flex; }
+.c174 { margin: 3px 4px; padding: 6px; color: #879a65; display: flex; }
+.c175 { margin: 4px 0px; padding: 0px; color: #b01b48; display: flex; }
+.c176 { margin: 5px 1px; padding: 1px; color: #d89c2b; display: flex; }
+.c177 { margin: 6px 2px; padding: 2px; color: #011d0f; display: flex; }
+.c178 { margin: 7px 3px; padding: 3px; color: #299df2; display: flex; }
+.c179 { margin: 8px 4px; padding: 4px; color: #521ed5; display: flex; }
+.c180 { margin: 0px 0px; padding: 5px; color: #7a9fb8; display: flex; }
+.c181 { margin: 1px 1px; padding: 6px; color: #a3209b; display: flex; }
+.c182 { margin: 2px 2px; padding: 0px; color: #cba17e; display: flex; }
+.c183 { margin: 3px 3px; padding: 1px; color: #f42261; display: flex; }
+.c184 { margin: 4px 4px; padding: 2px; color: #1ca345; display: flex; }
+.c185 { margin: 5px 0px; padding: 3px; color: #452428; display: flex; }
+.c186 { margin: 6px 1px; padding: 4px; color: #6da50b; display: flex; }
+.c187 { margin: 7px 2px; padding: 5px; color: #9625ee; display: flex; }
+.c188 { margin: 8px 3px; padding: 6px; color: #bea6d1; display: flex; }
+.c189 { margin: 0px 4px; padding: 0px; color: #e727b4; display: flex; }
+.c190 { margin: 1px 0px; padding: 1px; color: #0fa898; display: flex; }
+.c191 { margin: 2px 1px; padding: 2px; color: #38297b; display: flex; }
+.c192 { margin: 3px 2px; padding: 3px; color: #60aa5e; display: flex; }
+.c193 { margin: 4px 3px; padding: 4px; color: #892b41; display: flex; }
+.c194 { margin: 5px 4px; padding: 5px; color: #b1ac24; display: flex; }
+.c195 { margin: 6px 0px; padding: 6px; color: #da2d07; display: flex; }
+.c196 { margin: 7px 1px; padding: 0px; color: #02adeb; display: flex; }
+.c197 { margin: 8px 2px; padding: 1px; color: #2b2ece; display: flex; }
+.c198 { margin: 0px 3px; padding: 2px; color: #53afb1; display: flex; }
+.c199 { margin: 1px 4px; padding: 3px; color: #7c3094; display: flex; }
+.c200 { margin: 2px 0px; padding: 4px; color: #a4b177; display: flex; }
+.c201 { margin: 3px 1px; padding: 5px; color: #cd325a; display: flex; }
+.c202 { margin: 4px 2px; padding: 6px; color: #f5b33d; display: flex; }
+.c203 { margin: 5px 3px; padding: 0px; color: #1e3421; display: flex; }
+.c204 { margin: 6px 4px; padding: 1px; color: #46b504; display: flex; }
+.c205 { margin: 7px 0px; padding: 2px; color: #6f35e7; display: flex; }
+.c206 { margin: 8px 1px; padding: 3px; color: #97b6ca; display: flex; }
+.c207 { margin: 0px 2px; padding: 4px; color: #c037ad; display: flex; }
+.c208 { margin: 1px 3px; padding: 5px; color: #e8b890; display: flex; }
+.c209 { margin: 2px 4px; padding: 6px; color: #113974; display: flex; }
+.c210 { margin: 3px 0px; padding: 0px; color: #39ba57; display: flex; }
+.c211 { margin: 4px 1px; padding: 1px; color: #623b3a; display: flex; }
+.c212 { margin: 5px 2px; padding: 2px; color: #8abc1d; display: flex; }
+.c213 { margin: 6px 3px; padding: 3px; color: #b33d00; display: flex; }
+.c214 { margin: 7px 4px; padding: 4px; color: #dbbde3; display: flex; }
+.c215 { margin: 8px 0px; padding: 5px; color: #043ec7; display: flex; }
+.c216 { margin: 0px 1px; padding: 6px; color: #2cbfaa; display: flex; }
+.c217 { margin: 1px 2px; padding: 0px; color: #55408d; display: flex; }
+.c218 { margin: 2px 3px; padding: 1px; color: #7dc170; display: flex; }
+.c219 { margin: 3px 4px; padding: 2px; color: #a64253; display: flex; }
+.c220 { margin: 4px 0px; padding: 3px; color: #cec336; display: flex; }
+.c221 { margin: 5px 1px; padding: 4px; color: #f74419; display: flex; }
+.c222 { margin: 6px 2px; padding: 5px; color: #1fc4fd; display: flex; }
+.c223 { margin: 7px 3px; padding: 6px; color: #4845e0; display: flex; }
+.c224 { margin: 8px 4px; padding: 0px; color: #70c6c3; display: flex; }
+.c225 { margin: 0px 0px; padding: 1px; color: #9947a6; display: flex; }
+.c226 { margin: 1px 1px; padding: 2px; color: #c1c889; display: flex; }
+.c227 { margin: 2px 2px; padding: 3px; color: #ea496c; display: flex; }
+.c228 { margin: 3px 3px; padding: 4px; color: #12ca50; display: flex; }
+.c229 { margin: 4px 4px; padding: 5px; color: #3b4b33; display: flex; }
+.c230 { margin: 5px 0px; padding: 6px; color: #63cc16; display: flex; }
+.c231 { margin: 6px 1px; padding: 0px; color: #8c4cf9; display: flex; }
+.c232 { margin: 7px 2px; padding: 1px; color: #b4cddc; display: flex; }
+.c233 { margin: 8px 3px; padding: 2px; color: #dd4ebf; display: flex; }
+.c234 { margin: 0px 4px; padding: 3px; color: #05cfa3; display: flex; }
+.c235 { margin: 1px 0px; padding: 4px; color: #2e5086; display: flex; }
+.c236 { margin: 2px 1px; padding: 5px; color: #56d169; display: flex; }
+.c237 { margin: 3px 2px; padding: 6px; color: #7f524c; display: flex; }
+.c238 { margin: 4px 3px; padding: 0px; color: #a7d32f; display: flex; }
+.c239 { margin: 5px 4px; padding: 1px; color: #d05412; display: flex; }
+.c240 { margin: 6px 0px; padding: 2px; color: #f8d4f5; display: flex; }
+.c241 { margin: 7px 1px; padding: 3px; color: #2155d9; display: flex; }
+.c242 { margin: 8px 2px; padding: 4px; color: #49d6bc; display: flex; }
+.c243 { margin: 0px 3px; padding: 5px; color: #72579f; display: flex; }
+.c244 { margin: 1px 4px; padding: 6px; color: #9ad882; display: flex; }
+.c245 { margin: 2px 0px; padding: 0px; color: #c35965; display: flex; }
+.c246 { margin: 3px 1px; padding: 1px; color: #ebda48; display: flex; }
+.c247 { margin: 4px 2px; padding: 2px; color: #145b2c; display: flex; }
+.c248 { margin: 5px 3px; padding: 3px; color: #3cdc0f; display: flex; }
+.c249 { margin: 6px 4px; padding: 4px; color: #655cf2; display: flex; }
+.c250 { margin: 7px 0px; padding: 5px; color: #8dddd5; display: flex; }
+.c251 { margin: 8px 1px; padding: 6px; color: #b65eb8; display: flex; }
+.c252 { margin: 0px 2px; padding: 0px; color: #dedf9b; display: flex; }
+.c253 { margin: 1px 3px; padding: 1px; color: #07607f; display: flex; }
+.c254 { margin: 2px 4px; padding: 2px; color: #2fe162; display: flex; }
+.c255 { margin: 3px 0px; padding: 3px; color: #586245; display: flex; }
+.c256 { margin: 4px 1px; padding: 4px; color: #80e328; display: flex; }
+.c257 { margin: 5px 2px; padding: 5px; color: #a9640b; display: flex; }
+.c258 { margin: 6px 3px; padding: 6px; color: #d1e4ee; display: flex; }
+.c259 { margin: 7px 4px; padding: 0px; color: #fa65d1; display: flex; }
+.c260 { margin: 8px 0px; padding: 1px; color: #22e6b5; display: flex; }
+.c261 { margin: 0px 1px; padding: 2px; color: #4b6798; display: flex; }
+.c262 { margin: 1px 2px; padding: 3px; color: #73e87b; display: flex; }
+.c263 { margin: 2px 3px; padding: 4px; color: #9c695e; display: flex; }
+.c264 { margin: 3px 4px; padding: 5px; color: #c4ea41; display: flex; }
+.c265 { margin: 4px 0px; padding: 6px; color: #ed6b24; display: flex; }
+.c266 { margin: 5px 1px; padding: 0px; color: #15ec08; display: flex; }
+.c267 { margin: 6px 2px; padding: 1px; color: #3e6ceb; display: flex; }
+.c268 { margin: 7px 3px; padding: 2px; color: #66edce; display: flex; }
+.c269 { margin: 8px 4px; padding: 3px; color: #8f6eb1; display: flex; }
+.c270 { margin: 0px 0px; padding: 4px; color: #b7ef94; display: flex; }
+.c271 { margin: 1px 1px; padding: 5px; color: #e07077; display: flex; }
+.c272 { margin: 2px 2px; padding: 6px; color: #08f15b; display: flex; }
+.c273 { margin: 3px 3px; padding: 0px; color: #31723e; display: flex; }
+.c274 { margin: 4px 4px; padding: 1px; color: #59f321; display: flex; }
+.c275 { margin: 5px 0px; padding: 2px; color: #827404; display: flex; }
+.c276 { margin: 6px 1px; padding: 3px; color: #aaf4e7; display: flex; }
+.c277 { margin: 7px 2px; padding: 4px; color: #d375ca; display: flex; }
+.c278 { margin: 8px 3px; padding: 5px; color: #fbf6ad; display: flex; }
+.c279 { margin: 0px 4px; padding: 6px; color: #247791; display: flex; }
+.c280 { margin: 1px 0px; padding: 0px; color: #4cf874; display: flex; }
+.c281 { margin: 2px 1px; padding: 1px; color: #757957; display: flex; }
+.c282 { margin: 3px 2px; padding: 2px; color: #9dfa3a; display: flex; }
+.c283 { margin: 4px 3px; padding: 3px; color: #c67b1d; display: flex; }
+.c284 { margin: 5px 4px; padding: 4px; color: #eefc00; display: flex; }
+.c285 { margin: 6px 0px; padding: 5px; color: #177ce4; display: flex; }
+.c286 { margin: 7px 1px; padding: 6px; color: #3ffdc7; display: flex; }
+.c287 { margin: 8px 2px; padding: 0px; color: #687eaa; display: flex; }
+.c288 { margin: 0px 3px; padding: 1px; color: #90ff8d; display: flex; }
+.c289 { margin: 1px 4px; padding: 2px; color: #b98070; display: flex; }
+.c290 { margin: 2px 0px; padding: 3px; color: #e20153; display: flex; }
+.c291 { margin: 3px 1px; padding: 4px; color: #0a8237; display: flex; }
+.c292 { margin: 4px 2px; padding: 5px; color: #33031a; display: flex; }
+.c293 { margin: 5px 3px; padding: 6px; color: #5b83fd; display: flex; }
+.c294 { margin: 6px 4px; padding: 0px; color: #8404e0; display: flex; }
+.c295 { margin: 7px 0px; padding: 1px; color: #ac85c3; display: flex; }
+.c296 { margin: 8px 1px; padding: 2px; color: #d506a6; display: flex; }
+.c297 { margin: 0px 2px; padding: 3px; color: #fd8789; display: flex; }
+.c298 { margin: 1px 3px; padding: 4px; color: #26086d; display: flex; }
+.c299 { margin: 2px 4px; padding: 5px; color: #4e8950; display: flex; }
+.c300 { margin: 3px 0px; padding: 6px; color: #770a33; display: flex; }
+.c301 { margin: 4px 1px; padding: 0px; color: #9f8b16; display: flex; }
+.c302 { margin: 5px 2px; padding: 1px; color: #c80bf9; display: flex; }
+.c303 { margin: 6px 3px; padding: 2px; color: #f08cdc; display: flex; }
+.c304 { margin: 7px 4px; padding: 3px; color: #190dc0; display: flex; }
+.c305 { margin: 8px 0px; padding: 4px; color: #418ea3; display: flex; }
+.c306 { margin: 0px 1px; padding: 5px; color: #6a0f86; display: flex; }
+.c307 { margin: 1px 2px; padding: 6px; color: #929069; display: flex; }
+.c308 { margin: 2px 3px; padding: 0px; color: #bb114c; display: flex; }
+.c309 { margin: 3px 4px; padding: 1px; color: #e3922f; display: flex; }
+.c310 { margin: 4px 0px; padding: 2px; color: #0c1313; display: flex; }
+.c311 { margin: 5px 1px; padding: 3px; color: #3493f6; display: flex; }
+.c312 { margin: 6px 2px; padding: 4px; color: #5d14d9; display: flex; }
+.c313 { margin: 7px 3px; padding: 5px; color: #8595bc; display: flex; }
+.c314 { margin: 8px 4px; padding: 6px; color: #ae169f; display: flex; }
+.c315 { margin: 0px 0px; padding: 0px; color: #d69782; display: flex; }
+.c316 { margin: 1px 1px; padding: 1px; color: #ff1865; display: flex; }
+.c317 { margin: 2px 2px; padding: 2px; color: #279949; display: flex; }
+.c318 { margin: 3px 3px; padding: 3px; color: #501a2c; display: flex; }
+.c319 { margin: 4px 4px; padding: 4px; color: #789b0f; display: flex; }
+.c320 { margin: 5px 0px; padding: 5px; color: #a11bf2; display: flex; }
+.c321 { margin: 6px 1px; padding: 6px; color: #c99cd5; display: flex; }
+.c322 { margin: 7px 2px; padding: 0px; color: #f21db8; display: flex; }
+.c323 { margin: 8px 3px; padding: 1px; color: #1a9e9c; display: flex; }
+.c324 { margin: 0px 4px; padding: 2px; color: #431f7f; display: flex; }
+.c325 { margin: 1px 0px; padding: 3px; color: #6ba062; display: flex; }
+.c326 { margin: 2px 1px; padding: 4px; color: #942145; display: flex; }
+.c327 { margin: 3px 2px; padding: 5px; color: #bca228; display: flex; }
+.c328 { margin: 4px 3px; padding: 6px; color: #e5230b; display: flex; }
+.c329 { margin: 5px 4px; padding: 0px; color: #0da3ef; display: flex; }
+.c330 { margin: 6px 0px; padding: 1px; color: #3624d2; display: flex; }
+.c331 { margin: 7px 1px; padding: 2px; color: #5ea5b5; display: flex; }
+.c332 { margin: 8px 2px; padding: 3px; color: #872698; display: flex; }
+.c333 { margin: 0px 3px; padding: 4px; color: #afa77b; display: flex; }
+.c334 { margin: 1px 4px; padding: 5px; color: #d8285e; display: flex; }
+.c335 { margin: 2px 0px; padding: 6px; color: #00a942; display: flex; }
+.c336 { margin: 3px 1px; padding: 0px; color: #292a25; display: flex; }
+.c337 { margin: 4px 2px; padding: 1px; color: #51ab08; display: flex; }
+.c338 { margin: 5px 3px; padding: 2px; color: #7a2beb; display: flex; }
+.c339 { margin: 6px 4px; padding: 3px; color: #a2acce; display: flex; }
+.c340 { margin: 7px 0px; padding: 4px; color: #cb2db1; display: flex; }
+.c341 { margin: 8px 1px; padding: 5px; color: #f3ae94; display: flex; }
+.c342 { margin: 0px 2px; padding: 6px; color: #1c2f78; display: flex; }
+.c343 { margin: 1px 3px; padding: 0px; color: #44b05b; display: flex; }
+.c344 { margin: 2px 4px; padding: 1px; color: #6d313e; display: flex; }
+.c345 { margin: 3px 0px; padding: 2px; color: #95b221; display: flex; }
+.c346 { margin: 4px 1px; padding: 3px; color: #be3304; display: flex; }
+.c347 { margin: 5px 2px; padding: 4px; color: #e6b3e7; display: flex; }
+.c348 { margin: 6px 3px; padding: 5px; color: #0f34cb; display: flex; }
+.c349 { margin: 7px 4px; padding: 6px; color: #37b5ae; display: flex; }
+.c350 { margin: 8px 0px; padding: 0px; color: #603691; display: flex; }
+.c351 { margin: 0px 1px; padding: 1px; color: #88b774; display: flex; }
+.c352 { margin: 1px 2px; padding: 2px; color: #b13857; display: flex; }
+.c353 { margin: 2px 3px; padding: 3px; color: #d9b93a; display: flex; }
+.c354 { margin: 3px 4px; padding: 4px; color: #023a1e; display: flex; }
+.c355 { margin: 4px 0px; padding: 5px; color: #2abb01; display: flex; }
+.c356 { margin: 5px 1px; padding: 6px; color: #533be4; display: flex; }
+.c357 { margin: 6px 2px; padding: 0px; color: #7bbcc7; display: flex; }
+.c358 { margin: 7px 3px; padding: 1px; color: #a43daa; display: flex; }
+.c359 { margin: 8px 4px; padding: 2px; color: #ccbe8d; display: flex; }
+.c360 { margin: 0px 0px; padding: 3px; color: #f53f70; display: flex; }
+.c361 { margin: 1px 1px; padding: 4px; color: #1dc054; display: flex; }
+.c362 { margin: 2px 2px; padding: 5px; color: #464137; display: flex; }
+</style><script>window.__ANALYTICS__ = [{"event": "impression_0", "slot": "ad-0", "ts": 1700000000, "ctx": {"seg": [0, 0, 0], "v": ""}},{"event": "impression_1", "slot": "ad-1", "ts": 1700000001, "ctx": {"seg": [1, 1, 1], "v": "x"}},{"event": "impression_2", "slot": "ad-2", "ts": 1700000002, "ctx": {"seg": [2, 2, 2], "v": "xx"}},{"event": "impression_3", "slot": "ad-3", "ts": 1700000003, "ctx": {"seg": [0, 3, 3], "v": "xxx"}},{"event": "impression_4", "slot": "ad-4", "ts": 1700000004, "ctx": {"seg": [1, 4, 4], "v": "xxxx"}},{"event": "impression_5", "slot": "ad-5", "ts": 1700000005, "ctx": {"seg": [2, 0, 5], "v": "xxxxx"}},{"event": "impression_6", "slot": "ad-6", "ts": 1700000006, "ctx": {"seg": [0, 1, 6], "v": "xxxxxx"}},{"event": "impression_7", "slot": "ad-7", "ts": 1700000007, "ctx": {"seg": [1, 2, 0], "v": "xxxxxxx"}},{"event": "impression_8", "slot": "ad-8", "ts": 1700000008, "ctx": {"seg": [2, 3, 1], "v": "xxxxxxxx"}},{"event": "impression_9", "slot": "ad-9", "ts": 1700000009, "ctx": {"seg": [0, 4, 2], "v": "xxxxxxxxx"}},{"event": "impression_10", "slot": "ad-10", "ts": 1700000010, "ctx": {"seg": [1, 0, 3], "v": "xxxxxxxxxx"}},{"event": "impression_11", "slot": "ad-11", "ts": 1700000011, "ctx": {"seg": [2, 1, 4], "v": "xxxxxxxxxxx"}},{"event": "impression_12", "slot": "ad-0", "ts": 1700000012, "ctx": {"seg": [0, 2, 5], "v": "xxxxxxxxxxxx"}},{"event": "impression_13", "slot": "ad-1", "ts": 1700000013, "ctx": {"seg": [1, 3, 6], "v": "xxxxxxxxxxxxx"}},{"event": "impression_14", "slot": "ad-2", "ts": 1700000014, "ctx": {"seg": [2, 4, 0], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_15", "slot": "ad-3", "ts": 1700000015, "ctx": {"seg": [0, 0, 1], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_16", "slot": "ad-4", "ts": 1700000016, "ctx": {"seg": [1, 1, 2], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_17", "slot": "ad-5", "ts": 1700000017, "ctx": {"seg": [2, 2, 3], "v": ""}},{"event": "impression_18", "slot": "ad-6", "ts": 1700000018, "ctx": {"seg": [0, 3, 4], "v": "x"}},{"event": "impression_19", "slot": "ad-7", "ts": 1700000019, "ctx": {"seg": [1, 4, 5], "v": "xx"}},{"event": "impression_20", "slot": "ad-8", "ts": 1700000020, "ctx": {"seg": [2, 0, 6], "v": "xxx"}},{"event": "impression_21", "slot": "ad-9", "ts": 1700000021, "ctx": {"seg": [0, 1, 0], "v": "xxxx"}},{"event": "impression_22", "slot": "ad-10", "ts": 1700000022, "ctx": {"seg": [1, 2, 1], "v": "xxxxx"}},{"event": "impression_23", "slot": "ad-11", "ts": 1700000023, "ctx": {"seg": [2, 3, 2], "v": "xxxxxx"}},{"event": "impression_24", "slot": "ad-0", "ts": 1700000024, "ctx": {"seg": [0, 4, 3], "v": "xxxxxxx"}},{"event": "impression_25", "slot": "ad-1", "ts": 1700000025, "ctx": {"seg": [1, 0, 4], "v": "xxxxxxxx"}},{"event": "impression_26", "slot": "ad-2", "ts": 1700000026, "ctx": {"seg": [2, 1, 5], "v": "xxxxxxxxx"}},{"event": "impression_27", "slot": "ad-3", "ts": 1700000027, "ctx": {"seg": [0, 2, 6], "v": "xxxxxxxxxx"}},{"event": "impression_28", "slot": "ad-4", "ts": 1700000028, "ctx": {"seg": [1, 3, 0], "v": "xxxxxxxxxxx"}},{"event": "impression_29", "slot": "ad-5", "ts": 1700000029, "ctx": {"seg": [2, 4, 1], "v": "xxxxxxxxxxxx"}},{"event": "impression_30", "slot": "ad-6", "ts": 1700000030, "ctx": {"seg": [0, 0, 2], "v": "xxxxxxxxxxxxx"}},{"event": "impression_31", "slot": "ad-7", "ts": 1700000031, "ctx": {"seg": [1, 1, 3], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_32", "slot": "ad-8", "ts": 1700000032, "ctx": {"seg": [2, 2, 4], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_33", "slot": "ad-9", "ts": 1700000033, "ctx": {"seg": [0, 3, 5], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_34", "slot": "ad-10", "ts": 1700000034, "ctx": {"seg": [1, 4, 6], "v": ""}},{"event": "impression_35", "slot": "ad-11", "ts": 1700000035, "ctx": {"seg": [2, 0, 0], "v": "x"}},{"event": "impression_36", "slot": "ad-0", "ts": 1700000036, "ctx": {"seg": [0, 1, 1], "v": "xx"}},{"event": "impression_37", "slot": "ad-1", "ts": 1700000037, "ctx": {"seg": [1, 2, 2], "v": "xxx"}},{"event": "impression_38", "slot": "ad-2", "ts": 1700000038, "ctx": {"seg": [2, 3, 3], "v": "xxxx"}},{"event": "impression_39", "slot": "ad-3", "ts": 1700000039, "ctx": {"seg": [0, 4, 4], "v": "xxxxx"}},{"event": "impression_40", "slot": "ad-4", "ts": 1700000040, "ctx": {"seg": [1, 0, 5], "v": "xxxxxx"}},{"event": "impression_41", "slot": "ad-5", "ts": 1700000041, "ctx": {"seg": [2, 1, 6], "v": "xxxxxxx"}},{"event": "impression_42", "slot": "ad-6", "ts": 1700000042, "ctx": {"seg": [0, 2, 0], "v": "xxxxxxxx"}},{"event": "impression_43", "slot": "ad-7", "ts": 1700000043, "ctx": {"seg": [1, 3, 1], "v": "xxxxxxxxx"}},{"event": "impression_44", "slot": "ad-8", "ts": 1700000044, "ctx": {"seg": [2, 4, 2], "v": "xxxxxxxxxx"}},{"event": "impression_45", "slot": "ad-9", "ts": 1700000045, "ctx": {"seg": [0, 0, 3], "v": "xxxxxxxxxxx"}},{"event": "impression_46", "slot": "ad-10", "ts": 1700000046, "ctx": {"seg": [1, 1, 4], "v": "xxxxxxxxxxxx"}},{"event": "impression_47", "slot": "ad-11", "ts": 1700000047, "ctx": {"seg": [2, 2, 5], "v": "xxxxxxxxxxxxx"}},{"event": "impression_48", "slot": "ad-0", "ts": 1700000048, "ctx": {"seg": [0, 3, 6], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_49", "slot": "ad-1", "ts": 1700000049, "ctx": {"seg": [1, 4, 0], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_50", "slot": "ad-2", "ts": 1700000050, "ctx": {"seg": [2, 0, 1], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_51", "slot": "ad-3", "ts": 1700000051, "ctx": {"seg": [0, 1, 2], "v": ""}},{"event": "impression_52", "slot": "ad-4", "ts": 1700000052, "ctx": {"seg": [1, 2, 3], "v": "x"}},{"event": "impression_53", "slot": "ad-5", "ts": 1700000053, "ctx": {"seg": [2, 3, 4], "v": "xx"}},{"event": "impression_54", "slot": "ad-6", "ts": 1700000054, "ctx": {"seg": [0, 4, 5], "v": "xxx"}},{"event": "impression_55", "slot": "ad-7", "ts": 1700000055, "ctx": {"seg": [1, 0, 6], "v": "xxxx"}},{"event": "impression_56", "slot": "ad-8", "ts": 1700000056, "ctx": {"seg": [2, 1, 0], "v": "xxxxx"}},{"event": "impression_57", "slot": "ad-9", "ts": 1700000057, "ctx": {"seg": [0, 2, 1], "v": "xxxxxx"}},{"event": "impression_58", "slot": "ad-10", "ts": 1700000058, "ctx": {"seg": [1, 3, 2], "v": "xxxxxxx"}},{"event": "impression_59", "slot": "ad-11", "ts": 1700000059, "ctx": {"seg": [2, 4, 3], "v": "xxxxxxxx"}},{"event": "impression_60", "slot": "ad-0", "ts": 1700000060, "ctx": {"seg": [0, 0, 4], "v": "xxxxxxxxx"}},{"event": "impression_61", "slot": "ad-1", "ts": 1700000061, "ctx": {"seg": [1, 1, 5], "v": "xxxxxxxxxx"}},{"event": "impression_62", "slot": "ad-2", "ts": 1700000062, "ctx": {"seg": [2, 2, 6], "v": "xxxxxxxxxxx"}},{"event": "impression_63", "slot": "ad-3", "ts": 1700000063, "ctx": {"seg": [0, 3, 0], "v": "xxxxxxxxxxxx"}},{"event": "impression_64", "slot": "ad-4", "ts": 1700000064, "ctx": {"seg": [1, 4, 1], "v": "xxxxxxxxxxxxx"}},{"event": "impression_65", "slot": "ad-5", "ts": 1700000065, "ctx": {"seg": [2, 0, 2], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_66", "slot": "ad-6", "ts": 1700000066, "ctx": {"seg": [0, 1, 3], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_67", "slot": "ad-7", "ts": 1700000067, "ctx": {"seg": [1, 2, 4], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_68", "slot": "ad-8", "ts": 1700000068, "ctx": {"seg": [2, 3, 5], "v": ""}},{"event": "impression_69", "slot": "ad-9", "ts": 1700000069, "ctx": {"seg": [0, 4, 6], "v": "x"}},{"event": "impression_70", "slot": "ad-10", "ts": 1700000070, "ctx": {"seg": [1, 0, 0], "v": "xx"}},{"event": "impression_71", "slot": "ad-11", "ts": 1700000071, "ctx": {"seg": [2, 1, 1], "v": "xxx"}},{"event": "impression_72", "slot": "ad-0", "ts": 1700000072, "ctx": {"seg": [0, 2, 2], "v": "xxxx"}},{"event": "impression_73", "slot": "ad-1", "ts": 1700000073, "ctx": {"seg": [1, 3, 3], "v": "xxxxx"}},{"event": "impression_74", "slot": "ad-2", "ts": 1700000074, "ctx": {"seg": [2, 4, 4], "v": "xxxxxx"}},{"event": "impression_75", "slot": "ad-3", "ts": 1700000075, "ctx": {"seg": [0, 0, 5], "v": "xxxxxxx"}},{"event": "impression_76", "slot": "ad-4", "ts": 1700000076, "ctx": {"seg": [1, 1, 6], "v": "xxxxxxxx"}},{"event": "impression_77", "slot": "ad-5", "ts": 1700000077, "ctx": {"seg": [2, 2, 0], "v": "xxxxxxxxx"}},{"event": "impression_78", "slot": "ad-6", "ts": 1700000078, "ctx": {"seg": [0, 3, 1], "v": "xxxxxxxxxx"}},{"event": "impression_79", "slot": "ad-7", "ts": 1700000079, "ctx": {"seg": [1, 4, 2], "v": "xxxxxxxxxxx"}},{"event": "impression_80", "slot": "ad-8", "ts": 1700000080, "ctx": {"seg": [2, 0, 3], "v": "xxxxxxxxxxxx"}},{"event": "impression_81", "slot": "ad-9", "ts": 1700000081, "ctx": {"seg": [0, 1, 4], "v": "xxxxxxxxxxxxx"}},{"event": "impression_82", "slot": "ad-10", "ts": 1700000082, "ctx": {"seg": [1, 2, 5], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_83", "slot": "ad-11", "ts": 1700000083, "ctx": {"seg": [2, 3, 6], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_84", "slot": "ad-0", "ts": 1700000084, "ctx": {"seg": [0, 4, 0], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_85", "slot": "ad-1", "ts": 1700000085, "ctx": {"seg": [1, 0, 1], "v": ""}},{"event": "impression_86", "slot": "ad-2", "ts": 1700000086, "ctx": {"seg": [2, 1, 2], "v": "x"}},{"event": "impression_87", "slot": "ad-3", "ts": 1700000087, "ctx": {"seg": [0, 2, 3], "v": "xx"}},{"event": "impression_88", "slot": "ad-4", "ts": 1700000088, "ctx": {"seg": [1, 3, 4], "v": "xxx"}},{"event": "impression_89", "slot": "ad-5", "ts": 1700000089, "ctx": {"seg": [2, 4, 5], "v": "xxxx"}},{"event": "impression_90", "slot": "ad-6", "ts": 1700000090, "ctx": {"seg": [0, 0, 6], "v": "xxxxx"}},{"event": "impression_91", "slot": "ad-7", "ts": 1700000091, "ctx": {"seg": [1, 1, 0], "v": "xxxxxx"}},{"event": "impression_92", "slot": "ad-8", "ts": 1700000092, "ctx": {"seg": [2, 2, 1], "v": "xxxxxxx"}},{"event": "impression_93", "slot": "ad-9", "ts": 1700000093, "ctx": {"seg": [0, 3, 2], "v": "xxxxxxxx"}},{"event": "impression_94", "slot": "ad-10", "ts": 1700000094, "ctx": {"seg": [1, 4, 3], "v": "xxxxxxxxx"}},{"event": "impression_95", "slot": "ad-11", "ts": 1700000095, "ctx": {"seg": [2, 0, 4], "v": "xxxxxxxxxx"}},{"event": "impression_96", "slot": "ad-0", "ts": 1700000096, "ctx": {"seg": [0, 1, 5], "v": "xxxxxxxxxxx"}},{"event": "impression_97", "slot": "ad-1", "ts": 1700000097, "ctx": {"seg": [1, 2, 6], "v": "xxxxxxxxxxxx"}},{"event": "impression_98", "slot": "ad-2", "ts": 1700000098, "ctx": {"seg": [2, 3, 0], "v": "xxxxxxxxxxxxx"}},{"event": "impression_99", "slot": "ad-3", "ts": 1700000099, "ctx": {"seg": [0, 4, 1], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_100", "slot": "ad-4", "ts": 1700000100, "ctx": {"seg": [1, 0, 2], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_101", "slot": "ad-5", "ts": 1700000101, "ctx": {"seg": [2, 1, 3], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_102", "slot": "ad-6", "ts": 1700000102, "ctx": {"seg": [0, 2, 4], "v": ""}},{"event": "impression_103", "slot": "ad-7", "ts": 1700000103, "ctx": {"seg": [1, 3, 5], "v": "x"}},{"event": "impression_104", "slot": "ad-8", "ts": 1700000104, "ctx": {"seg": [2, 4, 6], "v": "xx"}},{"event": "impression_105", "slot": "ad-9", "ts": 1700000105, "ctx": {"seg": [0, 0, 0], "v": "xxx"}},{"event": "impression_106", "slot": "ad-10", "ts": 1700000106, "ctx": {"seg": [1, 1, 1], "v": "xxxx"}},{"event": "impression_107", "slot": "ad-11", "ts": 1700000107, "ctx": {"seg": [2, 2, 2], "v": "xxxxx"}},{"event": "impression_108", "slot": "ad-0", "ts": 1700000108, "ctx": {"seg": [0, 3, 3], "v": "xxxxxx"}},{"event": "impression_109", "slot": "ad-1", "ts": 1700000109, "ctx": {"seg": [1, 4, 4], "v": "xxxxxxx"}},{"event": "impression_110", "slot": "ad-2", "ts": 1700000110, "ctx": {"seg": [2, 0, 5], "v": "xxxxxxxx"}},{"event": "impression_111", "slot": "ad-3", "ts": 1700000111, "ctx": {"seg": [0, 1, 6], "v": "xxxxxxxxx"}},{"event": "impression_112", "slot": "ad-4", "ts": 1700000112, "ctx": {"seg": [1, 2, 0], "v": "xxxxxxxxxx"}},{"event": "impression_113", "slot": "ad-5", "ts": 1700000113, "ctx": {"seg": [2, 3, 1], "v": "xxxxxxxxxxx"}},{"event": "impression_114", "slot": "ad-6", "ts": 1700000114, "ctx": {"seg": [0, 4, 2], "v": "xxxxxxxxxxxx"}},{"event": "impression_115", "slot": "ad-7", "ts": 1700000115, "ctx": {"seg": [1, 0, 3], "v": "xxxxxxxxxxxxx"}},{"event": "impression_116", "slot": "ad-8", "ts": 1700000116, "ctx": {"seg": [2, 1, 4], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_117", "slot": "ad-9", "ts": 1700000117, "ctx": {"seg": [0, 2, 5], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_118", "slot": "ad-10", "ts": 1700000118, "ctx": {"seg": [1, 3, 6], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_119", "slot": "ad-11", "ts": 1700000119, "ctx": {"seg": [2, 4, 0], "v": ""}},{"event": "impression_120", "slot": "ad-0", "ts": 1700000120, "ctx": {"seg": [0, 0, 1], "v": "x"}},{"event": "impression_121", "slot": "ad-1", "ts": 1700000121, "ctx": {"seg": [1, 1, 2], "v": "xx"}},{"event": "impression_122", "slot": "ad-2", "ts": 1700000122, "ctx": {"seg": [2, 2, 3], "v": "xxx"}},{"event": "impression_123", "slot": "ad-3", "ts": 1700000123, "ctx": {"seg": [0, 3, 4], "v": "xxxx"}},{"event": "impression_124", "slot": "ad-4", "ts": 1700000124, "ctx": {"seg": [1, 4, 5], "v": "xxxxx"}},{"event": "impression_125", "slot": "ad-5", "ts": 1700000125, "ctx": {"seg": [2, 0, 6], "v": "xxxxxx"}},{"event": "impression_126", "slot": "ad-6", "ts": 1700000126, "ctx": {"seg": [0, 1, 0], "v": "xxxxxxx"}},{"event": "impression_127", "slot": "ad-7", "ts": 1700000127, "ctx": {"seg": [1, 2, 1], "v": "xxxxxxxx"}},{"event": "impression_128", "slot": "ad-8", "ts": 1700000128, "ctx": {"seg": [2, 3, 2], "v": "xxxxxxxxx"}},{"event": "impression_129", "slot": "ad-9", "ts": 1700000129, "ctx": {"seg": [0, 4, 3], "v": "xxxxxxxxxx"}},{"event": "impression_130", "slot": "ad-10", "ts": 1700000130, "ctx": {"seg": [1, 0, 4], "v": "xxxxxxxxxxx"}},{"event": "impression_131", "slot": "ad-11", "ts": 1700000131, "ctx": {"seg": [2, 1, 5], "v": "xxxxxxxxxxxx"}},{"event": "impression_132", "slot": "ad-0", "ts": 1700000132, "ctx": {"seg": [0, 2, 6], "v": "xxxxxxxxxxxxx"}},{"event": "impression_133", "slot": "ad-1", "ts": 1700000133, "ctx": {"seg": [1, 3, 0], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_134", "slot": "ad-2", "ts": 1700000134, "ctx": {"seg": [2, 4, 1], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_135", "slot": "ad-3", "ts": 1700000135, "ctx": {"seg": [0, 0, 2], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_136", "slot": "ad-4", "ts": 1700000136, "ctx": {"seg": [1, 1, 3], "v": ""}},{"event": "impression_137", "slot": "ad-5", "ts": 1700000137, "ctx": {"seg": [2, 2, 4], "v": "x"}},{"event": "impression_138", "slot": "ad-6", "ts": 1700000138, "ctx": {"seg": [0, 3, 5], "v": "xx"}},{"event": "impression_139", "slot": "ad-7", "ts": 1700000139, "ctx": {"seg": [1, 4, 6], "v": "xxx"}},{"event": "impression_140", "slot": "ad-8", "ts": 1700000140, "ctx": {"seg": [2, 0, 0], "v": "xxxx"}},{"event": "impression_141", "slot": "ad-9", "ts": 1700000141, "ctx": {"seg": [0, 1, 1], "v": "xxxxx"}},{"event": "impression_142", "slot": "ad-10", "ts": 1700000142, "ctx": {"seg": [1, 2, 2], "v": "xxxxxx"}},{"event": "impression_143", "slot": "ad-11", "ts": 1700000143, "ctx": {"seg": [2, 3, 3], "v": "xxxxxxx"}},{"event": "impression_144", "slot": "ad-0", "ts": 1700000144, "ctx": {"seg": [0, 4, 4], "v": "xxxxxxxx"}},{"event": "impression_145", "slot": "ad-1", "ts": 1700000145, "ctx": {"seg": [1, 0, 5], "v": "xxxxxxxxx"}},{"event": "impression_146", "slot": "ad-2", "ts": 1700000146, "ctx": {"seg": [2, 1, 6], "v": "xxxxxxxxxx"}},{"event": "impression_147", "slot": "ad-3", "ts": 1700000147, "ctx": {"seg": [0, 2, 0], "v": "xxxxxxxxxxx"}},{"event": "impression_148", "slot": "ad-4", "ts": 1700000148, "ctx": {"seg": [1, 3, 1], "v": "xxxxxxxxxxxx"}},{"event": "impression_149", "slot": "ad-5", "ts": 1700000149, "ctx": {"seg": [2, 4, 2], "v": "xxxxxxxxxxxxx"}},{"event": "impression_150", "slot": "ad-6", "ts": 1700000150, "ctx": {"seg": [0, 0, 3], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_151", "slot": "ad-7", "ts": 1700000151, "ctx": {"seg": [1, 1, 4], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_152", "slot": "ad-8", "ts": 1700000152, "ctx": {"seg": [2, 2, 5], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_153", "slot": "ad-9", "ts": 1700000153, "ctx": {"seg": [0, 3, 6], "v": ""}},{"event": "impression_154", "slot": "ad-10", "ts": 1700000154, "ctx": {"seg": [1, 4, 0], "v": "x"}},{"event": "impression_155", "slot": "ad-11", "ts": 1700000155, "ctx": {"seg": [2, 0, 1], "v": "xx"}},{"event": "impression_156", "slot": "ad-0", "ts": 1700000156, "ctx": {"seg": [0, 1, 2], "v": "xxx"}},{"event": "impression_157", "slot": "ad-1", "ts": 1700000157, "ctx": {"seg": [1, 2, 3], "v": "xxxx"}},{"event": "impression_158", "slot": "ad-2", "ts": 1700000158, "ctx": {"seg": [2, 3, 4], "v": "xxxxx"}},{"event": "impression_159", "slot": "ad-3", "ts": 1700000159, "ctx": {"seg": [0, 4, 5], "v": "xxxxxx"}},{"event": "impression_160", "slot": "ad-4", "ts": 1700000160, "ctx": {"seg": [1, 0, 6], "v": "xxxxxxx"}},{"event": "impression_161", "slot": "ad-5", "ts": 1700000161, "ctx": {"seg": [2, 1, 0], "v": "xxxxxxxx"}},{"event": "impression_162", "slot": "ad-6", "ts": 1700000162, "ctx": {"seg": [0, 2, 1], "v": "xxxxxxxxx"}},{"event": "impression_163", "slot": "ad-7", "ts": 1700000163, "ctx": {"seg": [1, 3, 2], "v": "xxxxxxxxxx"}},{"event": "impression_164", "slot": "ad-8", "ts": 1700000164, "ctx": {"seg": [2, 4, 3], "v": "xxxxxxxxxxx"}},{"event": "impression_165", "slot": "ad-9", "ts": 1700000165, "ctx": {"seg": [0, 0, 4], "v": "xxxxxxxxxxxx"}},{"event": "impression_166", "slot": "ad-10", "ts": 1700000166, "ctx": {"seg": [1, 1, 5], "v": "xxxxxxxxxxxxx"}},{"event": "impression_167", "slot": "ad-11", "ts": 1700000167, "ctx": {"seg": [2, 2, 6], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_168", "slot": "ad-0", "ts": 1700000168, "ctx": {"seg": [0, 3, 0], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_169", "slot": "ad-1", "ts": 1700000169, "ctx": {"seg": [1, 4, 1], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_170", "slot": "ad-2", "ts": 1700000170, "ctx": {"seg": [2, 0, 2], "v": ""}},{"event": "impression_171", "slot": "ad-3", "ts": 1700000171, "ctx": {"seg": [0, 1, 3], "v": "x"}},{"event": "impression_172", "slot": "ad-4", "ts": 1700000172, "ctx": {"seg": [1, 2, 4], "v": "xx"}},{"event": "impression_173", "slot": "ad-5", "ts": 1700000173, "ctx": {"seg": [2, 3, 5], "v": "xxx"}},{"event": "impression_174", "slot": "ad-6", "ts": 1700000174, "ctx": {"seg": [0, 4, 6], "v": "xxxx"}},{"event": "impression_175", "slot": "ad-7", "ts": 1700000175, "ctx": {"seg": [1, 0, 0], "v": "xxxxx"}},{"event": "impression_176", "slot": "ad-8", "ts": 1700000176, "ctx": {"seg": [2, 1, 1], "v": "xxxxxx"}},{"event": "impression_177", "slot": "ad-9", "ts": 1700000177, "ctx": {"seg": [0, 2, 2], "v": "xxxxxxx"}},{"event": "impression_178", "slot": "ad-10", "ts": 1700000178, "ctx": {"seg": [1, 3, 3], "v": "xxxxxxxx"}},{"event": "impression_179", "slot": "ad-11", "ts": 1700000179, "ctx": {"seg": [2, 4, 4], "v": "xxxxxxxxx"}},{"event": "impression_180", "slot": "ad-0", "ts": 1700000180, "ctx": {"seg": [0, 0, 5], "v": "xxxxxxxxxx"}},{"event": "impression_181", "slot": "ad-1", "ts": 1700000181, "ctx": {"seg": [1, 1, 6], "v": "xxxxxxxxxxx"}},{"event": "impression_182", "slot": "ad-2", "ts": 1700000182, "ctx": {"seg": [2, 2, 0], "v": "xxxxxxxxxxxx"}},{"event": "impression_183", "slot": "ad-3", "ts": 1700000183, "ctx": {"seg": [0, 3, 1], "v": "xxxxxxxxxxxxx"}},{"event": "impression_184", "slot": "ad-4", "ts": 1700000184, "ctx": {"seg": [1, 4, 2], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_185", "slot": "ad-5", "ts": 1700000185, "ctx": {"seg": [2, 0, 3], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_186", "slot": "ad-6", "ts": 1700000186, "ctx": {"seg": [0, 1, 4], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_187", "slot": "ad-7", "ts": 1700000187, "ctx": {"seg": [1, 2, 5], "v": ""}},{"event": "impression_188", "slot": "ad-8", "ts": 1700000188, "ctx": {"seg": [2, 3, 6], "v": "x"}},{"event": "impression_189", "slot": "ad-9", "ts": 1700000189, "ctx": {"seg": [0, 4, 0], "v": "xx"}},{"event": "impression_190", "slot": "ad-10", "ts": 1700000190, "ctx": {"seg": [1, 0, 1], "v": "xxx"}},{"event": "impression_191", "slot": "ad-11", "ts": 1700000191, "ctx": {"seg": [2, 1, 2], "v": "xxxx"}},{"event": "impression_192", "slot": "ad-0", "ts": 1700000192, "ctx": {"seg": [0, 2, 3], "v": "xxxxx"}},{"event": "impression_193", "slot": "ad-1", "ts": 1700000193, "ctx": {"seg": [1, 3, 4], "v": "xxxxxx"}},{"event": "impression_194", "slot": "ad-2", "ts": 1700000194, "ctx": {"seg": [2, 4, 5], "v": "xxxxxxx"}},{"event": "impression_195", "slot": "ad-3", "ts": 1700000195, "ctx": {"seg": [0, 0, 6], "v": "xxxxxxxx"}},{"event": "impression_196", "slot": "ad-4", "ts": 1700000196, "ctx": {"seg": [1, 1, 0], "v": "xxxxxxxxx"}},{"event": "impression_197", "slot": "ad-5", "ts": 1700000197, "ctx": {"seg": [2, 2, 1], "v": "xxxxxxxxxx"}},{"event": "impression_198", "slot": "ad-6", "ts": 1700000198, "ctx": {"seg": [0, 3, 2], "v": "xxxxxxxxxxx"}},{"event": "impression_199", "slot": "ad-7", "ts": 1700000199, "ctx": {"seg": [1, 4, 3], "v": "xxxxxxxxxxxx"}},{"event": "impression_200", "slot": "ad-8", "ts": 1700000200, "ctx": {"seg": [2, 0, 4], "v": "xxxxxxxxxxxxx"}},{"event": "impression_201", "slot": "ad-9", "ts": 1700000201, "ctx": {"seg": [0, 1, 5], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_202", "slot": "ad-10", "ts": 1700000202, "ctx": {"seg": [1, 2, 6], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_203", "slot": "ad-11", "ts": 1700000203, "ctx": {"seg": [2, 3, 0], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_204", "slot": "ad-0", "ts": 1700000204, "ctx": {"seg": [0, 4, 1], "v": ""}},{"event": "impression_205", "slot": "ad-1", "ts": 1700000205, "ctx": {"seg": [1, 0, 2], "v": "x"}},{"event": "impression_206", "slot": "ad-2", "ts": 1700000206, "ctx": {"seg": [2, 1, 3], "v": "xx"}},{"event": "impression_207", "slot": "ad-3", "ts": 1700000207, "ctx": {"seg": [0, 2, 4], "v": "xxx"}},{"event": "impression_208", "slot": "ad-4", "ts": 1700000208, "ctx": {"seg": [1, 3, 5], "v": "xxxx"}},{"event": "impression_209", "slot": "ad-5", "ts": 1700000209, "ctx": {"seg": [2, 4, 6], "v": "xxxxx"}},{"event": "impression_210", "slot": "ad-6", "ts": 1700000210, "ctx": {"seg": [0, 0, 0], "v": "xxxxxx"}},{"event": "impression_211", "slot": "ad-7", "ts": 1700000211, "ctx": {"seg": [1, 1, 1], "v": "xxxxxxx"}},{"event": "impression_212", "slot": "ad-8", "ts": 1700000212, "ctx": {"seg": [2, 2, 2], "v": "xxxxxxxx"}},{"event": "impression_213", "slot": "ad-9", "ts": 1700000213, "ctx": {"seg": [0, 3, 3], "v": "xxxxxxxxx"}},{"event": "impression_214", "slot": "ad-10", "ts": 1700000214, "ctx": {"seg": [1, 4, 4], "v": "xxxxxxxxxx"}},{"event": "impression_215", "slot": "ad-11", "ts": 1700000215, "ctx": {"seg": [2, 0, 5], "v": "xxxxxxxxxxx"}},{"event": "impression_216", "slot": "ad-0", "ts": 1700000216, "ctx": {"seg": [0, 1, 6], "v": "xxxxxxxxxxxx"}},{"event": "impression_217", "slot": "ad-1", "ts": 1700000217, "ctx": {"seg": [1, 2, 0], "v": "xxxxxxxxxxxxx"}},{"event": "impression_218", "slot": "ad-2", "ts": 1700000218, "ctx": {"seg": [2, 3, 1], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_219", "slot": "ad-3", "ts": 1700000219, "ctx": {"seg": [0, 4, 2], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_220", "slot": "ad-4", "ts": 1700000220, "ctx": {"seg": [1, 0, 3], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_221", "slot": "ad-5", "ts": 1700000221, "ctx": {"seg": [2, 1, 4], "v": ""}},{"event": "impression_222", "slot": "ad-6", "ts": 1700000222, "ctx": {"seg": [0, 2, 5], "v": "x"}},{"event": "impression_223", "slot": "ad-7", "ts": 1700000223, "ctx": {"seg": [1, 3, 6], "v": "xx"}},{"event": "impression_224", "slot": "ad-8", "ts": 1700000224, "ctx": {"seg": [2, 4, 0], "v": "xxx"}},{"event": "impression_225", "slot": "ad-9", "ts": 1700000225, "ctx": {"seg": [0, 0, 1], "v": "xxxx"}},{"event": "impression_226", "slot": "ad-10", "ts": 1700000226, "ctx": {"seg": [1, 1, 2], "v": "xxxxx"}},{"event": "impression_227", "slot": "ad-11", "ts": 1700000227, "ctx": {"seg": [2, 2, 3], "v": "xxxxxx"}},{"event": "impression_228", "slot": "ad-0", "ts": 1700000228, "ctx": {"seg": [0, 3, 4], "v": "xxxxxxx"}},{"event": "impression_229", "slot": "ad-1", "ts": 1700000229, "ctx": {"seg": [1, 4, 5], "v": "xxxxxxxx"}},{"event": "impression_230", "slot": "ad-2", "ts": 1700000230, "ctx": {"seg": [2, 0, 6], "v": "xxxxxxxxx"}},{"event": "impression_231", "slot": "ad-3", "ts": 1700000231, "ctx": {"seg": [0, 1, 0], "v": "xxxxxxxxxx"}},{"event": "impression_232", "slot": "ad-4", "ts": 1700000232, "ctx": {"seg": [1, 2, 1], "v": "xxxxxxxxxxx"}},{"event": "impression_233", "slot": "ad-5", "ts": 1700000233, "ctx": {"seg": [2, 3, 2], "v": "xxxxxxxxxxxx"}},{"event": "impression_234", "slot": "ad-6", "ts": 1700000234, "ctx": {"seg": [0, 4, 3], "v": "xxxxxxxxxxxxx"}},{"event": "impression_235", "slot": "ad-7", "ts": 1700000235, "ctx": {"seg": [1, 0, 4], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_236", "slot": "ad-8", "ts": 1700000236, "ctx": {"seg": [2, 1, 5], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_237", "slot": "ad-9", "ts": 1700000237, "ctx": {"seg": [0, 2, 6], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_238", "slot": "ad-10", "ts": 1700000238, "ctx": {"seg": [1, 3, 0], "v": ""}},{"event": "impression_239", "slot": "ad-11", "ts": 1700000239, "ctx": {"seg": [2, 4, 1], "v": "x"}},{"event": "impression_240", "slot": "ad-0", "ts": 1700000240, "ctx": {"seg": [0, 0, 2], "v": "xx"}},{"event": "impression_241", "slot": "ad-1", "ts": 1700000241, "ctx": {"seg": [1, 1, 3], "v": "xxx"}},{"event": "impression_242", "slot": "ad-2", "ts": 1700000242, "ctx": {"seg": [2, 2, 4], "v": "xxxx"}},{"event": "impression_243", "slot": "ad-3", "ts": 1700000243, "ctx": {"seg": [0, 3, 5], "v": "xxxxx"}},{"event": "impression_244", "slot": "ad-4", "ts": 1700000244, "ctx": {"seg": [1, 4, 6], "v": "xxxxxx"}},{"event": "impression_245", "slot": "ad-5", "ts": 1700000245, "ctx": {"seg": [2, 0, 0], "v": "xxxxxxx"}},{"event": "impression_246", "slot": "ad-6", "ts": 1700000246, "ctx": {"seg": [0, 1, 1], "v": "xxxxxxxx"}},{"event": "impression_247", "slot": "ad-7", "ts": 1700000247, "ctx": {"seg": [1, 2, 2], "v": "xxxxxxxxx"}},{"event": "impression_248", "slot": "ad-8", "ts": 1700000248, "ctx": {"seg": [2, 3, 3], "v": "xxxxxxxxxx"}},{"event": "impression_249", "slot": "ad-9", "ts": 1700000249, "ctx": {"seg": [0, 4, 4], "v": "xxxxxxxxxxx"}},{"event": "impression_250", "slot": "ad-10", "ts": 1700000250, "ctx": {"seg": [1, 0, 5], "v": "xxxxxxxxxxxx"}},{"event": "impression_251", "slot": "ad-11", "ts": 1700000251, "ctx": {"seg": [2, 1, 6], "v": "xxxxxxxxxxxxx"}},{"event": "impression_252", "slot": "ad-0", "ts": 1700000252, "ctx": {"seg": [0, 2, 0], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_253", "slot": "ad-1", "ts": 1700000253, "ctx": {"seg": [1, 3, 1], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_254", "slot": "ad-2", "ts": 1700000254, "ctx": {"seg": [2, 4, 2], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_255", "slot": "ad-3", "ts": 1700000255, "ctx": {"seg": [0, 0, 3], "v": ""}},{"event": "impression_256", "slot": "ad-4", "ts": 1700000256, "ctx": {"seg": [1, 1, 4], "v": "x"}},{"event": "impression_257", "slot": "ad-5", "ts": 1700000257, "ctx": {"seg": [2, 2, 5], "v": "xx"}},{"event": "impression_258", "slot": "ad-6", "ts": 1700000258, "ctx": {"seg": [0, 3, 6], "v": "xxx"}},{"event": "impression_259", "slot": "ad-7", "ts": 1700000259, "ctx": {"seg": [1, 4, 0], "v": "xxxx"}},{"event": "impression_260", "slot": "ad-8", "ts": 1700000260, "ctx": {"seg": [2, 0, 1], "v": "xxxxx"}},{"event": "impression_261", "slot": "ad-9", "ts": 1700000261, "ctx": {"seg": [0, 1, 2], "v": "xxxxxx"}},{"event": "impression_262", "slot": "ad-10", "ts": 1700000262, "ctx": {"seg": [1, 2, 3], "v": "xxxxxxx"}},{"event": "impression_263", "slot": "ad-11", "ts": 1700000263, "ctx": {"seg": [2, 3, 4], "v": "xxxxxxxx"}},{"event": "impression_264", "slot": "ad-0", "ts": 1700000264, "ctx": {"seg": [0, 4, 5], "v": "xxxxxxxxx"}},{"event": "impression_265", "slot": "ad-1", "ts": 1700000265, "ctx": {"seg": [1, 0, 6], "v": "xxxxxxxxxx"}},{"event": "impression_266", "slot": "ad-2", "ts": 1700000266, "ctx": {"seg": [2, 1, 0], "v": "xxxxxxxxxxx"}},{"event": "impression_267", "slot": "ad-3", "ts": 1700000267, "ctx": {"seg": [0, 2, 1], "v": "xxxxxxxxxxxx"}},{"event": "impression_268", "slot": "ad-4", "ts": 1700000268, "ctx": {"seg": [1, 3, 2], "v": "xxxxxxxxxxxxx"}},{"event": "impression_269", "slot": "ad-5", "ts": 1700000269, "ctx": {"seg": [2, 4, 3], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_270", "slot": "ad-6", "ts": 1700000270, "ctx": {"seg": [0, 0, 4], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_271", "slot": "ad-7", "ts": 1700000271, "ctx": {"seg": [1, 1, 5], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_272", "slot": "ad-8", "ts": 1700000272, "ctx": {"seg": [2, 2, 6], "v": ""}},{"event": "impression_273", "slot": "ad-9", "ts": 1700000273, "ctx": {"seg": [0, 3, 0], "v": "x"}},{"event": "impression_274", "slot": "ad-10", "ts": 1700000274, "ctx": {"seg": [1, 4, 1], "v": "xx"}},{"event": "impression_275", "slot": "ad-11", "ts": 1700000275, "ctx": {"seg": [2, 0, 2], "v": "xxx"}},{"event": "impression_276", "slot": "ad-0", "ts": 1700000276, "ctx": {"seg": [0, 1, 3], "v": "xxxx"}},{"event": "impression_277", "slot": "ad-1", "ts": 1700000277, "ctx": {"seg": [1, 2, 4], "v": "xxxxx"}},{"event": "impression_278", "slot": "ad-2", "ts": 1700000278, "ctx": {"seg": [2, 3, 5], "v": "xxxxxx"}},{"event": "impression_279", "slot": "ad-3", "ts": 1700000279, "ctx": {"seg": [0, 4, 6], "v": "xxxxxxx"}},{"event": "impression_280", "slot": "ad-4", "ts": 1700000280, "ctx": {"seg": [1, 0, 0], "v": "xxxxxxxx"}},{"event": "impression_281", "slot": "ad-5", "ts": 1700000281, "ctx": {"seg": [2, 1, 1], "v": "xxxxxxxxx"}},{"event": "impression_282", "slot": "ad-6", "ts": 1700000282, "ctx": {"seg": [0, 2, 2], "v": "xxxxxxxxxx"}},{"event": "impression_283", "slot": "ad-7", "ts": 1700000283, "ctx": {"seg": [1, 3, 3], "v": "xxxxxxxxxxx"}},{"event": "impression_284", "slot": "ad-8", "ts": 1700000284, "ctx": {"seg": [2, 4, 4], "v": "xxxxxxxxxxxx"}},{"event": "impression_285", "slot": "ad-9", "ts": 1700000285, "ctx": {"seg": [0, 0, 5], "v": "xxxxxxxxxxxxx"}},{"event": "impression_286", "slot": "ad-10", "ts": 1700000286, "ctx": {"seg": [1, 1, 6], "v": "xxxxxxxxxxxxxx"}},{"event": "impression_287", "slot": "ad-11", "ts": 1700000287, "ctx": {"seg": [2, 2, 0], "v": "xxxxxxxxxxxxxxx"}},{"event": "impression_288", "slot": "ad-0", "ts": 1700000288, "ctx": {"seg": [0, 3, 1], "v": "xxxxxxxxxxxxxxxx"}},{"event": "impression_289", "slot": "ad-1", "ts": 1700000289, "ctx": {"seg": [1, 4, 2], "v": ""}},{"event": "impression_290", "slot": "ad-2", "ts": 1700000290, "ctx": {"seg": [2, 0, 3], "v": "x"}},{"event": "impression_291", "slot": "ad-3", "ts": 1700000291, "ctx": {"seg": [0, 1, 4], "v": "xx"}},{"event": "impression_292", "slot": "ad-4", "ts": 1700000292, "ctx": {"seg": [1, 2, 5], "v": "xxx"}},{"event": "impression_293", "slot": "ad-5", "ts": 1700000293, "ctx": {"seg": [2, 3, 6], "v": "xxxx"}}];</script>
+</head><body>
+<header><nav class="main-nav"><ul><li><a href="/section/maps/0">Maps 0</a></li><li><a href="/section/tides/1">Tides 1</a></li><li><a href="/section/weather/2">Weather 2</a></li><li><a href="/section/boats/3">Boats 3</a></li><li><a href="/section/gear/4">Gear 4</a></li><li><a href="/section/safety/5">Safety 5</a></li><li><a href="/section/podcast/6">Podcast 6</a></li><li><a href="/section/shop/7">Shop 7</a></li><li><a href="/section/about/8">About 8</a></li><li><a href="/section/contact/9">Contact 9</a></li><li><a href="/section/maps/10">Maps 10</a></li><li><a href="/section/tides/11">Tides 11</a></li><li><a href="/section/weather/12">Weather 12</a></li><li><a href="/section/boats/13">Boats 13</a></li><li><a href="/section/gear/14">Gear 14</a></li><li><a href="/section/safety/15">Safety 15</a></li><li><a href="/section/podcast/16">Podcast 16</a></li><li><a href="/section/shop/17">Shop 17</a></li><li><a href="/section/about/18">About 18</a></li><li><a href="/section/contact/19">Contact 19</a></li><li><a href="/section/maps/20">Maps 20</a></li><li><a href="/section/tides/21">Tides 21</a></li><li><a href="/section/weather/22">Weather 22</a></li><li><a href="/section/boats/23">Boats 23</a></li><li><a href="/section/gear/24">Gear 24</a></li><li><a href="/section/safety/25">Safety 25</a></li><li><a href="/section/podcast/26">Podcast 26</a></li><li><a href="/section/shop/27">Shop 27</a></li><li><a href="/section/about/28">About 28</a></li><li><a href="/section/contact/29">Contact 29</a></li><li><a href="/section/maps/30">Maps 30</a></li><li><a href="/section/tides/31">Tides 31</a></li><li><a href="/section/weather/32">Weather 32</a></li><li><a href="/section/boats/33">Boats 33</a></li><li><a href="/section/gear/34">Gear 34</a></li><li><a href="/section/safety/35">Safety 35</a></li><li><a href="/section/podcast/36">Podcast 36</a></li><li><a href="/section/shop/37">Shop 37</a></li><li><a href="/section/about/38">About 38</a></li><li><a href="/section/contact/39">Contact 39</a></li><li><a href="/section/maps/40">Maps 40</a></li><li><a href="/section/tides/41">Tides 41</a></li><li><a href="/section/weather/42">Weather 42</a></li><li><a href="/section/boats/43">Boats 43</a></li><li><a href="/section/gear/44">Gear 44</a></li><li><a href="/section/safety/45">Safety 45</a></li><li><a href="/section/podcast/46">Podcast 46</a></li><li><a href="/section/shop/47">Shop 47</a></li><li><a href="/section/about/48">About 48</a></li><li><a href="/section/contact/49">Contact 49</a></li><li><a href="/section/maps/50">Maps 50</a></li><li><a href="/section/tides/51">Tides 51</a></li><li><a href="/section/weather/52">Weather 52</a></li><li><a href="/section/boats/53">Boats 53</a></li><li><a href="/section/gear/54">Gear 54</a></li><li><a href="/section/safety/55">Safety 55</a></li><li><a href="/section/podcast/56">Podcast 56</a></li><li><a href="/section/shop/57">Shop 57</a></li><li><a href="/section/about/58">About 58</a></li><li><a href="/section/contact/59">Contact 59</a></li></ul></nav><svg class="icon" viewBox="0 0 24 24"><path d="M0 2 L22 0 L4 22 Z M12 12 L0 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M1 2 L22 1 L4 22 Z M12 12 L1 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M2 2 L22 2 L4 22 Z M12 12 L2 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M3 2 L22 3 L4 22 Z M12 12 L3 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M4 2 L22 4 L4 22 Z M12 12 L4 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M5 2 L22 5 L4 22 Z M12 12 L5 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M6 2 L22 6 L4 22 Z M12 12 L6 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M7 2 L22 7 L4 22 Z M12 12 L7 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M8 2 L22 8 L4 22 Z M12 12 L8 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M9 2 L22 9 L4 22 Z M12 12 L9 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M10 2 L22 10 L4 22 Z M12 12 L10 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M11 2 L22 11 L4 22 Z M12 12 L11 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M12 2 L22 12 L4 22 Z M12 12 L12 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M13 2 L22 13 L4 22 Z M12 12 L13 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M14 2 L22 14 L4 22 Z M12 12 L14 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M15 2 L22 15 L4 22 Z M12 12 L15 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M16 2 L22 16 L4 22 Z M12 12 L16 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M17 2 L22 17 L4 22 Z M12 12 L17 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M18 2 L22 18 L4 22 Z M12 12 L18 9 Z"/></svg><svg class="icon" viewBox="0 0 24 24"><path d="M19 2 L22 19 L4 22 Z M12 12 L19 9 Z"/></svg></header>
+<div class="docs-layout"><nav class="toc"><ul><li><a href="#overview">Overview</a></li><li><a href="#installation">Installation</a></li><li><a href="#quick-start">Quick start</a></li><li><a href="#configuration">Configuration</a></li><li><a href="#reading-stations">Reading stations</a></li><li><a href="#predictions">Predictions</a></li><li><a href="#caching">Caching</a></li><li><a href="#error-handling">Error handling</a></li><li><a href="#time-zones">Time zones</a></li><li><a href="#units">Units</a></li><li><a href="#testing">Testing</a></li><li><a href="#migration-from-version-1">Migration from version 1</a></li><li><a href="#deprecated-apis">Deprecated APIs</a></li><li><a href="#support">Support</a></li></ul></nav>
+<main>
+<h1 id="overview">Overview</h1>
+<p>The Tide Kit framework turns raw station readings into predictions your app can chart, filter and cache. It is organised around three types: a station catalogue, a reading store and a prediction engine. This guide covers all three, from installation to deployment. Each section below stands alone, so you can jump straight to the part you need. Where a topic depends on another, it says so near the top and links to it. Most apps need only the defaults. Reach for the options in this section when you have measured a problem, such as slow first launch, a large cache or a station with unusual data.</p>
+<p>The behaviour described for overview is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<h2 id="installation">Installation</h2>
+<p>Add the package to your project with Swift Package Manager. In Xcode choose File, Add Package Dependencies, then enter the repository address. Select the TideKit product for your app target. The framework supports iOS 17 and later and has no third-party dependencies. Most apps need only the defaults. Reach for the options in this section when you have measured a problem, such as slow first launch, a large cache or a station with unusual data. Keep the number of live stores small. A store is cheap to create but each one owns a cache directory and a refresh timer, so one per app is almost always enough.</p>
+<p>The behaviour described for installation is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<h2 id="quick-start">Quick start</h2>
+<p>Create a store, ask it for a station and request today's predictions. The first call fetches from the network; later calls are answered from the cache until the data expires. Keep the number of live stores small. A store is cheap to create but each one owns a cache directory and a refresh timer, so one per app is almost always enough. Each section below stands alone, so you can jump straight to the part you need. Where a topic depends on another, it says so near the top and links to it.</p>
+<p>The behaviour described for quick start is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<pre><code class="language-swift">import TideKit
+
+let store = TideStore()
+let station = try await store.station(id: "8443970")
+let today = try await store.predictions(for: station, on: .now)
+for high in today.highs {
+    print(high.time, high.height)
+}
+// step 0: handle the result for slot 0
+// step 1: handle the result for slot 1
+// step 2: handle the result for slot 2
+// step 3: handle the result for slot 3
+// step 4: handle the result for slot 4
+// step 5: handle the result for slot 5
+// step 6: handle the result for slot 6
+// step 7: handle the result for slot 7
+// step 8: handle the result for slot 8
+// step 9: handle the result for slot 9
+// step 10: handle the result for slot 10
+// step 11: handle the result for slot 11
+// step 12: handle the result for slot 12
+// step 13: handle the result for slot 13
+// step 14: handle the result for slot 14
+// step 15: handle the result for slot 15
+// step 16: handle the result for slot 16
+// step 17: handle the result for slot 17
+// step 18: handle the result for slot 18
+// step 19: handle the result for slot 19
+// step 20: handle the result for slot 20
+// step 21: handle the result for slot 21
+// step 22: handle the result for slot 22
+// step 23: handle the result for slot 23
+// step 24: handle the result for slot 24
+// step 25: handle the result for slot 25
+// step 26: handle the result for slot 26
+// step 27: handle the result for slot 27
+// step 28: handle the result for slot 28
+// step 29: handle the result for slot 29</code></pre>
+<h2 id="configuration">Configuration</h2>
+<p>Configuration lives in a single value type. Every field has a default, so you only set what you want to change. The cache directory defaults to the app's Caches folder and the refresh interval to six hours. Each section below stands alone, so you can jump straight to the part you need. Where a topic depends on another, it says so near the top and links to it. Most apps need only the defaults. Reach for the options in this section when you have measured a problem, such as slow first launch, a large cache or a station with unusual data.</p>
+<p>The behaviour described for configuration is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<pre><code class="language-swift">var configuration = TideConfiguration()
+configuration.refreshInterval = .hours(3)
+configuration.cacheDirectory = cachesURL.appending(path: "Tides")
+configuration.client = URLSessionClient(timeout: 15)
+let store = TideStore(configuration: configuration)
+configuration.option0 = 0
+configuration.option1 = 1
+configuration.option2 = 2
+configuration.option3 = 3
+configuration.option4 = 4
+configuration.option5 = 5
+configuration.option6 = 6
+configuration.option7 = 7
+configuration.option8 = 8
+configuration.option9 = 9
+configuration.option10 = 10
+configuration.option11 = 11
+configuration.option12 = 12
+configuration.option13 = 13
+configuration.option14 = 14
+configuration.option15 = 15
+configuration.option16 = 16
+configuration.option17 = 17
+configuration.option18 = 18
+configuration.option19 = 19
+configuration.option20 = 20
+configuration.option21 = 21
+configuration.option22 = 22
+configuration.option23 = 23
+configuration.option24 = 24
+configuration.option25 = 25
+configuration.option26 = 26
+configuration.option27 = 27
+configuration.option28 = 28
+configuration.option29 = 29</code></pre>
+<h2 id="reading-stations">Reading stations</h2>
+<p>Stations are identified by a short string id. Use the catalogue to search by name or by distance from a coordinate. Results are sorted by distance when a coordinate is supplied and alphabetically otherwise. Most apps need only the defaults. Reach for the options in this section when you have measured a problem, such as slow first launch, a large cache or a station with unusual data. Keep the number of live stores small. A store is cheap to create but each one owns a cache directory and a refresh timer, so one per app is almost always enough.</p>
+<p>The behaviour described for reading stations is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<h2 id="predictions">Predictions</h2>
+<p>A prediction is a list of heights at fixed intervals plus the times of each high and low water. Heights are in metres above chart datum. Convert to feet at display time rather than storing converted values. Keep the number of live stores small. A store is cheap to create but each one owns a cache directory and a refresh timer, so one per app is almost always enough. Each section below stands alone, so you can jump straight to the part you need. Where a topic depends on another, it says so near the top and links to it. Each prediction covers one calendar day in the station's time zone. The engine interpolates between the harmonic constituents published for the station, so a prediction for any date within ten years is available without another network request. The engine interpolates between the harmonic constituents published for the station, so a prediction for any date within ten years is available without another network request. The engine interpolates between the harmonic constituents published for the station, so a prediction for any date within ten years is available without another network request. </p>
+<p>The behaviour described for predictions is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<h2 id="caching">Caching</h2>
+<p>The reading store keeps one file per station per day. Files are written atomically and named by a hash of the station id, so an unusual id can never escape the cache directory. Expired files are removed on launch. Each section below stands alone, so you can jump straight to the part you need. Where a topic depends on another, it says so near the top and links to it. Most apps need only the defaults. Reach for the options in this section when you have measured a problem, such as slow first launch, a large cache or a station with unusual data. Cache entries record when they were fetched, and the store compares that against the refresh interval on every read. Cache entries record when they were fetched, and the store compares that against the refresh interval on every read. Cache entries record when they were fetched, and the store compares that against the refresh interval on every read. Cache entries record when they were fetched, and the store compares that against the refresh interval on every read. </p>
+<p>The behaviour described for caching is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<h2 id="error-handling">Error handling</h2>
+<p>Network failures surface as TideError.offline, malformed responses as TideError.unreadable and unknown stations as TideError.noSuchStation. Handle offline by showing the cached data with a banner. Most apps need only the defaults. Reach for the options in this section when you have measured a problem, such as slow first launch, a large cache or a station with unusual data. Keep the number of live stores small. A store is cheap to create but each one owns a cache directory and a refresh timer, so one per app is almost always enough.</p>
+<p>The behaviour described for error handling is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<pre><code class="language-swift">do {
+    let day = try await store.predictions(for: station, on: date)
+    show(day)
+} catch TideError.offline {
+    showCached(for: station)
+} catch TideError.noSuchStation(let id) {
+    showMissing(id)
+} catch {
+    showGeneric(error)
+}
+</code></pre>
+<h3 id="time-zones">Time zones</h3>
+<p>Predictions are returned in the station's local time zone. Store the time zone identifier alongside each prediction and format with a DateFormatter that uses it, or the labels will drift by an hour across daylight saving changes. Keep the number of live stores small. A store is cheap to create but each one owns a cache directory and a refresh timer, so one per app is almost always enough. Each section below stands alone, so you can jump straight to the part you need. Where a topic depends on another, it says so near the top and links to it.</p>
+<p>The behaviour described for time zones is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<h3 id="units">Units</h3>
+<p>Use Measurement values and let the system format them. Avoid hard-coding the unit symbol; users expect their locale's convention. Each section below stands alone, so you can jump straight to the part you need. Where a topic depends on another, it says so near the top and links to it. Most apps need only the defaults. Reach for the options in this section when you have measured a problem, such as slow first launch, a large cache or a station with unusual data.</p>
+<p>The behaviour described for units is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<h2 id="testing">Testing</h2>
+<p>Inject a fake client to keep tests offline. The framework ships a RecordedClient that replays captured responses from JSON files, which makes tests fast and deterministic. Most apps need only the defaults. Reach for the options in this section when you have measured a problem, such as slow first launch, a large cache or a station with unusual data. Keep the number of live stores small. A store is cheap to create but each one owns a cache directory and a refresh timer, so one per app is almost always enough.</p>
+<p>The behaviour described for testing is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<pre><code class="language-swift">let client = RecordedClient(directory: fixturesURL)
+let store = TideStore(configuration: .init(client: client))
+let day = try await store.predictions(for: station, on: fixedDate)
+#expect(day.highs.count == 2)
+#expect(day.heights[0] &gt; 0)
+#expect(day.heights[1] &gt; 0)
+#expect(day.heights[2] &gt; 0)
+#expect(day.heights[3] &gt; 0)
+#expect(day.heights[4] &gt; 0)
+#expect(day.heights[5] &gt; 0)
+#expect(day.heights[6] &gt; 0)
+#expect(day.heights[7] &gt; 0)
+#expect(day.heights[8] &gt; 0)
+#expect(day.heights[9] &gt; 0)
+#expect(day.heights[10] &gt; 0)
+#expect(day.heights[11] &gt; 0)
+#expect(day.heights[12] &gt; 0)
+#expect(day.heights[13] &gt; 0)
+#expect(day.heights[14] &gt; 0)
+#expect(day.heights[15] &gt; 0)
+#expect(day.heights[16] &gt; 0)
+#expect(day.heights[17] &gt; 0)
+#expect(day.heights[18] &gt; 0)
+#expect(day.heights[19] &gt; 0)
+#expect(day.heights[20] &gt; 0)
+#expect(day.heights[21] &gt; 0)
+#expect(day.heights[22] &gt; 0)
+#expect(day.heights[23] &gt; 0)
+#expect(day.heights[24] &gt; 0)
+#expect(day.heights[25] &gt; 0)
+#expect(day.heights[26] &gt; 0)
+#expect(day.heights[27] &gt; 0)
+#expect(day.heights[28] &gt; 0)
+#expect(day.heights[29] &gt; 0)</code></pre>
+<h2 id="migration-from-version-1">Migration from version 1</h2>
+<p>Version 2 renames the store type and replaces completion handlers with async functions. A compatibility shim keeps the old names for one release; plan to remove it before the next major version. Keep the number of live stores small. A store is cheap to create but each one owns a cache directory and a refresh timer, so one per app is almost always enough. Each section below stands alone, so you can jump straight to the part you need. Where a topic depends on another, it says so near the top and links to it.</p>
+<p>The behaviour described for migration from version 1 is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<h4 id="deprecated-apis">Deprecated APIs</h4>
+<p>The synchronous loader and the notification-based refresh are deprecated and will be removed in version 3. Each section below stands alone, so you can jump straight to the part you need. Where a topic depends on another, it says so near the top and links to it. Most apps need only the defaults. Reach for the options in this section when you have measured a problem, such as slow first launch, a large cache or a station with unusual data.</p>
+<p>The behaviour described for deprecated apis is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+<h2 id="support">Support</h2>
+<p>Report problems through the issue tracker. Include the framework version, the station id and a short description of what you expected to happen. Most apps need only the defaults. Reach for the options in this section when you have measured a problem, such as slow first launch, a large cache or a station with unusual data. Keep the number of live stores small. A store is cheap to create but each one owns a cache directory and a refresh timer, so one per app is almost always enough.</p>
+<p>The behaviour described for support is the same on every supported platform and does not depend on the device's locale, apart from the formatting of numbers and dates.</p>
+
+</main>
+</div>
+<footer class="site-footer"><p>&copy; 2026 Harbor Notes. All rights reserved.</p><ul><li><a href="/legal/0">Legal page 0</a></li><li><a href="/legal/1">Legal page 1</a></li><li><a href="/legal/2">Legal page 2</a></li><li><a href="/legal/3">Legal page 3</a></li><li><a href="/legal/4">Legal page 4</a></li><li><a href="/legal/5">Legal page 5</a></li><li><a href="/legal/6">Legal page 6</a></li><li><a href="/legal/7">Legal page 7</a></li><li><a href="/legal/8">Legal page 8</a></li><li><a href="/legal/9">Legal page 9</a></li><li><a href="/legal/10">Legal page 10</a></li><li><a href="/legal/11">Legal page 11</a></li><li><a href="/legal/12">Legal page 12</a></li><li><a href="/legal/13">Legal page 13</a></li><li><a href="/legal/14">Legal page 14</a></li><li><a href="/legal/15">Legal page 15</a></li><li><a href="/legal/16">Legal page 16</a></li><li><a href="/legal/17">Legal page 17</a></li><li><a href="/legal/18">Legal page 18</a></li><li><a href="/legal/19">Legal page 19</a></li><li><a href="/legal/20">Legal page 20</a></li><li><a href="/legal/21">Legal page 21</a></li><li><a href="/legal/22">Legal page 22</a></li><li><a href="/legal/23">Legal page 23</a></li><li><a href="/legal/24">Legal page 24</a></li><li><a href="/legal/25">Legal page 25</a></li><li><a href="/legal/26">Legal page 26</a></li><li><a href="/legal/27">Legal page 27</a></li><li><a href="/legal/28">Legal page 28</a></li><li><a href="/legal/29">Legal page 29</a></li><li><a href="/legal/30">Legal page 30</a></li><li><a href="/legal/31">Legal page 31</a></li><li><a href="/legal/32">Legal page 32</a></li><li><a href="/legal/33">Legal page 33</a></li><li><a href="/legal/34">Legal page 34</a></li><li><a href="/legal/35">Legal page 35</a></li><li><a href="/legal/36">Legal page 36</a></li><li><a href="/legal/37">Legal page 37</a></li><li><a href="/legal/38">Legal page 38</a></li><li><a href="/legal/39">Legal page 39</a></li></ul></footer>
+</body></html>

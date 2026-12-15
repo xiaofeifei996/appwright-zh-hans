@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "title": "Widget", "role": "symbol", "roleHeading": "Structure",
+    "modules": [{"name": "FakeKit"}],
+    "platforms": [
+      {"name": "iOS", "introducedAt": "13.0"},
+      {"name": "macOS", "introducedAt": "10.15", "deprecated": true},
+      {"name": "visionOS", "introducedAt": "1.0", "beta": true}
+    ]
+  },
+  "abstract": [{"type": "text", "text": "A made-up thing that does nothing real."}],
+  "primaryContentSections": [
+    {"kind": "declarations", "declarations": [{"languages": ["swift"], "platforms": ["iOS"], "tokens": [
+      {"kind": "keyword", "text": "struct"}, {"kind": "text", "text": " "}, {"kind": "identifier", "text": "Widget"}]}]},
+    {"kind": "mentions", "mentions": ["doc://com.example.FakeKit/documentation/FakeKit/Mentioned"]},
+    {"kind": "content", "content": [
+      {"type": "heading", "level": 2, "anchor": "overview", "text": "Overview"},
+      {"type": "paragraph", "inlineContent": [
+        {"type": "text", "text": "Create a widget with "},
+        {"type": "codeVoice", "code": "Widget()"},
+        {"type": "text", "text": " and place it in a "},
+        {"type": "reference", "identifier": "doc://com.example.FakeKit/documentation/FakeKit/Gadget", "isActive": true},
+        {"type": "text", "text": ". See also "},
+        {"type": "reference", "identifier": "https://evil.example/phish", "isActive": true},
+        {"type": "text", "text": "."}]},
+      {"type": "paragraph", "inlineContent": [{"type": "image", "identifier": "widget-hero.png"}]},
+      {"type": "unorderedList", "items": [
+        {"content": [{"type": "paragraph", "inlineContent": [{"type": "strong", "inlineContent": [{"type": "text", "text": "Fast."}]}, {"type": "text", "text": " Spins quickly."}]}]},
+        {"content": [{"type": "paragraph", "inlineContent": [{"type": "emphasis", "inlineContent": [{"type": "text", "text": "Quiet."}]}, {"type": "text", "text": " Hums softly."}]}]}]},
+      {"type": "codeListing", "syntax": "swift", "code": ["Widget()", "    .spin()"]},
+      {"type": "video", "identifier": "widget.mp4"},
+      {"type": "mysteryBlock", "content": [{"type": "paragraph", "inlineContent": [{"type": "text", "text": "Inside unknown."}]}]}
+    ]}
+  ],
+  "topicSections": [
+    {"title": "Creating widgets", "identifiers": [
+      "doc://com.example.FakeKit/documentation/FakeKit/Widget/init(size:)",
+      "doc://com.example.FakeKit/documentation/FakeKit/Gadget",
+      "doc://com.example.FakeKit/documentation/FakeKit/Missing"]}
+  ],
+  "seeAlsoSections": [
+    {"title": "Related", "identifiers": ["doc://com.example.FakeKit/documentation/FakeKit/Gizmo", "https://evil.example/phish"]}
+  ],
+  "references": {
+    "doc://com.example.FakeKit/documentation/FakeKit/Widget/init(size:)": {"type": "topic", "title": "init(size:)", "url": "/documentation/fakekit/widget/init(size:)"},
+    "doc://com.example.FakeKit/documentation/FakeKit/Gadget": {"type": "topic", "title": "Gadget", "url": "/documentation/fakekit/gadget"},
+    "doc://com.example.FakeKit/documentation/FakeKit/Gizmo": {"type": "topic", "title": "Gizmo", "url": "/documentation/fakekit/gizmo"},
+    "https://evil.example/phish": {"type": "link", "title": "Totally Safe Link", "url": "https://evil.example/phish"},
+    "widget-hero.png": {"type": "image", "alt": "hero", "variants": [{"url": "/images/x.png", "traits": ["2x"]}]}
+  }
+}

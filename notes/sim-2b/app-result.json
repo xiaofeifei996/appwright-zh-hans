@@ -1,0 +1,59 @@
+{
+  "availableAtStartBytes" : 0,
+  "config" : {
+    "bundleIdMode" : "fixed",
+    "cache" : "cold",
+    "sample" : "app",
+    "target" : "sim"
+  },
+  "guest" : {
+    "appName" : "App",
+    "appPath" : "~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165315Z-app-sim-cold/App.app",
+    "buildNumber" : 1,
+    "bundleId" : "studio.blackpaw.guest.app",
+    "bundleIdMode" : "fixed",
+    "ipaBytes" : 102529,
+    "ipaPath" : "~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165315Z-app-sim-cold/app-b1.ipa",
+    "milliseconds" : 1.9239999999999999
+  },
+  "handoff" : {
+    "bundleId" : "studio.blackpaw.guest.app",
+    "canOpenURL" : false,
+    "events" : 11,
+    "installOpenResult" : false,
+    "installURL" : "livecontainer://install?url=http://127.0.0.1:62099/app-b1.ipa",
+    "ipaBytes" : 102529,
+    "ipaServedCount" : 1,
+    "method" : "url-scheme-install",
+    "serverPort" : 62099,
+    "serverRequestCount" : 2
+  },
+  "ledgerPeakFootprintBytes" : 780340320,
+  "moduleCacheBytes" : 178106368,
+  "osVersion" : "Version 27.2 (Build 24B8117)",
+  "outputBytes" : 101104,
+  "runDirectory" : "~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165315Z-app-sim-cold",
+  "runIndexInProcess" : 1,
+  "spawnProbe" : {
+    "childExitStatus" : 42,
+    "spawnErrno" : "OK",
+    "spawnReturn" : 0
+  },
+  "stages" : [
+    {
+      "exitCode" : 0,
+      "milliseconds" : 32879.808875000002,
+      "minAvailableBytes" : 0,
+      "name" : "frontend",
+      "peakFootprintBytes" : 778112096
+    },
+    {
+      "exitCode" : 0,
+      "milliseconds" : 201.45420799999999,
+      "minAvailableBytes" : 0,
+      "name" : "link",
+      "peakFootprintBytes" : 45845888
+    }
+  ],
+  "succeeded" : true
+}

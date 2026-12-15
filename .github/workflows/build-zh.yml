@@ -1,0 +1,157 @@
+name: Build Appwright zh-Hans IPA
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_tag:
+        description: "Version tag (sN or vMAJOR.MINOR[.PATCH]+BUILD)"
+        required: true
+        default: "v1.0+52"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-ipa-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build unsigned zh-Hans IPA
+    runs-on: macos-14
+    timeout-minutes: 360
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Runner inventory
+        run: |
+          sw_vers
+          ls /Applications
+          xcodebuild -version || true
+          df -h /
+          sysctl -n hw.ncpu
+
+      - name: Select the newest Xcode 27
+        run: |
+          set -euo pipefail
+          pick=$(ls -d /Applications/Xcode_27*.app 2>/dev/null | sort -V | tail -1 || true)
+          if [ -z "$pick" ]; then pick=/Applications/Xcode.app; fi
+          echo "using $pick"
+          sudo xcode-select -s "$pick/Contents/Developer"
+          xcodebuild -version
+          swift --version
+
+      - name: Reclaim disk space
+        run: |
+          set -euo pipefail
+          keep=$(sudo xcode-select -p | sed 's|/Contents/Developer||')
+          for app in /Applications/Xcode*.app; do
+            [ "$app" = "$keep" ] || sudo rm -rf "$app"
+          done
+          sudo rm -rf "$HOME/Library/Developer/CoreSimulator" || true
+          sudo rm -rf /Library/Developer/CoreSimulator/Profiles/Runtimes/* || true
+          df -h /
+
+      - name: Install build tools
+        run: |
+          brew install cmake ninja xcodegen
+          cmake --version && ninja --version && xcodegen --version
+
+      - name: Fetch pinned Swift sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config --global http.version HTTP/1.1
+          clone_repo() {
+            local url=$1 destination=$2 attempt
+            shift 2
+            for attempt in 1 2 3; do
+              rm -rf "$destination"
+              git clone "$@" "$url" "$destination" && return 0
+              sleep $((attempt * 15))
+            done
+            return 1
+          }
+          retry() {
+            local attempt
+            for attempt in 1 2 3; do
+              "$@" && return 0
+              sleep $((attempt * 15))
+            done
+            return 1
+          }
+          mkdir -p work/src
+          clone_repo https://github.com/swiftlang/swift.git work/src/swift --filter=blob:none --branch swift-6.4.2-RELEASE --single-branch
+          clone_repo https://github.com/swiftlang/llvm-project.git work/src/llvm-project --filter=blob:none --branch swift-6.4.2-RELEASE --single-branch
+          clone_repo https://github.com/swiftlang/swift-corelibs-libdispatch.git work/src/swift-corelibs-libdispatch --filter=blob:none --branch swift-6.4.2-RELEASE --single-branch
+          git init work/src/swift-syntax
+          git -C work/src/swift-syntax remote add origin https://github.com/swiftlang/swift-syntax.git
+          retry git -C work/src/swift-syntax fetch --depth 1 origin 050f1a346fbbac0ca2cfb15a95274f7bd1cf0ccf
+          git -C work/src/swift-syntax checkout --detach FETCH_HEAD
+          git init work/src/cmark
+          git -C work/src/cmark remote add origin https://github.com/swiftlang/swift-cmark.git
+          retry git -C work/src/cmark fetch --depth 1 origin 924936d0427cb25a61169739a7660230bffa6ea6
+          git -C work/src/cmark checkout --detach FETCH_HEAD
+          git init work/src/swift-experimental-string-processing
+          git -C work/src/swift-experimental-string-processing remote add origin https://github.com/swiftlang/swift-experimental-string-processing.git
+          retry git -C work/src/swift-experimental-string-processing fetch --depth 1 origin 7581e7b803d2ccc58409e45e1bfde40146cb8e41
+          git -C work/src/swift-experimental-string-processing checkout --detach FETCH_HEAD
+          git -C work/src/swift apply "$PWD/patches/swift-0001-compiler-swiftsyntax-static-option.patch"
+          git -C work/src/llvm-project apply "$PWD/patches/llvm-0001-lld-macho-remove-platform-killswitch.patch"
+          df -h /
+
+      - name: Build host tools
+        env:
+          JOBS_N: "3"
+        run: scripts/build-host.sh
+
+      - name: Build device toolchain
+        env:
+          JOBS_N: "3"
+        run: scripts/build-ios.sh ios
+
+      - name: Package device toolchain
+        run: scripts/package-toolchain.sh ios
+
+      - name: Assemble runtime resources
+        run: |
+          scripts/make-resource-dir.sh
+          scripts/retag-plugins.sh ios
+
+      - name: Build IPA
+        run: scripts/build-device-ipa.sh "${{ inputs.build_tag }}"
+
+      - name: Verify IPA
+        shell: bash
+        run: |
+          set -euo pipefail
+          ipa=$(find work/dist -maxdepth 1 -name '*.ipa' -print -quit)
+          test -n "$ipa"
+          scripts/check-ipa-signable.sh "$ipa"
+          shasum -a 256 "$ipa" | tee "$ipa.sha256"
+          unzip -t "$ipa" > /dev/null
+          unzip -l "$ipa" | grep -c 'zh-Hans.lproj/Localizable.strings'
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: Appwright-zh-Hans-${{ inputs.build_tag }}
+          path: |
+            work/dist/*.ipa
+            work/dist/*.ipa.sha256
+            work/dist/*.sha
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload logs on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs-${{ inputs.build_tag }}
+          path: |
+            work/*.log
+            work/build/**/*.log
+          if-no-files-found: ignore
+          retention-days: 7

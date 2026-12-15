@@ -1,0 +1,7 @@
+Archive:  ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165423Z-macros-sim-warm/macros-b2.ipa
+Zip file size: 270264 bytes, number of entries: 4
+drwxr-xr-x  2.0 unx        0 b- stor 80-Jan-01 00:00 Payload/
+drwxr-xr-x  2.0 unx        0 b- stor 80-Jan-01 00:00 Payload/Macros.app/
+-rw-r--r--  2.0 unx      976 b- stor 80-Jan-01 00:00 Payload/Macros.app/Info.plist
+-rwxr-xr-x  2.0 unx   268800 b- stor 80-Jan-01 00:00 Payload/Macros.app/Macros
+4 files, 269776 bytes uncompressed, 269776 bytes compressed:  0.0%

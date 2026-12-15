@@ -1,0 +1,24 @@
+data: {"id":"chatcmpl-1","object":"chat.completion.chunk","created":1786000000,"model":"gpt-5.5-2026-04-23","choices":[{"index":0,"delta":{"role":"assistant","content":""},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-1","object":"chat.completion.chunk","created":1786000000,"model":"gpt-5.5-2026-04-23","choices":[{"index":0,"delta":{"content":"Writing "},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-1","object":"chat.completion.chunk","created":1786000000,"model":"gpt-5.5-2026-04-23","choices":[{"index":0,"delta":{"content":"the view."},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-1","object":"chat.completion.chunk","created":1786000000,"model":"gpt-5.5-2026-04-23","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"name":"write_file","arguments":""},"id":"call_abc","type":"function"}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-1","object":"chat.completion.chunk","created":1786000000,"model":"gpt-5.5-2026-04-23","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"{\"na"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-1","object":"chat.completion.chunk","created":1786000000,"model":"gpt-5.5-2026-04-23","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"me\":\"Content"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-1","object":"chat.completion.chunk","created":1786000000,"model":"gpt-5.5-2026-04-23","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"View.swift\",\"con"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-1","object":"chat.completion.chunk","created":1786000000,"model":"gpt-5.5-2026-04-23","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"tents\":\"Text(\\\"hi\\\")\""}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-1","object":"chat.completion.chunk","created":1786000000,"model":"gpt-5.5-2026-04-23","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"}"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-1","object":"chat.completion.chunk","created":1786000000,"model":"gpt-5.5-2026-04-23","choices":[{"index":0,"delta":{},"finish_reason":"tool_calls"}]}
+
+data: {"id":"chatcmpl-1","object":"chat.completion.chunk","created":1786000000,"model":"gpt-5.5-2026-04-23","choices":[],"usage":{"prompt_tokens":1000,"completion_tokens":50,"total_tokens":1050,"prompt_tokens_details":{"cached_tokens":600}}}
+
+data: [DONE]
+

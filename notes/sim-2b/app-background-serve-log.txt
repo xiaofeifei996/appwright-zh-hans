@@ -1,0 +1,18 @@
+[11:55:17.049] handoff: run tapped: bundleId=studio.blackpaw.guest.app ipa=102529B
+[11:55:17.051] handoff: background task began
+[11:55:17.054] handoff: server listening on 127.0.0.1:62320/app-b4.ipa
+[11:55:17.058] handoff: open livecontainer://install?url=http://127.0.0.1:62320/app-b4.ipa (canOpenURL=false)
+[11:55:17.063] handoff: open returned false
+[11:55:17.479] handoff: app inactive
+[11:55:18.282] handoff: app background
+[11:55:20.598] handoff: request #1 GET /app-b4.ipa -> 200 (102529B body)
+[11:55:20.603] handoff: response #1 sent: full IPA
+[11:55:32.750] handoff: request #2 GET /app-b4.ipa -> 200 (102529B body)
+[11:55:32.756] handoff: response #2 sent: full IPA
+[11:55:44.580] handoff: background task expiring
+[11:55:44.582] handoff: stopping server (background task expired)
+[11:55:44.583] handoff: background task ended
+curl from host while host app backgrounded (guest app in front):
+t+3s: http=200 102529 B, bytes match
+t+15s: http=200 102529 B, bytes match
+t+40s: connection refused (background task expired at ~26 s, server stopped)

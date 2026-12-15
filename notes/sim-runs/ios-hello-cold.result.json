@@ -1,0 +1,35 @@
+{
+ "availableAtStartBytes": 0,
+ "config": {
+  "cache": "cold",
+  "sample": "hello",
+  "target": "ios"
+ },
+ "ledgerPeakFootprintBytes": 773786720,
+ "moduleCacheBytes": 16932864,
+ "osVersion": "Version 27.2 (Build 24B8117)",
+ "outputBytes": 50280,
+ "runDirectory": "Documents/runs/<ts>",
+ "spawnProbe": {
+  "childExitStatus": 42,
+  "spawnErrno": "OK",
+  "spawnReturn": 0
+ },
+ "stages": [
+  {
+   "exitCode": 0,
+   "milliseconds": 12316.145166,
+   "minAvailableBytes": 0,
+   "name": "frontend",
+   "peakFootprintBytes": 771165280
+  },
+  {
+   "exitCode": 0,
+   "milliseconds": 17.858458,
+   "minAvailableBytes": 0,
+   "name": "link",
+   "peakFootprintBytes": 33787096
+  }
+ ],
+ "succeeded": true
+}

@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# Run a command with APPLE_DOWNLOAD_COOKIE set: a Cookie header value for download.developer.apple.com.
+#
+# usage: scripts/sdk-index/with-apple-cookie <command> [args…]
+#
+# Runs under `op run`, which resolves FASTLANE_SESSION from an op:// reference, so the session is
+# never in argv or on disk. apple_cookie.rb mints the cookie with one listDownloads POST and execs
+# the command with it in the environment. On a non-200 it runs blackpaw-fastlane's refresh_session
+# once and retries once, then fails. Needs `op` (OP_SERVICE_ACCOUNT_TOKEN), rbenv Ruby 3.x and the dedicated,
+# pinned blackpaw-fastlane clone (see below); it never runs code from the live agent workspace.
+#
+# Config (environment):
+#   APPLE_OP_VAULT  default appwright-sdk-index   the job's dedicated vault
+#   APPLE_OP_ITEM   default Apple                 holds username, password, FASTLANE_SESSION
+#   APPLE_OP_FIELD  default FASTLANE_SESSION
+#   TWILIO_OP_ITEM  default Twilio                restricted key that reads the 2FA SMS (refresh_session)
+#   BLACKPAW_FASTLANE_PATH  default ~/.cache/appwright-sdk-index/blackpaw-fastlane (never under ~/.leo/agents)
+#   BLACKPAW_FASTLANE_REF   default blackpaw-fastlane.ref: a full commit SHA, checked before anything runs
+# Make or update the clone with `ruby scripts/sdk-index/fastlane_checkout.rb ensure` (the job's first step);
+# with-apple-cookie fails, before op loads any secret, unless HEAD is the pinned commit with no edits.
+# refresh_session is configured from the same vault with blackpaw-fastlane's own settings
+# (BP_OP_VAULT, APPLE_ITEM, TWILIO_ITEM, FASTLANE_USER, SMS_NUMBER); no library change is needed.
+# OP_SERVICE_ACCOUNT_TOKEN must be the job's service account (it needs write access to the Apple item).
+set -euo pipefail
+HERE="$(cd "$(dirname "$0")" && pwd)"
+[ $# -gt 0 ] || { echo "usage: with-apple-cookie <command> [args…]" >&2; exit 2; }
+# Locally (Dionysus) Ruby lives in rbenv. In CI, setup-ruby.sh already put the job's Ruby first on PATH and
+# BUNDLE_PATH/BUNDLE_FROZEN come from fastlane_fetch.sh (via $GITHUB_ENV); the Ghast image also ships an rbenv
+# Ruby 4.x whose shims must not win there, or `bundle exec` can't see the gems the install step put in place.
+if [ "${GITHUB_ACTIONS:-}" != "true" ] && [ -d "$HOME/.rbenv/shims" ]; then export PATH="$HOME/.rbenv/shims:$PATH"; fi
+export FASTLANE_SKIP_UPDATE_CHECK=1
+
+if [ -z "${WITH_APPLE_COOKIE_INNER:-}" ]; then
+  BLACKPAW_FASTLANE_PATH="$(ruby "$HERE/fastlane_checkout.rb" verify)" || exit 1  # before any secret is loaded
+  export BLACKPAW_FASTLANE_PATH
+  VAULT="${APPLE_OP_VAULT:-appwright-sdk-index}"
+  ITEM="${APPLE_OP_ITEM:-Apple}"
+  FIELD="${APPLE_OP_FIELD:-FASTLANE_SESSION}"
+  TWILIO="${TWILIO_OP_ITEM:-Twilio}"
+  export WITH_APPLE_COOKIE_INNER=1 WITH_APPLE_COOKIE_SELF="$HERE/with-apple-cookie"
+  export BP_OP_VAULT="$VAULT" APPLE_ITEM="$ITEM" TWILIO_ITEM="$TWILIO"
+  # op run resolves these references into the child's environment; refresh_session inherits FASTLANE_USER
+  # and SMS_NUMBER (the number Apple texts, which the Twilio key reads).
+  FASTLANE_SESSION="op://$VAULT/$ITEM/$FIELD" FASTLANE_USER="op://$VAULT/$ITEM/username" \
+    SMS_NUMBER="op://$VAULT/$TWILIO/From Number" exec op run -- "$HERE/with-apple-cookie" "$@"
+fi
+
+BUNDLE_GEMFILE="$BLACKPAW_FASTLANE_PATH/Gemfile" exec bundle exec ruby "$HERE/apple_cookie.rb" "$@"

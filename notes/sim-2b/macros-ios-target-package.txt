@@ -1,0 +1,23 @@
+# -target ios guest packaged in-app on the sim (device-layout IPA)
+=== package: Macros.app bundleId=studio.blackpaw.guest.macros ipa=270110B in 3 ms
+Archive:  ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165630Z-macros-ios-cold/macros-b6.ipa
+Zip file size: 270110 bytes, number of entries: 4
+drwxr-xr-x  2.0 unx        0 b- stor 80-Jan-01 00:00 Payload/
+drwxr-xr-x  2.0 unx        0 b- stor 80-Jan-01 00:00 Payload/Macros.app/
+-rw-r--r--  2.0 unx      966 b- stor 80-Jan-01 00:00 Payload/Macros.app/Info.plist
+-rwxr-xr-x  2.0 unx   268656 b- stor 80-Jan-01 00:00 Payload/Macros.app/Macros
+4 files, 269622 bytes uncompressed, 269622 bytes compressed:  0.0%
+      cmd LC_BUILD_VERSION
+  cmdsize 32
+ platform 2
+    minos 17.0
+      sdk 27.2
+Executable=/private/var/folders/lm/y8r86zt976dgpqt2d16fvshr0000gn/T/tmp.nrhyCOy3Mi/Payload/Macros.app/Macros
+Identifier=out
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20400 size=2216 flags=0x20002(adhoc,linker-signed) hashes=66+0 location=embedded
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none

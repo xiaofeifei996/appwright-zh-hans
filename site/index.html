@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Appwright</title>
+<meta name="description" content="Appwright builds SwiftUI apps on your iPhone, with an optional bring-your-own-key AI agent. Open source.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="app-icon.png">
+<link rel="apple-touch-icon" href="app-icon.png">
+<style>
+  :root { color-scheme: light dark; --bg: #fff; --fg: #1d1d1f; --muted: #6e6e73; --rule: #d2d2d7; --link: #0066cc; --code: #f5f5f7; --shot-edge: rgba(0, 0, 0, 0.08); }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000; --fg: #f5f5f7; --muted: #a1a1a6; --rule: #38383a; --link: #2997ff; --code: #1c1c1e; --shot-edge: rgba(255, 255, 255, 0.14); } }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  a { color: var(--link); }
+  .wrap { max-width: 42rem; margin-inline: auto; padding-inline: max(1.25rem, env(safe-area-inset-left)) max(1.25rem, env(safe-area-inset-right)); }
+
+  header { text-align: center; padding-top: 3.5rem; }
+  .icon { display: block; width: 7.5rem; height: 7.5rem; margin: 0 auto 1.25rem; border-radius: 22.5%; box-shadow: 0 0 0 1px var(--shot-edge), 0 6px 20px rgba(0, 0, 0, 0.12); }
+  h1 { font: 700 2.5rem/1.1 -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -0.02em; margin: 0 0 0.5rem; }
+  .tagline { font-size: 1.3rem; line-height: 1.35; color: var(--muted); margin: 0 auto; max-width: 22em; }
+
+  .install { text-align: center; margin-top: 2rem; }
+  .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin: 0 0 0.9rem; }
+  .badges a { display: block; line-height: 0; border-radius: 14px; }
+  .badges img { height: 56px; width: auto; }
+  .hint, .req, .tagline { text-wrap: balance; }
+  .hint { color: var(--muted); font-size: 0.9rem; margin: 0 0 0.6rem; }
+  .source { display: flex; gap: 0.5rem; align-items: stretch; max-width: 31rem; margin: 0 auto; text-align: left; }
+  code { flex: 1; min-width: 0; font: 0.85rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code); padding: 0.65em 0.75em; border-radius: 8px; overflow-wrap: break-word; user-select: all; -webkit-user-select: all; }
+  button { font: inherit; font-size: 0.9rem; padding: 0 1rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg); color: var(--fg); cursor: pointer; }
+  button[hidden] { display: none; }
+  .req { color: var(--muted); font-size: 0.9rem; margin: 1rem 0 0; }
+
+  .shots { display: flex; gap: 1rem; justify-content: safe center; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 1.25rem; padding: 0.5rem 1.25rem 1rem; margin: 2.75rem 0 0; list-style: none; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .shots::-webkit-scrollbar { display: none; }
+  .shots li { flex: 0 0 auto; scroll-snap-align: start; }
+  .shots img { display: block; width: 12.5rem; height: auto; aspect-ratio: 1206 / 2622; border-radius: 1.6rem; box-shadow: 0 0 0 1px var(--shot-edge); background: var(--code); }
+  @media (min-width: 64rem) { .shots img { width: 13.5rem; } }
+
+  .features { list-style: none; padding: 0; margin: 2.25rem 0 0; }
+  .features li { padding: 1rem 0; border-top: 1px solid var(--rule); }
+  .features li:last-child { border-bottom: 1px solid var(--rule); }
+  .features strong { display: block; font-size: 1.05rem; margin-bottom: 0.15rem; }
+  .features span { color: var(--muted); }
+
+  footer { margin: 2.5rem 0 0; padding-bottom: max(3rem, env(safe-area-inset-bottom)); color: var(--muted); font-size: 0.9rem; text-align: center; }
+  footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.5rem; margin-bottom: 0.5rem; }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+<header class="wrap">
+  <img class="icon" src="app-icon.png" width="120" height="120" alt="">
+  <h1>Appwright</h1>
+  <p class="tagline">Build SwiftUI apps on your iPhone.</p>
+</header>
+
+<section class="wrap install" aria-label="Install">
+  <div class="badges">
+    <a href="add/sidestore.html"><picture><source media="(prefers-color-scheme: dark)" srcset="badges/dark/sidestore.svg"><img src="badges/light/sidestore.svg" width="172" height="56" alt="Add to SideStore"></picture></a>
+    <a href="add/altstore.html"><picture><source media="(prefers-color-scheme: dark)" srcset="badges/dark/altstore.svg"><img src="badges/light/altstore.svg" width="172" height="56" alt="Add to AltStore"></picture></a>
+  </div>
+  <p class="hint">Tap a button on your iPhone, or add the source by hand:</p>
+  <div class="source">
+    <code id="src">https://apps.blackpaw.studio/<wbr>source.json</code>
+    <button id="copy" type="button" hidden>Copy</button>
+  </div>
+  <p class="req">Requires iOS 17 or later. A recent SideStore is recommended.</p>
+</section>
+
+<ul class="shots" aria-label="Screenshots">
+  <li><img src="screenshots/02-projects.png" width="1206" height="2622" alt="Project list"></li>
+  <li><img src="screenshots/03-editor.png" width="1206" height="2622" alt="Editor with a running app" loading="lazy"></li>
+  <li><img src="screenshots/04-agent-chat.png" width="1206" height="2622" alt="Agent chat" loading="lazy"></li>
+  <li><img src="screenshots/05-build-settings.png" width="1206" height="2622" alt="Build Settings" loading="lazy"></li>
+  <li><img src="screenshots/01-welcome.png" width="1206" height="2622" alt="Welcome screen" loading="lazy"></li>
+</ul>
+
+<div class="wrap">
+  <ul class="features">
+    <li><strong>A real compiler, on the phone.</strong><span>Appwright compiles your Swift with the real Swift compiler on the device, and the result runs as its own app.</span></li>
+    <li><strong>An optional AI agent.</strong><span>It edits, builds and fixes your project. Bring your own key for Anthropic, OpenAI, DeepSeek, OpenRouter or a server you run.</span></li>
+    <li><strong>Open source and private.</strong><span>No account, no analytics. Your keys stay in your iPhone&rsquo;s Keychain and go only to the provider you pick.</span></li>
+  </ul>
+
+  <footer>
+    <nav aria-label="Links">
+      <a href="https://github.com/blackpaw-studio/appwright">GitHub</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/blackpaw-studio/appwright/blob/main/LICENSE">License (AGPL-3.0)</a>
+    </nav>
+    <p>Not affiliated with Apple. Not on the App Store.</p>
+  </footer>
+</div>
+</main>
+<script>
+  (function () {
+    var button = document.getElementById("copy");
+    if (!navigator.clipboard) return;
+    button.hidden = false;
+    button.addEventListener("click", function () {
+      navigator.clipboard.writeText(document.getElementById("src").textContent).then(
+        function () { button.textContent = "Copied"; },
+        function () { button.textContent = "Select and copy"; }
+      );
+    });
+  })();
+</script>
+</body>
+</html>

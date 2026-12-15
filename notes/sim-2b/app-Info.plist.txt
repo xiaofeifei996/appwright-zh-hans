@@ -1,0 +1,21 @@
+{
+  "CFBundleDisplayName" => "App #1"
+  "CFBundleExecutable" => "App"
+  "CFBundleIdentifier" => "studio.blackpaw.guest.app"
+  "CFBundleInfoDictionaryVersion" => "6.0"
+  "CFBundleName" => "App"
+  "CFBundlePackageType" => "APPL"
+  "CFBundleShortVersionString" => "1.0"
+  "CFBundleSupportedPlatforms" => [
+    0 => "iPhoneSimulator"
+  ]
+  "CFBundleVersion" => "1"
+  "LSRequiresIPhoneOS" => true
+  "MinimumOSVersion" => "17.0"
+  "UIDeviceFamily" => [
+    0 => 1
+    1 => 2
+  ]
+  "UILaunchScreen" => {
+  }
+}

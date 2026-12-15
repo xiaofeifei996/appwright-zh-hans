@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER).agent.*</string>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER).$(SIGNING_TEAM_ID).agent.*</string>
+		<string>studio.blackpaw.appwright.agent.*</string>
+	</array>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>$(APP_DISPLAY_NAME)</string>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>PKCS #12 Certificate</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.rsa.pkcs-12</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>studio.blackpaw.appwright</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>appwright</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>sidestore</string>
+		<string>altstore-classic</string>
+		<string>altstore</string>
+	</array>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Apps you build in Appwright can use Bluetooth to talk to nearby devices when they ask.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Apps you build in Appwright can read and change your calendar events when they ask.</string>
+	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+	<string>Apps you build in Appwright can add events to your calendar when they ask.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Apps you build in Appwright can use the camera when they ask.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Apps you build in Appwright can read your contacts when they ask.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Apps you build in Appwright can use Face ID to confirm it is you when they ask.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Connect to model servers on your network. Apps you build in Appwright can also connect to devices on your local network when you allow it.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Apps you build in Appwright can use your location while they are open, when they ask.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Apps you build in Appwright can use the microphone when they ask.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>Apps you build in Appwright can use your device's motion data when they ask.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Apps you build in Appwright can add to your photo library when they ask.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Apps you build in Appwright can use your photo library when they ask.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Apps you build in Appwright can read and change your reminders when they ask.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Apps you build in Appwright can use speech recognition when they ask.</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>processing</string>
+	</array>
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>

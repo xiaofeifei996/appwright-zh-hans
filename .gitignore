@@ -1,0 +1,14 @@
+/build/
+.DS_Store
+*.ipa
+work/
+host/*.xcodeproj/
+.build/
+vendor/LiveContainer/Dependencies/
+__pycache__/
+.playwright-mcp/
+ondevice-swift-runs.zip
+downloads/
+scripts/sideload/.env.op.local
+scripts/sideload/.env.op.public.local
+scripts/sideload/.env.op.analytics.local

@@ -1,0 +1,21 @@
+{
+  "CFBundleDisplayName" => "Macros #2"
+  "CFBundleExecutable" => "Macros"
+  "CFBundleIdentifier" => "studio.blackpaw.guest.macros.b2"
+  "CFBundleInfoDictionaryVersion" => "6.0"
+  "CFBundleName" => "Macros"
+  "CFBundlePackageType" => "APPL"
+  "CFBundleShortVersionString" => "1.0"
+  "CFBundleSupportedPlatforms" => [
+    0 => "iPhoneSimulator"
+  ]
+  "CFBundleVersion" => "2"
+  "LSRequiresIPhoneOS" => true
+  "MinimumOSVersion" => "17.0"
+  "UIDeviceFamily" => [
+    0 => 1
+    1 => 2
+  ]
+  "UILaunchScreen" => {
+  }
+}

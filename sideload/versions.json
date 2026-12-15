@@ -1,0 +1,47 @@
+[
+  {
+    "version": "1.0",
+    "buildVersion": "49",
+    "date": "2026-12-13T01:10:47Z",
+    "localizedDescription": "Open a .p12 from Files or the share sheet to import it; the certificate picker accepts mislabelled files; iCloud certificates download before import.",
+    "downloadURL": "ipa/Appwright-1.0-49.ipa",
+    "size": 62520869,
+    "minOSVersion": "17.0"
+  },
+  {
+    "version": "0.44",
+    "buildVersion": "44",
+    "date": "2026-12-10T23:16:16Z",
+    "localizedDescription": "First-run welcome, clearer API key setup, and a note when background runs aren't available.",
+    "downloadURL": "ipa/Appwright-0.44-44.ipa",
+    "size": 62182833,
+    "minOSVersion": "17.0"
+  },
+  {
+    "version": "0.43",
+    "buildVersion": "43",
+    "date": "2026-12-10T18:10:46Z",
+    "localizedDescription": "Per-app Build Settings (Swift 6, concurrency checking, Release builds, custom flags). Apps can now use APIs up to your iPhone's iOS without availability checks.",
+    "downloadURL": "ipa/Appwright-0.43-43.ipa",
+    "size": 62140539,
+    "minOSVersion": "17.0"
+  },
+  {
+    "version": "0.42",
+    "buildVersion": "42",
+    "date": "2026-12-10T12:28:16Z",
+    "localizedDescription": "Get the iOS SDK from Apple in the app (Settings → Signing & Runtime → iOS SDK) or import it from a Mac. The app is about 12 MB smaller.",
+    "downloadURL": "ipa/Appwright-0.42-42.ipa",
+    "size": 62096886,
+    "minOSVersion": "17.0"
+  },
+  {
+    "version": "0.41",
+    "buildVersion": "41",
+    "date": "2026-12-10T00:19:56Z",
+    "localizedDescription": "Agent copy no longer names Claude for other providers; chat rows wrap cleanly at the largest text sizes.",
+    "downloadURL": "ipa/Appwright-0.41-41.ipa",
+    "size": 74512560,
+    "minOSVersion": "17.0"
+  }
+]

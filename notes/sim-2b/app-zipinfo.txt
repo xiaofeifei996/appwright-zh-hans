@@ -1,0 +1,7 @@
+Archive:  ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165315Z-app-sim-cold/app-b1.ipa
+Zip file size: 102529 bytes, number of entries: 4
+drwxr-xr-x  2.0 unx        0 b- stor 80-Jan-01 00:00 Payload/
+drwxr-xr-x  2.0 unx        0 b- stor 80-Jan-01 00:00 Payload/App.app/
+-rwxr-xr-x  2.0 unx   101104 b- stor 80-Jan-01 00:00 Payload/App.app/App
+-rw-r--r--  2.0 unx      961 b- stor 80-Jan-01 00:00 Payload/App.app/Info.plist
+4 files, 102065 bytes uncompressed, 102065 bytes compressed:  0.0%

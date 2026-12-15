@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appwright privacy policy</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fff; --fg: #1d1d1f; --muted: #6e6e73; --rule: #d2d2d7; --link: #0066cc; --code: #f5f5f7; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000; --fg: #f5f5f7; --muted: #a1a1a6; --rule: #38383a; --link: #2997ff; --code: #1c1c1e; } }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1rem; letter-spacing: -0.01em; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.25rem 0 0.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.4rem; }
+  li { margin: 0.25rem 0; }
+  li > ul { margin: 0.25rem 0 0.5rem; }
+  a { color: var(--link); }
+  code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code); padding: 0.1em 0.35em; border-radius: 4px; overflow-wrap: anywhere; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Appwright privacy policy</h1>
+<p>Effective 10 December 2026.</p>
+<p>Appwright is an iPhone app that builds SwiftUI apps on the device, with an optional AI agent. This page says what leaves your iPhone, where it goes and what stays.</p>
+<h2>Summary</h2>
+<ul><li>No account, no analytics, no tracking, no advertising. Appwright contains no analytics or crash-reporting service, and it makes no requests to Blackpaw Studio servers.
+</li><li>Your projects, chats and settings stay on your iPhone.
+</li><li>Your API keys stay in the iPhone's Keychain and are sent only to the provider you chose.
+</li><li>If you use the agent, your prompts and project code go to that provider.
+</li></ul>
+<h2>What stays on your iPhone</h2>
+<p>Projects, build output, agent chat history, the apps you build, and settings are stored in the app's own storage on the device. Projects and exports show up in the Files app because you can open them there. Nothing is synced to a Blackpaw Studio server, because there isn't one.</p>
+<p>The signing certificate you import and its password are stored in the Keychain. They are used only to sign the apps you build.</p>
+<h2>API keys</h2>
+<ul><li>Each key (Anthropic, OpenAI, DeepSeek, OpenRouter, your custom server, and the optional Brave Search key) is stored as its own Keychain item. It is readable only while the iPhone is unlocked and doesn't move to another device.
+</li><li>A key is sent only to its own provider's host:
+<ul><li>Anthropic: <code>api.anthropic.com</code>
+</li><li>OpenAI: <code>api.openai.com</code>
+</li><li>DeepSeek: <code>api.deepseek.com</code>
+</li><li>OpenRouter: <code>openrouter.ai</code>
+</li><li>Brave Search: <code>api.search.brave.com</code>
+</li><li>Custom server: the address you enter
+</li></ul>
+</li><li>Requests that carry a key don't follow redirects, so a key can't be forwarded to another host, and they use a session that keeps no cookies, cache or saved credentials.
+</li><li>Appwright never logs or displays a full key, and you can remove it in Settings at any time.
+</li></ul>
+<h2>The AI agent</h2>
+<p>The agent is off until you add a key. When you use it, Appwright sends the following to the provider you selected, so the model can do its work:</p>
+<ul><li>your prompts and the chat so far;
+</li><li>the contents of your project files and the compiler's output and build logs;
+</li><li>screenshots, files and pictures you attach, and screenshots of your running app that the agent asks for;
+</li><li>the text of web pages and documentation the agent reads for you.
+</li></ul>
+<p>The provider handles this under its own terms and privacy policy, which Appwright doesn't control. You pay the provider directly. If you pick a custom server, the data goes to that server, and plain <code>http</code> is allowed only for local-network addresses.</p>
+<h2>Web access by the agent</h2>
+<ul><li><strong>Reading pages.</strong> When the agent reads a web page, Appwright fetches it from your iPhone, anonymously (no cookies or credentials), and sends the extracted text to your model provider. The site sees a request from your IP address identifying itself as <code>Appwright/1 (+https://github.com/blackpaw-studio/appwright)</code>.
+</li><li><strong>Apple documentation.</strong> The agent can look up pages on <code>developer.apple.com</code>. These requests carry no key and no Apple ID, and identify themselves as <code>EditRun-Docs/1</code>.
+</li><li><strong>Swift packages.</strong> If you add a Swift package, Appwright downloads its release list and source archive from GitHub (<code>api.github.com</code>, <code>codeload.github.com</code>), without signing in. These downloads identify themselves as <code>Appwright/1 (+https://github.com/blackpaw-studio/appwright)</code>.
+</li><li><strong>Brave Search (optional).</strong> If you add your own Brave Search key, the agent's search queries are sent to Brave (<code>api.search.brave.com</code>) with that key, under Brave's terms. Without a key there is no web search. These requests use the system's default User-Agent (the app's name and build plus the iOS network stack's version, in the form <code>Appwright/<build> CFNetwork/<version> Darwin/<version></code>).
+</li><li><strong>Assets.</strong> If you ask the agent to bundle a file from a URL, Appwright downloads it from that address, identifying itself as <code>Appwright/1 (+https://github.com/blackpaw-studio/appwright)</code>.
+</li></ul>
+<p>The apps you build can make their own network requests. That is up to the app and the permissions you allow it; the agent is told to ask you to approve each domain before it writes code that uses it.</p>
+<h2>Getting the iOS SDK from Apple</h2>
+<p>On first run Appwright downloads parts of Apple's iOS SDK. This is the only time it asks for your Apple ID.</p>
+<ul><li>You sign in on Apple's own page, in a web view with a temporary data store that is discarded afterwards. Appwright never sees your Apple ID or password.
+</li><li>Appwright reads one cookie from that web view, Apple's download-session cookie. It is held in memory only, never written to disk, the Keychain or logs, and it is gone when the app quits.
+</li><li>The cookie is sent only to <code>download.developer.apple.com</code>. Downloads follow redirects only to <code>apple.com</code>, and never forward the cookie to any other host.
+</li><li>The list of files to fetch ships inside the app. Appwright doesn't download it from a server.
+</li></ul>
+<p>If you import the SDK from a Mac instead, nothing is downloaded.</p>
+<h2>Permissions the apps you build can use</h2>
+<p>Apps you build run inside Appwright, so iOS shows its permission prompts, such as camera, microphone, photos, location, contacts, calendars and Bluetooth, under Appwright's name. Each prompt appears only when an app you built asks for it, and you decide. The list is in <a href="https://github.com/blackpaw-studio/appwright/blob/main/docs/release/entitlements.md">docs/release/entitlements.md</a>.</p>
+<h2>Notifications and Live Activities</h2>
+<p>Appwright uses local notifications and a Live Activity to tell you about agent progress and build results. They are generated on the device. There are no push notifications and no push server.</p>
+<h2>Installing and updating</h2>
+<p>You install Appwright through SideStore or AltStore Classic, which fetch <code>https://apps.blackpaw.studio/source.json</code> and the app file from that site. The site is a static web host and may keep standard server logs (IP address, time, requested file). Appwright itself doesn't contact it. SideStore, AltStore and Apple have their own privacy policies for the signing and install steps.</p>
+<h2>Sharing</h2>
+<p>Features like Share All Runs, Share Source and Export IPA create a file and open the iOS share sheet. Nothing leaves your iPhone unless you choose a destination.</p>
+<h2>Children</h2>
+<p>Appwright isn't directed at children, and it collects no personal information from anyone.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at <a href="https://apps.blackpaw.studio/privacy.html">https://apps.blackpaw.studio/privacy.html</a> and in the repository, with a new effective date.</p>
+<h2>Contact</h2>
+<p>Open an issue: <a href="https://github.com/blackpaw-studio/appwright/issues">https://github.com/blackpaw-studio/appwright/issues</a></p>
+<footer>Appwright is open source under AGPL-3.0. <a href="https://github.com/blackpaw-studio/appwright">Source</a></footer>
+</main>
+</body>
+</html>

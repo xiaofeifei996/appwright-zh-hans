@@ -1,0 +1,36 @@
+{
+  "availableAtStartBytes" : 0,
+  "config" : {
+    "cache" : "cold",
+    "sample" : "macros",
+    "target" : "sim"
+  },
+  "ledgerPeakFootprintBytes" : 779193416,
+  "moduleCacheBytes" : 178401280,
+  "osVersion" : "Version 27.2 (Build 24B8117)",
+  "outputBytes" : 235776,
+  "runDirectory" : "\/Users\/evan\/Library\/Developer\/CoreSimulator\/Devices\/A9C78ABB-ABBA-475C-86DB-27CF92315CF5\/data\/Containers\/Data\/Application\/C42FAF87-435F-4E4C-817D-F3E78886819D\/Documents\/runs\/2026-12-02T161938Z-macros-sim-cold",
+  "runIndexInProcess" : 1,
+  "spawnProbe" : {
+    "childExitStatus" : 42,
+    "spawnErrno" : "OK",
+    "spawnReturn" : 0
+  },
+  "stages" : [
+    {
+      "exitCode" : 0,
+      "milliseconds" : 32623.486083,
+      "minAvailableBytes" : 0,
+      "name" : "frontend",
+      "peakFootprintBytes" : 776916040
+    },
+    {
+      "exitCode" : 0,
+      "milliseconds" : 199.457292,
+      "minAvailableBytes" : 0,
+      "name" : "link",
+      "peakFootprintBytes" : 46927232
+    }
+  ],
+  "succeeded" : true
+}

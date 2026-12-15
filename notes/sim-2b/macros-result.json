@@ -1,0 +1,59 @@
+{
+  "availableAtStartBytes" : 0,
+  "config" : {
+    "bundleIdMode" : "perBuild",
+    "cache" : "warm",
+    "sample" : "macros",
+    "target" : "sim"
+  },
+  "guest" : {
+    "appName" : "Macros",
+    "appPath" : "~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165423Z-macros-sim-warm/Macros.app",
+    "buildNumber" : 2,
+    "bundleId" : "studio.blackpaw.guest.macros.b2",
+    "bundleIdMode" : "perBuild",
+    "ipaBytes" : 270264,
+    "ipaPath" : "~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165423Z-macros-sim-warm/macros-b2.ipa",
+    "milliseconds" : 3.100292
+  },
+  "handoff" : {
+    "bundleId" : "studio.blackpaw.guest.macros.b2",
+    "canOpenURL" : false,
+    "events" : 11,
+    "installOpenResult" : false,
+    "installURL" : "livecontainer://install?url=http://127.0.0.1:62180/macros-b2.ipa",
+    "ipaBytes" : 270264,
+    "ipaServedCount" : 1,
+    "method" : "url-scheme-install",
+    "serverPort" : 62180,
+    "serverRequestCount" : 2
+  },
+  "ledgerPeakFootprintBytes" : 84396600,
+  "moduleCacheBytes" : 178401280,
+  "osVersion" : "Version 27.2 (Build 24B8117)",
+  "outputBytes" : 268800,
+  "runDirectory" : "~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165423Z-macros-sim-warm",
+  "runIndexInProcess" : 1,
+  "spawnProbe" : {
+    "childExitStatus" : 42,
+    "spawnErrno" : "OK",
+    "spawnReturn" : 0
+  },
+  "stages" : [
+    {
+      "exitCode" : 0,
+      "milliseconds" : 918.35412499999995,
+      "minAvailableBytes" : 0,
+      "name" : "frontend",
+      "peakFootprintBytes" : 83020344
+    },
+    {
+      "exitCode" : 0,
+      "milliseconds" : 170.584791,
+      "minAvailableBytes" : 0,
+      "name" : "link",
+      "peakFootprintBytes" : 51612288
+    }
+  ],
+  "succeeded" : true
+}

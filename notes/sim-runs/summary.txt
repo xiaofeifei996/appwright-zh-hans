@@ -1,0 +1,8 @@
+ios-hello-cold: ok=True fe=12316ms/735MB ld=18ms/32MB ledgerPeak=738MB cache=16MB out=50280B | Mach-O 64-bit executable arm64| L:same nm-u extra:> dyld_stub_binder  bv:2 17.0 27.2 
+ios-hello-warm: ok=True fe=30ms/32MB ld=20ms/30MB ledgerPeak=33MB cache=16MB out=50280B | Mach-O 64-bit executable arm64| L:same nm-u extra:> dyld_stub_binder  bv:2 17.0 27.2 
+ios-app-cold: ok=True fe=32865ms/735MB ld=210ms/42MB ledgerPeak=738MB cache=171MB out=83648B | Mach-O 64-bit executable arm64| L:same nm-u extra:> dyld_stub_binder  bv:2 17.0 27.2 
+ios-app-warm: ok=True fe=178ms/67MB ld=173ms/47MB ledgerPeak=70MB cache=171MB out=83648B | Mach-O 64-bit executable arm64| L:same nm-u extra:> dyld_stub_binder  bv:2 17.0 27.2 
+sim-hello-cold: ok=True fe=12264ms/739MB ld=23ms/32MB ledgerPeak=742MB cache=16MB out=34304B | Mach-O 64-bit executable arm64| L:same nm-u extra:> dyld_stub_binder  bv:7 17.0 27.2 
+sim-hello-warm: ok=True fe=30ms/32MB ld=19ms/31MB ledgerPeak=33MB cache=16MB out=34304B | Mach-O 64-bit executable arm64| L:same nm-u extra:> dyld_stub_binder  bv:7 17.0 27.2 
+sim-app-cold: ok=True fe=33071ms/741MB ld=198ms/42MB ledgerPeak=742MB cache=170MB out=84592B | Mach-O 64-bit executable arm64| L:same nm-u extra:> dyld_stub_binder  bv:7 17.0 27.2 
+sim-app-warm: ok=True fe=163ms/67MB ld=165ms/47MB ledgerPeak=70MB cache=170MB out=84592B | Mach-O 64-bit executable arm64| L:same nm-u extra:> dyld_stub_binder  bv:7 17.0 27.2 

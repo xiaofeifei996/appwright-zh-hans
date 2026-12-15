@@ -1,0 +1,745 @@
+@__swiftmacro_7SwiftUI17EnvironmentValuesV6macrosE11accentLabel5EntryfMa_.swift
+------------------------------
+{
+    get {
+        self[__Key_accentLabel.self]
+    }
+    set {
+        self[__Key_accentLabel.self] = newValue
+    }
+    _modify {
+        yield &self[__Key_accentLabel.self]
+    }
+}
+------------------------------
+@__swiftmacro_7SwiftUI17EnvironmentValuesV6macrosE11accentLabel5EntryfMp_.swift
+------------------------------
+private struct __Key_accentLabel: SwiftUICore.EnvironmentKey {
+    @SwiftUICore.__EntryDefaultValue
+    static var defaultValue: String = "entry-default"
+}
+------------------------------
+@__swiftmacro_7SwiftUI17EnvironmentValuesV6macrosE17__Key_accentLabel33_D35BC0637294ADF5AE076E7A87F67ECCLLV12defaultValue014__EntryDefaultR0fMa_.swift
+------------------------------
+{
+    get {
+        "entry-default"
+    }
+}
+------------------------------
+@__swiftmacro_6macros12CounterStore10ObservablefMm_.swift
+------------------------------
+@ObservationIgnored private let _$observationRegistrar = Observation.ObservationRegistrar()
+
+internal nonisolated func access<$s6macros12CounterStore10ObservablefMm_6MemberfMu_>(
+  keyPath: KeyPath<CounterStore, $s6macros12CounterStore10ObservablefMm_6MemberfMu_>
+) {
+  _$observationRegistrar.access(self, keyPath: keyPath)
+}
+
+internal nonisolated func withMutation<$s6macros12CounterStore10ObservablefMm_6MemberfMu0_, $s6macros12CounterStore10ObservablefMm_14MutationResultfMu_>(
+  keyPath: KeyPath<CounterStore, $s6macros12CounterStore10ObservablefMm_6MemberfMu0_>,
+  _ mutation: () throws -> $s6macros12CounterStore10ObservablefMm_14MutationResultfMu_
+) rethrows -> $s6macros12CounterStore10ObservablefMm_14MutationResultfMu_ {
+  try _$observationRegistrar.withMutation(of: self, keyPath: keyPath, mutation)
+}
+
+private nonisolated func shouldNotifyObservers<$s6macros12CounterStore10ObservablefMm_6MemberfMu1_>(_ lhs: $s6macros12CounterStore10ObservablefMm_6MemberfMu1_, _ rhs: $s6macros12CounterStore10ObservablefMm_6MemberfMu1_) -> Bool {
+    true
+}
+
+private nonisolated func shouldNotifyObservers<$s6macros12CounterStore10ObservablefMm_6MemberfMu2_: Equatable>(_ lhs: $s6macros12CounterStore10ObservablefMm_6MemberfMu2_, _ rhs: $s6macros12CounterStore10ObservablefMm_6MemberfMu2_) -> Bool {
+    lhs != rhs
+}
+
+private nonisolated func shouldNotifyObservers<$s6macros12CounterStore10ObservablefMm_6MemberfMu3_: AnyObject>(_ lhs: $s6macros12CounterStore10ObservablefMm_6MemberfMu3_, _ rhs: $s6macros12CounterStore10ObservablefMm_6MemberfMu3_) -> Bool {
+    lhs !== rhs
+}
+
+private nonisolated func shouldNotifyObservers<$s6macros12CounterStore10ObservablefMm_6MemberfMu4_: Equatable & AnyObject>(_ lhs: $s6macros12CounterStore10ObservablefMm_6MemberfMu4_, _ rhs: $s6macros12CounterStore10ObservablefMm_6MemberfMu4_) -> Bool {
+    lhs != rhs
+}
+------------------------------
+@__swiftmacro_6macros12CounterStoreC5count10ObservablefMr_.swift
+------------------------------
+@ObservationTracked
+------------------------------
+@__swiftmacro_6macros12CounterStoreC5count18ObservationTrackedfMp_.swift
+------------------------------
+@ObservationIgnored
+private  var _count  = 0
+------------------------------
+@__swiftmacro_6macros12CounterStoreC7history10ObservablefMr0_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros12CounterStoreC9increment10ObservablefMr1_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros12CounterStoreC5count18ObservationTrackedfMa_.swift
+------------------------------
+{
+    @storageRestrictions(initializes: _count)
+    init(initialValue) {
+      _count = initialValue
+    }
+    get {
+      access(keyPath: \.count)
+      return _count
+    }
+    set {
+      guard shouldNotifyObservers(_count, newValue) else {
+        _count = newValue
+        return
+      }
+      withMutation(keyPath: \.count) {
+        _count = newValue
+      }
+    }
+    _modify {
+      access(keyPath: \.count)
+      _$observationRegistrar.willSet(self, keyPath: \.count)
+      defer {
+          _$observationRegistrar.didSet(self, keyPath: \.count)
+      }
+      yield &_count
+    }
+}
+------------------------------
+@__swiftmacro_6macros12CounterStoreC6_count33_D35BC0637294ADF5AE076E7A87F67ECCLL18ObservationIgnoredfMa_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros12CounterStore10ObservablefMe_.swift
+------------------------------
+extension CounterStore: nonisolated Observation.Observable {
+}
+------------------------------
+@__swiftmacro_6macros12CounterStoreC7history18ObservationIgnoredfMa_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros12CounterStoreC22_$observationRegistrar33_D35BC0637294ADF5AE076E7A87F67ECCLL18ObservationIgnoredfMa_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros6Folder5ModelfMm_.swift
+------------------------------
+@Transient
+private var _$backingData: any SwiftData.BackingData<Folder> = Folder.createBackingData()
+
+public var persistentBackingData: any SwiftData.BackingData<Folder> {
+    get {
+        return _$backingData
+    }
+    set {
+        _$backingData = newValue
+    }
+}
+
+class var schemaMetadata: [SwiftData.Schema.PropertyMetadata] {
+  return [
+    SwiftData.Schema.PropertyMetadata(name: "name", keypath: \Folder.name, defaultValue: nil, metadata: SwiftData.Schema.Attribute(.unique)),
+    SwiftData.Schema.PropertyMetadata(name: "notes", keypath: \Folder.notes, defaultValue: [], metadata: SwiftData.Schema.Relationship(deleteRule: .cascade, inverse: \Note.folder))
+  ]
+}
+
+init(backingData: any SwiftData.BackingData<Folder>) {
+  _name = _SwiftDataNoType()
+  _notes = _SwiftDataNoType()
+  self.persistentBackingData = backingData
+}
+
+@Transient private let _$observationRegistrar = Observation.ObservationRegistrar()
+
+internal nonisolated func access<_M>(
+    keyPath: KeyPath<Folder, _M>
+) {
+  _$observationRegistrar.access(self, keyPath: keyPath)
+}
+
+internal nonisolated func withMutation<_M, _MR>(
+  keyPath: KeyPath<Folder, _M>,
+  _ mutation: () throws -> _MR
+) rethrows -> _MR {
+  try _$observationRegistrar.withMutation(of: self, keyPath: keyPath, mutation)
+}
+
+struct _SwiftDataNoType {
+}
+------------------------------
+@__swiftmacro_6macros6FolderC4name5ModelfMr_.swift
+------------------------------
+@_PersistedProperty
+------------------------------
+@__swiftmacro_6macros6FolderC4name18_PersistedPropertyfMp_.swift
+------------------------------
+@Transient
+private var _name: _SwiftDataNoType
+------------------------------
+@__swiftmacro_6macros6FolderC4name9AttributefMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros6FolderC5notes5ModelfMr0_.swift
+------------------------------
+@_PersistedProperty
+------------------------------
+@__swiftmacro_6macros4NoteC5title5ModelfMr_.swift
+------------------------------
+@_PersistedProperty
+------------------------------
+@__swiftmacro_6macros4NoteC5stars5ModelfMr0_.swift
+------------------------------
+@_PersistedProperty
+------------------------------
+@__swiftmacro_6macros4NoteC6folder5ModelfMr1_.swift
+------------------------------
+@_PersistedProperty
+------------------------------
+@__swiftmacro_6macros4NoteC10isSelected5ModelfMr2_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros4NoteC4init5ModelfMr3_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros4NoteC6folder18_PersistedPropertyfMa_.swift
+------------------------------
+{
+    @storageRestrictions(accesses: _$backingData, initializes: _folder)
+    init(initialValue) {
+        _$backingData.setValue(forKey: \.folder, to: initialValue)
+        _folder = _SwiftDataNoType()
+    }
+    get {
+        _$observationRegistrar.access(self, keyPath: \.folder)
+        return self.getValue(forKey: \.folder)
+    }
+    set {
+        _$observationRegistrar.withMutation(of: self, keyPath: \.folder) {
+            self.setValue(forKey: \.folder, to: newValue)
+        }
+    }
+}
+------------------------------
+@__swiftmacro_6macros4Note5ModelfMe_.swift
+------------------------------
+extension Note: nonisolated SwiftData.PersistentModel {
+}
+
+extension Note: nonisolated Observation.Observable {
+}
+
+@available(swift, deprecated: 5.9, message: "PersistentModels are not Sendable, consider utilizing a ModelActor or use Note's persistentModelID instead")
+@available(*, unavailable, message: "PersistentModels are not Sendable, consider utilizing a ModelActor or use Note's persistentModelID instead")
+extension Note: Sendable {
+}
+------------------------------
+@__swiftmacro_6macros6Folder5ModelfMe_.swift
+------------------------------
+extension Folder: nonisolated SwiftData.PersistentModel {
+}
+
+extension Folder: nonisolated Observation.Observable {
+}
+
+@available(swift, deprecated: 5.9, message: "PersistentModels are not Sendable, consider utilizing a ModelActor or use Folder's persistentModelID instead")
+@available(*, unavailable, message: "PersistentModels are not Sendable, consider utilizing a ModelActor or use Folder's persistentModelID instead")
+extension Folder: Sendable {
+}
+------------------------------
+@__swiftmacro_6macros6FolderC5notes18_PersistedPropertyfMp_.swift
+------------------------------
+@Transient
+private var _notes: _SwiftDataNoType = _SwiftDataNoType()
+------------------------------
+@__swiftmacro_6macros6FolderC5notes12RelationshipfMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros6FolderC4init5ModelfMr1_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros6FolderC13_$backingData33_D35BC0637294ADF5AE076E7A87F67ECCLL9TransientfMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros6FolderC22_$observationRegistrar33_D35BC0637294ADF5AE076E7A87F67ECCLL9TransientfMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros6FolderC5_name33_D35BC0637294ADF5AE076E7A87F67ECCLL9TransientfMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros6FolderC6_notes33_D35BC0637294ADF5AE076E7A87F67ECCLL9TransientfMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros6FolderC4name18_PersistedPropertyfMa_.swift
+------------------------------
+{
+    @storageRestrictions(accesses: _$backingData, initializes: _name)
+    init(initialValue) {
+        _$backingData.setValue(forKey: \.name, to: initialValue)
+        _name = _SwiftDataNoType()
+    }
+    get {
+        _$observationRegistrar.access(self, keyPath: \.name)
+        return self.getValue(forKey: \.name)
+    }
+    set {
+        _$observationRegistrar.withMutation(of: self, keyPath: \.name) {
+            self.setValue(forKey: \.name, to: newValue)
+        }
+    }
+}
+------------------------------
+@__swiftmacro_6macros6FolderC5notes18_PersistedPropertyfMa_.swift
+------------------------------
+{
+    @storageRestrictions(accesses: _$backingData, initializes: _notes)
+    init(initialValue) {
+        _$backingData.setValue(forKey: \.notes, to: initialValue)
+        _notes = _SwiftDataNoType()
+    }
+    get {
+        _$observationRegistrar.access(self, keyPath: \.notes)
+        return self.getValue(forKey: \.notes)
+    }
+    set {
+        _$observationRegistrar.withMutation(of: self, keyPath: \.notes) {
+            self.setValue(forKey: \.notes, to: newValue)
+        }
+    }
+}
+------------------------------
+@__swiftmacro_6macros4Note5ModelfMm_.swift
+------------------------------
+@Transient
+private var _$backingData: any SwiftData.BackingData<Note> = Note.createBackingData()
+
+public var persistentBackingData: any SwiftData.BackingData<Note> {
+    get {
+        return _$backingData
+    }
+    set {
+        _$backingData = newValue
+    }
+}
+
+class var schemaMetadata: [SwiftData.Schema.PropertyMetadata] {
+  return [
+    SwiftData.Schema.PropertyMetadata(name: "title", keypath: \Note.title, defaultValue: nil, metadata: nil),
+    SwiftData.Schema.PropertyMetadata(name: "stars", keypath: \Note.stars, defaultValue: nil, metadata: nil),
+    SwiftData.Schema.PropertyMetadata(name: "folder", keypath: \Note.folder, defaultValue: nil, metadata: nil)
+  ]
+}
+
+init(backingData: any SwiftData.BackingData<Note>) {
+  _title = _SwiftDataNoType()
+  _stars = _SwiftDataNoType()
+  _folder = _SwiftDataNoType()
+  self.persistentBackingData = backingData
+}
+
+@Transient private let _$observationRegistrar = Observation.ObservationRegistrar()
+
+internal nonisolated func access<_M>(
+    keyPath: KeyPath<Note, _M>
+) {
+  _$observationRegistrar.access(self, keyPath: keyPath)
+}
+
+internal nonisolated func withMutation<_M, _MR>(
+  keyPath: KeyPath<Note, _M>,
+  _ mutation: () throws -> _MR
+) rethrows -> _MR {
+  try _$observationRegistrar.withMutation(of: self, keyPath: keyPath, mutation)
+}
+
+struct _SwiftDataNoType {
+}
+------------------------------
+@__swiftmacro_6macros4NoteC5title18_PersistedPropertyfMp_.swift
+------------------------------
+@Transient
+private var _title: _SwiftDataNoType
+------------------------------
+@__swiftmacro_6macros4NoteC5stars18_PersistedPropertyfMp_.swift
+------------------------------
+@Transient
+private var _stars: _SwiftDataNoType
+------------------------------
+@__swiftmacro_6macros4NoteC6folder18_PersistedPropertyfMp_.swift
+------------------------------
+@Transient
+private var _folder: _SwiftDataNoType?
+------------------------------
+@__swiftmacro_6macros4NoteC10isSelected9TransientfMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros4NoteC13_$backingData33_D35BC0637294ADF5AE076E7A87F67ECCLL9TransientfMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros4NoteC22_$observationRegistrar33_D35BC0637294ADF5AE076E7A87F67ECCLL9TransientfMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros4NoteC6_title33_D35BC0637294ADF5AE076E7A87F67ECCLL9TransientfMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros4NoteC6_stars33_D35BC0637294ADF5AE076E7A87F67ECCLL9TransientfMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros4NoteC7_folder33_D35BC0637294ADF5AE076E7A87F67ECCLL9TransientfMp_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros4NoteC5title18_PersistedPropertyfMa_.swift
+------------------------------
+{
+    @storageRestrictions(accesses: _$backingData, initializes: _title)
+    init(initialValue) {
+        _$backingData.setValue(forKey: \.title, to: initialValue)
+        _title = _SwiftDataNoType()
+    }
+    get {
+        _$observationRegistrar.access(self, keyPath: \.title)
+        return self.getValue(forKey: \.title)
+    }
+    set {
+        _$observationRegistrar.withMutation(of: self, keyPath: \.title) {
+            self.setValue(forKey: \.title, to: newValue)
+        }
+    }
+}
+------------------------------
+@__swiftmacro_6macros4NoteC5stars18_PersistedPropertyfMa_.swift
+------------------------------
+{
+    @storageRestrictions(accesses: _$backingData, initializes: _stars)
+    init(initialValue) {
+        _$backingData.setValue(forKey: \.stars, to: initialValue)
+        _stars = _SwiftDataNoType()
+    }
+    get {
+        _$observationRegistrar.access(self, keyPath: \.stars)
+        return self.getValue(forKey: \.stars)
+    }
+    set {
+        _$observationRegistrar.withMutation(of: self, keyPath: \.stars) {
+            self.setValue(forKey: \.stars, to: newValue)
+        }
+    }
+}
+------------------------------
+@__swiftmacro_6macros5Point16DebugDescriptionfMm_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros5PointV1x16DebugDescriptionfMr_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros5PointV1y16DebugDescriptionfMr0_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6macros5PointV16debugDescription05DebugD0fMr1_.swift
+------------------------------
+@_DebugDescriptionProperty("macros.Point", ["debugDescription"])
+------------------------------
+@__swiftmacro_6macros5PointV16debugDescription06_DebugD8PropertyfMp_.swift
+------------------------------
+#if !os(Windows)
+#if os(Linux)
+@section(".lldbsummaries")
+#else
+@section("__TEXT,__lldbsummaries")
+#endif
+@used
+static let _lldb_summary: (
+    UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8, UInt8
+) =
+    (
+    /* version */ 1,
+    /* record size */ 36,
+    /* "macros.Point" */ 13, 109, 97, 99, 114, 111, 115, 46, 80, 111, 105, 110, 116, 0,
+    /* "(${var.x}, ${var.y})" */ 21, 40, 36, 123, 118, 97, 114, 46, 120, 125, 44, 32, 36, 123, 118, 97, 114, 46, 121, 125, 41, 0
+)
+#endif
+------------------------------
+@__swiftmacro_6macros7RequestO2id9TaskLocalfMa_.swift
+------------------------------
+{
+    get {
+        $id .get()
+    }
+}
+------------------------------
+@__swiftmacro_6macros7RequestO2id9TaskLocalfMp_.swift
+------------------------------
+nonisolated static let $id = TaskLocal(wrappedValue: "none")
+------------------------------
+@__swiftmacro_6macros5Pulse10AnimatablefMm_.swift
+------------------------------
+#_SwiftUIAnimatableDataProperty(animatableMacroContext: #"{"varDecls":[{"name":"inset","line":"60"}],"fileName":"\"\/Users\/evan\/.leo\/agents\/ondevice-swift\/samples\/macros.swift\"","animatableDataName":"$s6macros5Pulse10AnimatablefMm_15_animatableDatafMu_"}"#, kind: SwiftUICore._animatableMacroKind())
+
+nonisolated var animatableData: some VectorArithmetic {
+    get {
+        $s6macros5Pulse10AnimatablefMm_15_animatableDatafMu_
+    }
+    set {
+        nonisolated func inferType<T, U>(_ t: T) -> U {
+            t as! U
+        }
+        $s6macros5Pulse10AnimatablefMm_15_animatableDatafMu_ = inferType(newValue)
+    }
+}
+------------------------------
+@__swiftmacro_6macros0017macrosswift_yEEFcfMX0_0_33_D35BC0637294ADF5AE076E7A87F67ECCLl30_SwiftUIAnimatableDataPropertyfMf_.swift
+------------------------------
+@SwiftUICore._AnimatablePairData
+private nonisolated var $s6macros5Pulse10AnimatablefMm_15_animatableDatafMu_ = {
+    #sourceLocation(file: "<repo>/samples/macros.swift", line: 60)
+    let inset = #_SwiftUIAnimatableProperty(Self[_animatableType: \.inset])
+    #sourceLocation()
+    return inset.zero
+}()
+------------------------------
+@__swiftmacro_6macros5Pulse10AnimatablefMe_.swift
+------------------------------
+extension Pulse: nonisolated SwiftUICore.Animatable {
+}
+------------------------------
+@__swiftmacro_6macros0017macrosswift_yEEFcfMX0_0_30_SwiftUIAnimatableDataPropertyfMf_01_bcE0fMf_.swift
+------------------------------
+Self[_animatableType: \.inset]
+------------------------------
+@__swiftmacro_6macros5PulseV52$s6macros5Pulse10AnimatablefMm_15_animatableDatafMu_33_D35BC0637294ADF5AE076E7A87F67ECCLL19_AnimatablePairDatafMa_.swift
+------------------------------
+{
+    get {
+        let inset = self[_animatableValue: \.inset]
+        return inset
+    }
+    set {
+        self[_animatableValue: \.inset] = newValue
+    }
+}
+------------------------------
+@__swiftmacro_6macros9MacroViewV5store33_D35BC0637294ADF5AE076E7A87F67ECCLL5StatefMp_.swift
+------------------------------
+private var __store = SwiftUICore.State._makeStorage({
+        CounterStore()
+    })
+
+@SwiftUICore._StatePropertyWrapperStorage(initialValue: "JHM2bWFjcm9zOU1hY3JvVmlld1Y1c3RvcmUzM19EMzVCQzA2MzcyOTRBREY1QUUwNzZFN0E4N0Y2N0VDQ0xMNVN0YXRlZk1wXzIwX2luaXRpYWxTdG9yZWRWYWx1ZV9mTXVf")
+private var _store: SwiftUICore.State<_>! = SwiftUICore._stateNil(of: {
+        SwiftUICore.State(initialValue: CounterStore())
+    })
+
+@SwiftUICore._StateProjectedValue
+private var $store = SwiftUICore.State(initialValue: CounterStore()).projectedValue
+
+@SwiftUICore._StateInitialStoredValue("U3dpZnRVSUNvcmUuU3RhdGUuX21ha2VTdG9yYWdlKHsgQ291bnRlclN0b3JlKCkgfSk=")
+private static var $s6macros9MacroViewV5store33_D35BC0637294ADF5AE076E7A87F67ECCLL5StatefMp_20_initialStoredValue_fMu_ = (SwiftUICore.State._makeStorage(initialValue: CounterStore()))
+------------------------------
+@__swiftmacro_6macros9MacroViewV5inset33_D35BC0637294ADF5AE076E7A87F67ECCLL5StatefMp_.swift
+------------------------------
+private var __inset = SwiftUICore.State._makeStorage(({
+            let value: CGFloat = 8
+            return value
+        }))
+
+@SwiftUICore._StatePropertyWrapperStorage(initialValue: "JHM2bWFjcm9zOU1hY3JvVmlld1Y1aW5zZXQzM19EMzVCQzA2MzcyOTRBREY1QUUwNzZFN0E4N0Y2N0VDQ0xMNVN0YXRlZk1wXzIwX2luaXRpYWxTdG9yZWRWYWx1ZV9mTXVf")
+private var _inset: SwiftUICore.State<_>! = SwiftUICore._stateNil(of: {
+        SwiftUICore.State<CGFloat>(initialValue: 8)
+    })
+
+@SwiftUICore._StateProjectedValue
+private var $inset = SwiftUICore.State<CGFloat>(initialValue: 8).projectedValue
+
+@SwiftUICore._StateInitialStoredValue("U3dpZnRVSUNvcmUuU3RhdGUuX21ha2VTdG9yYWdlKCh7IGxldCB2YWx1ZTogQ0dGbG9hdCA9IDgKcmV0dXJuIHZhbHVlIH0pKQ==")
+private static var $s6macros9MacroViewV5inset33_D35BC0637294ADF5AE076E7A87F67ECCLL5StatefMp_20_initialStoredValue_fMu_ = (SwiftUICore.State._makeStorage(initialValue: {
+            let x: CGFloat = 8
+            return x
+        }()))
+------------------------------
+@__swiftmacro_6macros9MacroViewV5store33_D35BC0637294ADF5AE076E7A87F67ECCLL5StatefMa_.swift
+------------------------------
+{
+    get {
+        __store.wrappedValue
+    }
+    nonmutating set {
+        __store.wrappedValue = newValue
+    }
+}
+------------------------------
+@__swiftmacro_6macros9MacroViewV6_store33_D35BC0637294ADF5AE076E7A87F67ECCLL28_StatePropertyWrapperStoragefMa_.swift
+------------------------------
+{
+    @storageRestrictions(initializes: __store)
+    init(initialValue) {
+        if initialValue == nil {
+            __store = Self.$s6macros9MacroViewV5store33_D35BC0637294ADF5AE076E7A87F67ECCLL5StatefMp_20_initialStoredValue_fMu_
+        } else {
+            __store = SwiftUICore.State._makeStorage(initialValue: initialValue.wrappedValue)
+        }
+    }
+    get {
+        SwiftUICore.State(initialValue: __store.wrappedValue)
+    }
+    set {
+        if newValue != nil {
+            __store = SwiftUICore.State._makeStorage(initialValue: newValue.wrappedValue)
+        }
+    }
+}
+------------------------------
+@__swiftmacro_6macros9MacroViewV5inset33_D35BC0637294ADF5AE076E7A87F67ECCLL5StatefMa_.swift
+------------------------------
+{
+    get {
+        __inset.wrappedValue
+    }
+    nonmutating set {
+        __inset.wrappedValue = newValue
+    }
+}
+------------------------------
+@__swiftmacro_6macros9MacroViewV6_inset33_D35BC0637294ADF5AE076E7A87F67ECCLL28_StatePropertyWrapperStoragefMa_.swift
+------------------------------
+{
+    @storageRestrictions(initializes: __inset)
+    init(initialValue) {
+        if initialValue == nil {
+            __inset = Self.$s6macros9MacroViewV5inset33_D35BC0637294ADF5AE076E7A87F67ECCLL5StatefMp_20_initialStoredValue_fMu_
+        } else {
+            __inset = SwiftUICore.State._makeStorage(initialValue: initialValue.wrappedValue)
+        }
+    }
+    get {
+        SwiftUICore.State(initialValue: __inset.wrappedValue)
+    }
+    set {
+        if newValue != nil {
+            __inset = SwiftUICore.State._makeStorage(initialValue: newValue.wrappedValue)
+        }
+    }
+}
+------------------------------
+@__swiftmacro_6macros9MacroViewV6$store33_D35BC0637294ADF5AE076E7A87F67ECCLL20_StateProjectedValuefMa_.swift
+------------------------------
+{
+    get {
+        __store.projectedValue
+    }
+}
+------------------------------
+@__swiftmacro_6macros9MacroViewV010$s6macros9bC80V5store33_D35BC0637294ADF5AE076E7A87F67ECCLL5StatefMp_20_initialStoredValue_fMu_01_fghijkL3ECCLL013_StateInitialqR0fMa_.swift
+------------------------------
+{
+    get {
+        SwiftUICore.State._makeStorage({
+                CounterStore()
+            })
+    }
+}
+------------------------------
+@__swiftmacro_6macros9MacroViewV6$inset33_D35BC0637294ADF5AE076E7A87F67ECCLL20_StateProjectedValuefMa_.swift
+------------------------------
+{
+    get {
+        __inset.projectedValue
+    }
+}
+------------------------------
+@__swiftmacro_6macros9MacroViewV010$s6macros9bC80V5inset33_D35BC0637294ADF5AE076E7A87F67ECCLL5StatefMp_20_initialStoredValue_fMu_01_fghijkL3ECCLL013_StateInitialqR0fMa_.swift
+------------------------------
+{
+    get {
+        SwiftUICore.State._makeStorage(({
+                    let value: CGFloat = 8
+                    return value
+                }))
+    }
+}
+------------------------------
+@__swiftmacro_6macros0017macrosswift_yEEFcfMX122_0_33_D35BC0637294ADF5AE076E7A87F67ECCLl7PreviewfMf_.swift
+------------------------------
+@available(iOS 17.0, macOS 14.0, tvOS 17.0, visionOS 1.0, watchOS 10.0, *)
+nonisolated struct $s6macros0017macrosswift_yEEFcfMX122_0_33_D35BC0637294ADF5AE076E7A87F67ECCLl7PreviewfMf_15PreviewRegistryfMu_: DeveloperToolsSupport.PreviewRegistry {
+    static var fileID: String {
+        "macros/macros.swift"
+    }
+    static var line: Int {
+        123
+    }
+    static var column: Int {
+        1
+    }
+
+    @MainActor static func makePreview() throws -> DeveloperToolsSupport.Preview {
+        DeveloperToolsSupport.Preview("Counter") {
+            func __b_buildView(@SwiftUI.ViewBuilder body: () -> any SwiftUI.View) -> any SwiftUI.View {
+                body()
+            }
+            return __b_buildView {
+                MacroView(starred: 2)
+            }
+        }
+    }
+}
+------------------------------
+@__swiftmacro_6macros0017macrosswift_yEEFcfMX126_0_33_D35BC0637294ADF5AE076E7A87F67ECCLl7PreviewfMf0_.swift
+------------------------------
+@available(iOS 17.0, macOS 14.0, tvOS 17.0, visionOS 1.0, watchOS 10.0, *)
+nonisolated struct $s6macros0017macrosswift_yEEFcfMX126_0_33_D35BC0637294ADF5AE076E7A87F67ECCLl7PreviewfMf0_15PreviewRegistryfMu_: DeveloperToolsSupport.PreviewRegistry {
+    static var fileID: String {
+        "macros/macros.swift"
+    }
+    static var line: Int {
+        127
+    }
+    static var column: Int {
+        1
+    }
+
+    @MainActor static func makePreview() throws -> DeveloperToolsSupport.Preview {
+        DeveloperToolsSupport.Preview {
+            struct __P_Previewable_Transform_Wrapper: SwiftUI.View {
+                @State var label = "previewable"
+
+                var body: some SwiftUI.View {
+                    Text(label)
+                }
+            }
+            return __P_Previewable_Transform_Wrapper()
+        }
+    }
+}
+------------------------------
+@__swiftmacro_6macros0017macrosswift_yEEFcfMX82_18_9PredicatefMf_.swift
+------------------------------
+Foundation.Predicate<Note>({
+    PredicateExpressions.Foundation::build_Comparison(
+        lhs: PredicateExpressions.Foundation::build_KeyPath(
+            root: PredicateExpressions.Foundation::build_Arg($0),
+            keyPath: \.stars
+        ),
+        rhs: PredicateExpressions.Foundation::build_Arg(3),
+        op: .greaterThanOrEqual
+    )
+})
+------------------------------

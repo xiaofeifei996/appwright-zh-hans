@@ -1,0 +1,38 @@
+[
+ {
+  "input": "--- !tapi-tbd\ntbd-version: 4\ntargets: [ arm64e-ios, arm64e.x1-ios ]\ninstall-name: '/System/Library/Frameworks/Big.framework/Big'\nexports:\n  - targets: [ arm64e-ios, arm64e.x1-ios ]\n    symbols: [ _big ]\n...\n",
+  "output": "--- !tapi-tbd\ntbd-version: 4\ntargets: [ arm64-ios, arm64e-ios ]\ninstall-name: '/System/Library/Frameworks/Big.framework/Big'\nexports:\n  - targets: [ arm64-ios, arm64e-ios ]\n    symbols: [ _big ]\n...\n"
+ },
+ {
+  "input": "targets: [ arm64e-ios ]\n",
+  "output": "targets: [ arm64-ios, arm64e-ios ]\n"
+ },
+ {
+  "input": "targets: [ arm64e.x1-ios ]\n",
+  "output": "targets: [  ]\n"
+ },
+ {
+  "input": "targets: [ arm64-ios, arm64e-ios, arm64e.x1-ios ]\n",
+  "output": "targets: [ arm64-ios, arm64e-ios ]\n"
+ },
+ {
+  "input": "targets: [ x86_64-macos, arm64-macos, arm64e-macos ]\n",
+  "output": "targets: [ x86_64-macos, arm64-macos, arm64e-macos ]\n"
+ },
+ {
+  "input": "targets:[arm64-ios-simulator,x86_64-ios-simulator]\n",
+  "output": "targets:[ arm64-ios-simulator, x86_64-ios-simulator ]\n"
+ },
+ {
+  "input": "  - targets: [ arm64e-ios, arm64e.x1-ios ]\n    symbols: [ _a, _b ]\n  - targets: [ arm64e-macos ]\n    symbols: [ _c ]\n",
+  "output": "  - targets: [ arm64-ios, arm64e-ios ]\n    symbols: [ _a, _b ]\n  - targets: [ arm64e-macos ]\n    symbols: [ _c ]\n"
+ },
+ {
+  "input": "no lists here, just [ brackets ] and café\n",
+  "output": "no lists here, just [ brackets ] and café\n"
+ },
+ {
+  "input": "targets: [ arm64e-ios,\r\n arm64e.x1-ios ]\r\n[ [ x-ios ] ]\n",
+  "output": "targets: [ arm64-ios, arm64e-ios ]\r\n[ [ x-ios ] ]\n"
+ }
+]

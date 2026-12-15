@@ -1,0 +1,103 @@
+Observation | @attached(member, names: named(_$observationRegistrar), named(access), named(withMutation), named(shouldNotifyObservers)) @attached(memberAttribute) @attached(extension, conformances: Observation::Observable) public macro Observable() -> Observat
+Observation | @attached(accessor, names: named(init), named(get), named(set), named(_modify)) @attached(peer, names: prefixed(`_`)) public macro ObservationTracked() -> ObservationMacros.ObservationTrackedMacro
+Observation | @attached(accessor) public macro ObservationIgnored() -> ObservationMacros.ObservationIgnoredMacro
+_Concurrency | @freestanding(expression) public macro isolation<T>() -> T 
+_Concurrency | @attached(accessor) @attached(peer, names: prefixed(`$`)) public macro TaskLocal() -> SwiftMacros.TaskLocalMacro
+Swift | @attached(member) @attached(memberAttribute) public macro DebugDescription() -> SwiftMacros.DebugDescriptionMacro
+Swift | @attached(peer, names: named(_lldb_summary)) public macro _DebugDescriptionProperty(_ debugIdentifier: Swift::String, _ computedProperties: [Swift::String]) = #externalMacro(module: "SwiftMacros", type: "_DebugDescriptionPropertyMacro")
+Swift | @freestanding(expression) public macro externalMacro<T>(module: Swift::String, type: Swift::String) -> T 
+Swift | @freestanding(expression) public macro fileID<T>() -> T  where T : Swift::ExpressibleByStringLiteral
+Swift | @freestanding(expression) public macro filePath<T>() -> T  where T : Swift::ExpressibleByStringLiteral
+Swift | @freestanding(expression) public macro file<T>() -> T  where T : Swift::ExpressibleByStringLiteral
+Swift | @freestanding(expression) public macro function<T>() -> T  where T : Swift::ExpressibleByStringLiteral
+Swift | @freestanding(expression) public macro line<T>() -> T  where T : Swift::ExpressibleByIntegerLiteral
+Swift | @freestanding(expression) public macro column<T>() -> T  where T : Swift::ExpressibleByIntegerLiteral
+Swift | @freestanding(expression) public macro dsohandle() -> Swift::UnsafeRawPointer 
+Swift | @freestanding(declaration) public macro warning(_ message: Swift::String) 
+Swift | @freestanding(declaration) public macro error(_ message: Swift::String) 
+Swift | @attached(peer, names: overloaded) public macro _SwiftifyImport(_ paramInfo: Swift::_SwiftifyInfo..., spanAvailability: Swift::String? = nil, typeMappings: [Swift::String : Swift::String] = [:], nullableAsEmptySpan: Swift::Bool = false) -> SwiftMacros.
+Swift | @attached(extension, names: arbitrary) public macro _SwiftifyImportProtocol(_ methodInfo: Swift::_SwiftifyProtocolMethodInfo..., spanAvailability: Swift::String? = nil, typeMappings: [Swift::String : Swift::String] = [:]) -> SwiftMacros.SwiftifyImportP
+UIKit | @freestanding(declaration) public macro Preview(_ name: Swift.String? = nil, traits: DeveloperToolsSupport.PreviewTrait<DeveloperToolsSupport.Preview.ViewTraits>..., @DeveloperToolsSupport.PreviewMacroBodyBuilder<UIView> body: @escaping @_Concurrency.M
+UIKit | @freestanding(declaration) public macro Preview(_ name: Swift.String? = nil, traits: DeveloperToolsSupport.PreviewTrait<DeveloperToolsSupport.Preview.ViewTraits>..., @DeveloperToolsSupport.PreviewMacroBodyBuilder<UIViewController> body: @escaping @_Con
+UIKit | @freestanding(declaration) public macro Preview<T>(_ name: Swift.String? = nil, traits: DeveloperToolsSupport.PreviewTrait<DeveloperToolsSupport.Preview.ViewTraits>..., arguments: [T], @DeveloperToolsSupport.PreviewBodyBuilder<UIView> body: @escaping @
+UIKit | @freestanding(declaration) public macro Preview<T>(_ name: Swift.String? = nil, traits: DeveloperToolsSupport.PreviewTrait<DeveloperToolsSupport.Preview.ViewTraits>..., arguments: [T], @DeveloperToolsSupport.PreviewBodyBuilder<UIViewController> body: @
+FoundationModels | @attached(accessor) @attached(peer, names: prefixed(__Key_)) public macro SessionPropertyEntry() = #externalMacro(
+FoundationModels | @attached(accessor) public macro __SessionPropertyEntryDefaultValue() = #externalMacro(
+FoundationModels | @attached(extension, conformances: FoundationModels::Generable, names: named(init(_:)), named(generatedContent)) @attached(member, names: arbitrary) public macro Generable(description: Swift::String? = nil) -> FoundationModelsMacros.Generabl
+FoundationModels | @attached(extension, conformances: FoundationModels::Generable, names: named(init(_:)), named(generatedContent)) @attached(member, names: arbitrary) public macro Generable(description: Swift::String? = nil, representNilExplicitlyInGeneratedC
+FoundationModels | @attached(extension, conformances: FoundationModels::Generable, names: named(init(_:)), named(generatedContent)) @attached(member, names: arbitrary) public macro Generable(name: Swift::String, description: Swift::String? = nil, representNilE
+FoundationModels | @attached(peer) public macro Guide<T>(description: Swift::String? = nil, _ guides: FoundationModels::GenerationGuide<T>...) -> FoundationModelsMacros.GuideMacro where T : FoundationModels::Generable
+FoundationModels | @attached(peer) public macro Guide<RegexOutput>(description: Swift::String? = nil, _ guides: _StringProcessing::Regex<RegexOutput>) -> FoundationModelsMacros.GuideMacro
+FoundationModels | @attached(peer) public macro Guide(description: Swift::String) -> FoundationModelsMacros.GuideMacro
+SwiftData | @attached(member, conformances: Observation::Observable, SwiftData::PersistentModel, Swift::Sendable, names: named(_$backingData), named(persistentBackingData), named(schemaMetadata), named(init), named(_$observationRegistrar), named(_SwiftDataNoTy
+SwiftData | @attached(member, names: named(modelExecutor), named(modelContainer), named(init)) @attached(extension, conformances: SwiftData::ModelActor) public macro ModelActor() -> SwiftDataMacros.PersistentModelActorMacro
+SwiftData | @attached(peer) public macro Attribute(_ options: SwiftData::Schema.SwiftData::Attribute.SwiftData::Option..., originalName: Swift::String? = nil, hashModifier: Swift::String? = nil) -> SwiftDataMacros.AttributePropertyMacro
+SwiftData | @attached(peer) public macro Relationship(_ options: SwiftData::Schema.SwiftData::Relationship.SwiftData::Option..., deleteRule: SwiftData::Schema.SwiftData::Relationship.SwiftData::DeleteRule = .nullify, minimumModelCount: Swift::Int? = 0, maximum
+SwiftData | @attached(peer) public macro Transient() -> SwiftDataMacros.TransientPropertyMacro
+SwiftData | @freestanding(declaration) public macro Unique<T>(_ constraints: [Swift::PartialKeyPath<T>]...) -> SwiftDataMacros.UniqueConstraintsMacro where T : SwiftData::PersistentModel
+SwiftData | @freestanding(declaration) public macro Index<T>(_ indices: SwiftData::Schema.SwiftData::Index<T>.SwiftData::Types<T>...) -> SwiftDataMacros.IndexMacro where T : SwiftData::PersistentModel
+SwiftData | @freestanding(declaration) public macro Index<T>(_ indices: [Swift::PartialKeyPath<T>]...) -> SwiftDataMacros.IndexMacro where T : SwiftData::PersistentModel
+SwiftData | @attached(accessor, names: named(init), named(get), named(set)) @attached(peer, names: prefixed(`_`)) public macro _PersistedProperty() -> SwiftDataMacros.PersistedPropertyMacro
+SwiftData | @attached(accessor, names: named(init), named(get), named(set)) @attached(peer, names: prefixed(`_`)) public macro _TransformablePersistedProperty() -> SwiftDataMacros.TransformablePersistedPropertyMacro
+SwiftUICore | @attached(accessor) @attached(peer, names: prefixed(__Key_)) public macro Entry() = #externalMacro(
+SwiftUICore | @attached(accessor) public macro __EntryDefaultValue() = #externalMacro(
+SwiftUICore | @freestanding(declaration, names: named(defaultValue)) public macro _EntryDefaultValue<T>(_ value: T, macroName: Swift::String) = #externalMacro(
+SwiftUICore | @freestanding(declaration, names: named(defaultValue)) public macro _EntryDefaultValue<T>(_ value: T, macroName: Swift::String) = #externalMacro(
+SwiftUICore | @freestanding(expression) public macro _SwiftUIEntryTypeCheck<T>(_ type: T.Type, macroName: Swift::String, propertyName: Swift::String) -> Swift::Void = #externalMacro(
+SwiftUICore | @freestanding(expression) public macro _SwiftUIEntryTypeCheck<T>(_ type: T.Type, macroName: Swift::String, propertyName: Swift::String) -> Swift::Void = #externalMacro(
+SwiftUICore | @freestanding(expression) public macro _SwiftUIEntryTypeCheck<T>(_ type: Swift::Optional<T>.Type, macroName: Swift::String, propertyName: Swift::String) -> Swift::Void = #externalMacro(
+SwiftUICore | @attached(accessor, names: named(get)) public macro _PropertyWrapperProjectedValue() = #externalMacro(
+SwiftUICore | @attached(extension, conformances: SwiftUICore::Animatable) @attached(member, names: named(animatableData)) public macro Animatable() = #externalMacro(
+SwiftUICore | @attached(accessor, names: named(willSet)) public macro AnimatableIgnored() = #externalMacro(
+SwiftUICore | @freestanding(declaration) public macro _SwiftUIAnimatableDataProperty(animatableMacroContext: Swift::String, kind: SwiftUICore::AnimatableValues<>) = #externalMacro(
+SwiftUICore | @freestanding(declaration) public macro _SwiftUIAnimatableDataProperty(animatableMacroContext: Swift::String, kind: SwiftUICore::AnimatablePair<SwiftUICore::EmptyAnimatableData, SwiftUICore::EmptyAnimatableData>) = #externalMacro(
+SwiftUICore | @attached(accessor) public macro _AnimatableData() = #externalMacro(
+SwiftUICore | @attached(accessor) public macro _AnimatablePairData() = #externalMacro(
+SwiftUICore | @freestanding(expression) public macro _SwiftUIAnimatableProperty<T>(_ t: T.Type) -> T.Type = #externalMacro(
+SwiftUICore | @freestanding(expression) public macro _SwiftUIAnimatableProperty<T>(_ t: T.Type) -> SwiftUICore::EmptyAnimatableData.Type = #externalMacro(
+SwiftUICore | @attached(accessor, names: named(init), named(get), named(set)) @attached(peer, names: prefixed(`_`), prefixed(__), prefixed(`$`)) public macro State() = #externalMacro(
+SwiftUICore | @attached(accessor, names: named(init), named(get), named(set)) @attached(peer, names: prefixed(`_`), prefixed(__), prefixed(`$`)) public macro State<Value>(initialValue: Value) = #externalMacro(
+SwiftUICore | @attached(accessor, names: named(init), named(get), named(set)) @attached(peer, names: prefixed(`_`), prefixed(__), prefixed(`$`)) public macro State<Value>(wrappedValue: Value) = #externalMacro(
+SwiftUICore | @attached(accessor, names: named(init), named(get), named(set)) public macro _StatePropertyWrapperStorage(initialValue: Swift::String) = #externalMacro(
+SwiftUICore | @attached(accessor, names: named(init), named(get), named(set)) public macro _StatePropertyWrapperStorage() = #externalMacro(
+SwiftUICore | @attached(accessor, names: named(get)) public macro _StateInitialStoredValue(_ initialValue: Swift::String) = #externalMacro(
+SwiftUICore | @attached(accessor, names: named(get)) public macro _StateProjectedValue() = #externalMacro(
+SwiftUICore | @freestanding(declaration, names: arbitrary) public macro _SwiftUIState<T>(_ type: T.Type, _ named: Swift::String) = #externalMacro(
+StateReporting | @attached(member, names: named(metadataDictionary)) @attached(extension, conformances: StateReporting::ReportableMetadata) public macro ReportableMetadata() = #externalMacro(
+StateReporting | @attached(peer) public macro ReportableMetadataIgnored() = #externalMacro(
+StateReporting | @attached(peer) public macro ReportableMetadataKey(_ key: Swift::String) = #externalMacro(
+SwiftUI | @freestanding(declaration) public macro Preview(_ name: Swift.String? = nil, traits: DeveloperToolsSupport.PreviewTrait<DeveloperToolsSupport.Preview.ViewTraits>, _ additionalTraits: DeveloperToolsSupport.PreviewTrait<DeveloperToolsSupport.Preview.Vi
+SwiftUI | @freestanding(declaration) public macro Preview<T>(_ name: Swift.String? = nil, traits: DeveloperToolsSupport.PreviewTrait<DeveloperToolsSupport.Preview.ViewTraits>..., arguments: [T], @SwiftUICore.ContentBuilder body: @escaping @_Concurrency.MainAct
+SwiftUI | @freestanding(declaration) public macro Preview(_ name: Swift.String? = nil, @SwiftUICore.ContentBuilder body: @escaping @_Concurrency.MainActor () -> any SwiftUICore.View) -> PreviewsMacros.SwiftUIView
+SwiftUI | @attached(peer) public macro Previewable() = #externalMacro(
+AppIntents | @attached(memberAttribute) @attached(extension, conformances: AppIntents::AppEntity, AppIntents::AssistantSchemaEntity, AppIntents::FileEntity, AppIntents::UniqueAppEntity, AppIntents::URLRepresentableEntity, names: named(__appSchemaEntity)) publi
+AppIntents | @attached(extension, conformances: AppIntents::AppEnum, AppIntents::AssistantSchemaEnum, names: named(__appSchemaEnum)) public macro AppEnum<T>(schema: T) -> AppIntentsMacros.AppEnumMacro where T : AppIntents::AppSchemaEnum
+AppIntents | @attached(memberAttribute) @attached(extension, conformances: AppIntents::AppIntent, AppIntents::AssistantSchemaIntent, AppIntents::ShowInAppSearchResultsIntent, AppIntents::OpenIntent, AppIntents::DeleteIntent, AppIntents::AudioPlaybackIntent, Ap
+AppIntents | @attached(memberAttribute) @attached(extension, conformances: AppIntents::AppEntity, AppIntents::AssistantSchemaEntity, names: named(__assistantSchemaEntity)) public macro AssistantEntity<T>(schema: T) -> AppIntentsMacros.AssistantEntityMacros whe
+AppIntents | @attached(extension, conformances: AppIntents::AssistantSchemaEnum, names: named(__assistantSchemaEnum)) public macro AssistantEnum<T>(schema: T) -> AppIntentsMacros.AssistantEnumMacros where T : AppIntents::AssistantSchemas.AppIntents::Enum
+AppIntents | @attached(memberAttribute) @attached(extension, conformances: AppIntents::AssistantSchemaIntent, AppIntents::ShowInAppSearchResultsIntent, names: named(__assistantSchemaIntent)) public macro AssistantIntent<T>(schema: T) -> AppIntentsMacros.Assist
+AppIntents | @_documentation(visibility: internal) @attached(member, names: named(prompt), named(conversationIdentifier), named(configuration)) @attached(extension, conformances: AppIntents::_ModelDelegationIntent, names: named(perform)) public macro _ModelDel
+AppIntents | @attached(peer, names: prefixed(`$`), prefixed(`_`)) @attached(accessor, names: named(get), named(set)) public macro ComputedProperty() -> AppIntentsMacros.EntityPropertyMacro
+AppIntents | @attached(peer, names: prefixed(`$`), prefixed(`_`)) @attached(accessor, names: named(get), named(set)) public macro ComputedProperty(title: Foundation::LocalizedStringResource) -> AppIntentsMacros.EntityPropertyMacro
+AppIntents | @attached(peer, names: prefixed(`$`), prefixed(`_`)) @attached(accessor, names: named(get), named(set)) public macro DeferredProperty() -> AppIntentsMacros.EntityPropertyMacro
+AppIntents | @attached(peer, names: prefixed(`$`), prefixed(`_`)) @attached(accessor, names: named(get), named(set)) public macro DeferredProperty(title: Foundation::LocalizedStringResource) -> AppIntentsMacros.EntityPropertyMacro
+AppIntents | @attached(peer, names: prefixed(`$`), prefixed(`_`)) @attached(accessor, names: named(get), named(set)) public macro DeferredProperty(indexingKey: Swift::PartialKeyPath<CoreSpotlight::CSSearchableItemAttributeSet>) -> AppIntentsMacros.EntityProper
+AppIntents | @attached(peer, names: prefixed(`$`), prefixed(`_`)) @attached(accessor, names: named(get), named(set)) public macro DeferredProperty(title: Foundation::LocalizedStringResource, indexingKey: Swift::PartialKeyPath<CoreSpotlight::CSSearchableItemAtt
+AppIntents | @attached(peer, names: prefixed(`$`), prefixed(`_`)) @attached(accessor, names: named(get), named(set)) public macro ComputedProperty(indexingKey: Swift::PartialKeyPath<CoreSpotlight::CSSearchableItemAttributeSet>) -> AppIntentsMacros.EntityProper
+AppIntents | @attached(peer, names: prefixed(`$`), prefixed(`_`)) @attached(accessor, names: named(get), named(set)) public macro ComputedProperty(title: Foundation::LocalizedStringResource, indexingKey: Swift::PartialKeyPath<CoreSpotlight::CSSearchableItemAtt
+AppIntents | @attached(peer, names: prefixed(`$`), prefixed(`_`)) @attached(accessor, names: named(get), named(set)) public macro ComputedProperty(customIndexingKey: CoreSpotlight::CSCustomAttributeKey) -> AppIntentsMacros.EntityPropertyMacro
+AppIntents | @attached(peer, names: prefixed(`$`), prefixed(`_`)) @attached(accessor, names: named(get), named(set)) public macro ComputedProperty(title: Foundation::LocalizedStringResource, customIndexingKey: CoreSpotlight::CSCustomAttributeKey) -> AppIntents
+AppIntents | @attached(extension, conformances: AppIntents::_IntentValueRepresentable, AppIntents::AppUnionValue, names: arbitrary) public macro UnionValue() = #externalMacro(module: "AppIntentsMacros", type: "_UnionValueMacro")
+Foundation | @freestanding(expression) public macro Expression<each Input, Output>(_ body: (repeat each Input) -> Output) -> Foundation::Expression<repeat each Input, Output> -> FoundationMacros.ExpressionMacro
+Foundation | @freestanding(expression) public macro Predicate<each Input>(_ body: (repeat each Input) -> Swift::Bool) -> Foundation::Predicate<repeat each Input> -> FoundationMacros.PredicateMacro
+Foundation | @freestanding(expression) public macro bundle() -> Foundation::Bundle -> FoundationMacros.BundleMacro
+WidgetKit | @freestanding(declaration) public macro Preview<Widget>(_ name: Swift::String? = nil, as family: WidgetKit::WidgetFamily, widget: @escaping () -> Widget, @WidgetKit::PreviewTimelineBuilder timeline: @escaping @_Concurrency::MainActor () async -> [a
+WidgetKit | @freestanding(declaration) public macro Preview<Widget, Provider>(_ name: Swift::String? = nil, as family: WidgetKit::WidgetFamily, widget: @escaping () -> Widget, timelineProvider: @escaping () -> Provider) -> PreviewsMacros.Common where Widget : 
+WidgetKit | @freestanding(declaration) public macro Preview<Widget, Provider>(_ name: Swift::String? = nil, as family: WidgetKit::WidgetFamily, using intent: Provider.Intent, widget: @escaping () -> Widget, timelineProvider: @escaping () -> Provider) -> Previe
+WidgetKit | @freestanding(declaration) public macro Preview<Widget, Provider>(_ name: Swift::String? = nil, as family: WidgetKit::WidgetFamily, using intent: Provider.Intent, widget: @escaping () -> Widget, timelineProvider: @escaping () -> Provider) -> Previe
+WidgetKit | @freestanding(declaration) public macro Preview<Widget, Entry>(_ name: Swift::String? = nil, widget: @escaping @_Concurrency::MainActor () -> Widget, @WidgetKit::PreviewRelevanceEntryBuilder<Entry> relevanceEntries: @escaping @_Concurrency::MainAct
+WidgetKit | @freestanding(declaration) public macro Preview<Widget, Provider>(_ name: Swift::String? = nil, widget: @escaping @_Concurrency::MainActor () -> Widget, relevanceProvider: @escaping @_Concurrency::MainActor () -> Provider) -> PreviewsMacros.Common 
+WidgetKit | @freestanding(declaration) public macro Preview<Widget, Provider>(_ name: Swift::String? = nil, widget: @escaping @_Concurrency::MainActor () -> Widget, relevanceProvider: @escaping @_Concurrency::MainActor () -> Provider, relevance: @escaping @_Co
+WidgetKit | @freestanding(declaration) public macro Preview<Widget, Attributes>(_ name: Swift::String? = nil, as viewKind: WidgetKit::ActivityPreviewViewKind, using attributes: Attributes, widget: @escaping () -> Widget, @WidgetKit::PreviewActivityBuilder<Attr
+TipKit | @_documentation(visibility: private) @attached(accessor, names: named(get), named(set)) @attached(peer, names: prefixed(`$`)) public macro Parameter(_ options: TipKit::Tips.TipKit::ParameterOption...) -> TipKitMacros.ParameterMacro
+TipKit | @_documentation(visibility: private) @freestanding(expression) public macro Rule<each Input>(_ input: repeat each Input, _ body: (repeat (each Input).Value) -> Swift::Bool) -> TipKit::Tips.TipKit::Rule -> TipKitMacros.RuleMacro where repeat each Input

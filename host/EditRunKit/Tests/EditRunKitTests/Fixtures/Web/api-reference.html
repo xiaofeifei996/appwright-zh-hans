@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Tide API Reference</title></head>
+<body><header><a href="/">Tide API</a></header>
+<main><h1>Tide API Reference</h1><p>Version 1 of the REST API. All endpoints return JSON over HTTPS.</p>
+<section><h2>List stations</h2><p><code>GET /v1/stations</code></p><p>Returns every station the account can read, ordered by name. Use the limit and cursor parameters to page through large catalogues.</p></section>
+<section><h2>Get a station</h2><p><code>GET /v1/stations/{id}</code></p><p>Returns one station with its coordinates, time zone and the date range for which predictions are available.</p></section>
+<section><h2>Parameters</h2><p>Every prediction endpoint accepts the same query parameters. The station id parameter is required and names the station to predict for. The date parameter selects the day, in the station's local time zone, and defaults to today. The interval parameter sets the spacing of height samples in minutes; allowed values are 6, 15 and 60. The units parameter chooses metric or imperial heights.</p><table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>station</td><td>string</td><td>The station id. Required.</td></tr><tr><td>date</td><td>date</td><td>The day to predict for. Optional.</td></tr><tr><td>interval</td><td>integer</td><td>Minutes between samples: 6, 15 or 60.</td></tr><tr><td>units</td><td>string</td><td>metric or imperial.</td></tr></tbody></table></section>
+<section><h2>Get predictions</h2><p><code>GET /v1/predictions</code></p><p>Returns heights at the requested interval and the times of high and low water for one day. The response is cached for one hour.</p></section>
+<section><h2>Get extremes</h2><p><code>GET /v1/extremes</code></p><p>Returns only the high and low water events for a date range of up to 31 days.</p></section>
+<section><h2>Search stations</h2><p><code>GET /v1/search</code></p><p>Finds stations by name. Matching is case-insensitive and ignores accents. At most 25 results are returned.</p></section>
+<section><h2>Nearby stations</h2><p><code>GET /v1/nearby</code></p><p>Finds stations within a radius of a coordinate, sorted by distance.</p></section>
+<section><h2>Authentication</h2><p>Send your key in the Authorization header as a bearer token. Keys are created in the dashboard and can be revoked at any time.</p></section>
+<section><h2>Rate limits</h2><p>Each key may make 60 requests per minute. Over the limit the API answers 429 with a Retry-After header counted in seconds.</p></section>
+<section><h2>Errors</h2><p>Errors use standard status codes and a JSON body with a code and a message. A 404 means the resource does not exist; a 422 means a parameter failed validation.</p></section>
+
+</main><footer>Tide API 2026</footer></body></html>

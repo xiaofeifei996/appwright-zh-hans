@@ -1,0 +1,330 @@
+name: OnDeviceSwift
+options:
+  bundleIdPrefix: studio.blackpaw
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    ENABLE_BITCODE: NO
+    # Single source for the user-visible name; the IPA file name uses it too (scripts/sideload).
+    APP_DISPLAY_NAME: Appwright
+    # The owner's team ID. SideStore and AltStore append the installer's team to the bundle id when they re-sign
+    # (studio.blackpaw.appwright.<team>) and don't rewrite Info.plist, and iOS only accepts a task identifier listed
+    # under the running bundle id, so this keeps the owner's own sideloaded install able to run background tasks.
+    # Another team's install can't register them (see BackgroundPermittedIdentifiersTests); the agent runs in the foreground.
+    SIGNING_TEAM_ID: 52M9C6892K
+    # Overridden per release by scripts/build-device-ipa.sh (tag sN -> 0.N / N); app and appexes share them.
+    MARKETING_VERSION: "0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEAD_CODE_STRIPPING: YES
+    # LiveContainer relied on Xcode header maps across its folders; spell the folders out instead.
+    LC_ROOT: $(PROJECT_DIR)/../vendor/LiveContainer
+    LC_HEADER_SEARCH_PATHS: >-
+      $(LC_ROOT)/LiveContainer $(LC_ROOT)/LiveContainer/Tweaks $(LC_ROOT)/litehook/src
+      $(LC_ROOT)/litehook/external/include $(LC_ROOT)/LiveContainerSwiftUI/Utilities
+      $(LC_ROOT)/LiveContainerSwiftUI/Models $(LC_ROOT)/LiveContainerSwiftUI/MultitaskSupport
+      $(PROJECT_DIR)/EditRunKit/Sources/GuestCapture/include $(PROJECT_DIR)/GuestShot $(PROJECT_DIR)/GuestNotify
+packages:
+  EditRunKit:
+    path: EditRunKit
+  Runestone:
+    url: https://github.com/simonbs/Runestone
+    exactVersion: 0.5.2
+  TreeSitterLanguages:
+    url: https://github.com/simonbs/TreeSitterLanguages
+    exactVersion: 0.1.10
+targets:
+  OnDeviceSwift:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - Shared
+      - ActivityUI
+      - ../vendor/LiveContainer/LiveContainerSwiftUI/Models/LCAppInfo.h
+      - ../vendor/LiveContainer/LiveContainerSwiftUI/Models/LCAppInfo.m
+      - ../vendor/LiveContainer/LiveContainerSwiftUI/Models/LCContainer.swift
+      - ../vendor/LiveContainer/LiveContainerSwiftUI/Utilities/LCUtils.h
+      - ../vendor/LiveContainer/LiveContainerSwiftUI/Utilities/LCUtils.m
+      - ../vendor/LiveContainer/LiveContainerSwiftUI/MultitaskSupport/AppSceneViewController.h
+      - ../vendor/LiveContainer/LiveContainerSwiftUI/MultitaskSupport/AppSceneViewController.m
+      - ../vendor/LiveContainer/LiveContainerSwiftUI/MultitaskSupport/UIKitHooks.m
+      - ../vendor/LiveContainer/LiveContainerSwiftUI/MultitaskSupport/UIKitPrivate+MultitaskSupport.h
+      - ../vendor/LiveContainer/Shim
+      # Acknowledgements screen: the app's own license and notice, and the vendored components' licenses.
+      - path: ../LICENSE
+        buildPhase: resources
+      - path: ../NOTICE
+        buildPhase: resources
+      - path: ../vendor/LiveContainer/LICENSES
+        type: folder
+        buildPhase: resources
+      - path: ../third-party-licenses
+        type: folder
+        buildPhase: resources
+      # The agent's design guide: Markdown topics read by the design_guide tool.
+      - path: Resources/DesignGuide
+        type: folder
+        buildPhase: resources
+      # Fixture Swift packages for the package build check (-package-build-check).
+      - path: Resources/PackageFixtures
+        type: folder
+        buildPhase: resources
+      # Source archives of the fixture packages that `-agent-e2e`'s stub GitHub serves (scripts/make-package-fixtures.sh).
+      - path: Resources/E2E/Packages
+        type: folder
+        buildPhase: resources
+      - Resources/Assets.xcassets
+      # 简体中文汉化资源：zh-Hans.lproj/Localizable.strings + InfoPlist.strings
+      - path: Resources/zh-Hans.lproj
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: EditRunKit
+      - package: EditRunKit
+        product: AgentActivityModel
+      - target: OnDeviceSwiftActivity
+      - package: Runestone
+        product: Runestone
+      - package: TreeSitterLanguages
+        product: TreeSitterSwiftRunestone
+      - framework: ../work/dist/ToolchainKit.xcframework
+        embed: false
+      # Stage 6: embedded LiveContainer runtime (vendor/LiveContainer, PATCHES.md).
+      - target: LiveContainerShared
+      - target: ZSign       # dlopen'd by LCUtils from @executable_path/Frameworks/ZSign.dylib
+        link: false
+        embed: true
+        copy:
+          destination: frameworks
+      - target: LiveProcess
+      - framework: ../vendor/LiveContainer/Dependencies/OpenSSL.xcframework
+        embed: true
+      - sdk: IOKit.framework
+      # Chat titles. Weak: the app targets iOS 17 and the framework only exists on iOS 26+ (dyld would refuse to launch otherwise).
+      - sdk: FoundationModels.framework
+        weak: true
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: $(APP_DISPLAY_NAME)
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        # 汉化：声明支持的语言，iOS 设置里可为 Appwright 单独切换中文
+        CFBundleLocalizations: [en, zh-Hans]
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        LSApplicationQueriesSchemes: [sidestore, altstore-classic, altstore]
+        CFBundleURLTypes:
+          - CFBundleURLName: studio.blackpaw.appwright
+            CFBundleURLSchemes: [appwright]
+        # A tapped .p12/.pfx (Files, "Open in", a signer) opens the signing-certificate import; Alternate leaves other
+        # certificate apps as the default.
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: "PKCS #12 Certificate"
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [com.rsa.pkcs-12]
+        # Background agent (Phase 0 spike): continued processing task + Live Activity.
+        NSSupportsLiveActivities: true
+        # The agent's task identifiers are children of the running bundle id: as built, as re-signed by SideStore, and
+        # the original literal.
+        BGTaskSchedulerPermittedIdentifiers:
+          - $(PRODUCT_BUNDLE_IDENTIFIER).agent.*
+          - $(PRODUCT_BUNDLE_IDENTIFIER).$(SIGNING_TEAM_ID).agent.*
+          - studio.blackpaw.appwright.agent.*
+        UIBackgroundModes: [processing]
+        # Guest apps run inside this app (and its LiveProcess extension): iOS reads these for their privacy prompts.
+        NSCameraUsageDescription: Apps you build in Appwright can use the camera when they ask.
+        NSMicrophoneUsageDescription: Apps you build in Appwright can use the microphone when they ask.
+        NSPhotoLibraryUsageDescription: Apps you build in Appwright can use your photo library when they ask.
+        NSPhotoLibraryAddUsageDescription: Apps you build in Appwright can add to your photo library when they ask.
+        NSLocationWhenInUseUsageDescription: Apps you build in Appwright can use your location while they are open, when they ask.
+        NSSpeechRecognitionUsageDescription: Apps you build in Appwright can use speech recognition when they ask.
+        NSBluetoothAlwaysUsageDescription: Apps you build in Appwright can use Bluetooth to talk to nearby devices when they ask.
+        NSContactsUsageDescription: Apps you build in Appwright can read your contacts when they ask.
+        NSCalendarsFullAccessUsageDescription: Apps you build in Appwright can read and change your calendar events when they ask.
+        NSCalendarsWriteOnlyAccessUsageDescription: Apps you build in Appwright can add events to your calendar when they ask.
+        NSRemindersFullAccessUsageDescription: Apps you build in Appwright can read and change your reminders when they ask.
+        NSFaceIDUsageDescription: Apps you build in Appwright can use Face ID to confirm it is you when they ask.
+        NSMotionUsageDescription: Apps you build in Appwright can use your device's motion data when they ask.
+        # One key serves both: the custom model endpoint (this process) and guest apps that run inside it.
+        NSLocalNetworkUsageDescription: Connect to model servers on your network. Apps you build in Appwright can also connect to devices on your local network when you allow it.
+        # Plain http only to local addresses (a custom endpoint on the LAN); EndpointURLValidator enforces which hosts.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    entitlements:
+      path: OnDeviceSwift.entitlements
+      properties:
+        com.apple.developer.kernel.increased-memory-limit: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: studio.blackpaw.appwright
+        PRODUCT_NAME: Appwright
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        OTHER_LDFLAGS: ["-lc++"]
+        GENERATE_INFOPLIST_FILE: NO
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/Runtime/LCRuntime-Bridging.h
+        HEADER_SEARCH_PATHS: $(inherited) $(LC_HEADER_SEARCH_PATHS)
+        CLANG_CXX_LANGUAGE_STANDARD: gnu++20
+    postCompileScripts:
+      - name: Bundle toolchain resources
+        shell: /bin/bash
+        script: exec "${PROJECT_DIR}/../scripts/bundle-resources.sh"
+        basedOnDependencyAnalysis: false
+
+  # ---- Stage 6: vendored LiveContainer runtime (see vendor/LiveContainer/PATCHES.md) ----
+  LiveContainerShared:
+    type: framework
+    platform: iOS
+    sources:
+      - path: ../vendor/LiveContainer/LiveContainer
+        headerVisibility: project
+      - path: ../vendor/LiveContainer/litehook/src
+        headerVisibility: project
+      - path: ../vendor/LiveContainer/litehook/external/include
+        headerVisibility: project
+      # P-09 crash capture: plain C shared with EditRunKit's macOS probe tests.
+      - path: EditRunKit/Sources/GuestCapture
+        headerVisibility: project
+      # P-10 screenshot capture: UIKit, so it stays out of the SwiftPM GuestCapture target that `swift test` builds on macOS.
+      - path: GuestShot
+        headerVisibility: project
+      # P-12 guest notifications: swizzles UNUserNotificationCenter, so it stays out of the SwiftPM target too.
+      - path: GuestNotify
+        headerVisibility: project
+    dependencies:
+      - sdk: Security.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: studio.blackpaw.appwright.LiveContainerShared
+        PRODUCT_NAME: LiveContainerShared
+        EXCLUDED_ARCHS[sdk=iphonesimulator*]: x86_64   # litehook's arm64 asm
+        GENERATE_INFOPLIST_FILE: YES
+        DEFINES_MODULE: YES
+        OTHER_CFLAGS: ["-fcommon"]
+        APPLICATION_EXTENSION_API_ONLY: YES   # LiveProcess.appex links it
+        CLANG_CXX_LANGUAGE_STANDARD: gnu++20
+        HEADER_SEARCH_PATHS: $(inherited) $(LC_HEADER_SEARCH_PATHS)
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: ["$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks"]
+
+  ZSign:
+    type: library.dynamic
+    platform: iOS
+    sources:
+      - path: ../vendor/LiveContainer/ZSign
+    dependencies:
+      - framework: ../vendor/LiveContainer/Dependencies/OpenSSL.xcframework
+        embed: false
+    settings:
+      base:
+        PRODUCT_NAME: ZSign
+        EXCLUDED_ARCHS[sdk=iphonesimulator*]: x86_64   # litehook's arm64 asm
+        EXECUTABLE_PREFIX: ""
+        CLANG_CXX_LANGUAGE_STANDARD: gnu++20
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: ["$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks"]
+
+  LiveProcess:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ../vendor/LiveContainer/LiveProcess
+    dependencies:
+      - target: LiveContainerShared
+        embed: false
+    # Replaces upstream LiveProcess/Info.plist + entitlements (vendor/LiveContainer/PATCHES.md).
+    info:
+      path: LiveProcess/Info.plist
+      properties:
+        CFBundleDisplayName: LiveProcess
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CADisableMinimumFrameDurationOnPhone: true
+        # Guest apps' privacy prompts read these (generic: a guest's own plist can't add keys).
+        NSCameraUsageDescription: Apps you build in Appwright can use the camera when they ask.
+        NSMicrophoneUsageDescription: Apps you build in Appwright can use the microphone when they ask.
+        NSPhotoLibraryUsageDescription: Apps you build in Appwright can use your photo library when they ask.
+        NSPhotoLibraryAddUsageDescription: Apps you build in Appwright can add to your photo library when they ask.
+        NSLocationWhenInUseUsageDescription: Apps you build in Appwright can use your location while they are open, when they ask.
+        NSSpeechRecognitionUsageDescription: Apps you build in Appwright can use speech recognition when they ask.
+        NSBluetoothAlwaysUsageDescription: Apps you build in Appwright can use Bluetooth to talk to nearby devices when they ask.
+        NSContactsUsageDescription: Apps you build in Appwright can read your contacts when they ask.
+        NSCalendarsFullAccessUsageDescription: Apps you build in Appwright can read and change your calendar events when they ask.
+        NSCalendarsWriteOnlyAccessUsageDescription: Apps you build in Appwright can add events to your calendar when they ask.
+        NSRemindersFullAccessUsageDescription: Apps you build in Appwright can read and change your reminders when they ask.
+        NSFaceIDUsageDescription: Apps you build in Appwright can use Face ID to confirm it is you when they ask.
+        NSMotionUsageDescription: Apps you build in Appwright can use your device's motion data when they ask.
+        NSLocalNetworkUsageDescription: Apps you build in Appwright can connect to devices on your local network when you allow it.
+        # Kept from upstream: LCBootstrap.m sets isLiveProcess by reading this scheme (PATCHES.md).
+        CFBundleURLTypes:
+          - CFBundleURLName: studio.blackpaw.appwright.liveprocess
+            CFBundleURLSchemes: [liveprocess]
+        NSExtension:
+          NSExtensionAttributes:
+            NSExtensionActivationRule: FALSEPREDICATE
+          NSExtensionContextClass: NSExtensionContext
+          NSExtensionContextHostClass: NSExtensionContext
+          NSExtensionPointIdentifier: com.apple.ar.viewer
+          NSExtensionPrincipalClass: LiveProcessHandler
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        XPCService:
+          ServiceType: Application
+          _MultipleInstances: true
+          _ProcessType: App
+    entitlements:
+      path: LiveProcess/LiveProcess.entitlements
+      properties:
+        com.apple.developer.kernel.increased-memory-limit: true
+        get-task-allow: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: studio.blackpaw.appwright.LiveProcess
+        PRODUCT_NAME: LiveProcess
+        EXCLUDED_ARCHS[sdk=iphonesimulator*]: x86_64   # litehook's arm64 asm
+        EXECUTABLE_NAME: LiveProcess
+        GENERATE_INFOPLIST_FILE: YES
+        DEAD_CODE_STRIPPING: NO
+        ENABLE_DEBUG_DYLIB: NO
+        HEADER_SEARCH_PATHS: $(inherited) $(LC_HEADER_SEARCH_PATHS)
+        LD_RUNPATH_SEARCH_PATHS: ["$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks"]
+
+  # ---- Background agent: Live Activity widget extension ----
+  OnDeviceSwiftActivity:
+    type: app-extension
+    platform: iOS
+    sources:
+      - OnDeviceSwiftActivity/Sources
+      - Shared
+      - ActivityUI
+    dependencies:
+      - package: EditRunKit
+        product: AgentActivityModel
+      - sdk: SwiftUI.framework
+      - sdk: WidgetKit.framework
+    info:
+      path: OnDeviceSwiftActivity/Info.plist
+      properties:
+        CFBundleDisplayName: $(APP_DISPLAY_NAME) Activity
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: OnDeviceSwiftActivity/OnDeviceSwiftActivity.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: studio.blackpaw.appwright.Activity
+        PRODUCT_NAME: AppwrightActivity
+        GENERATE_INFOPLIST_FILE: YES
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: ["$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks"]

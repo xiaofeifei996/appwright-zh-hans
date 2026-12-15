@@ -1,0 +1,245 @@
+@__swiftmacro_7SwiftUI17EnvironmentValuesV6SampleE10sampleFlag5EntryfMa_.swift
+------------------------------
+{
+    get {
+        self[__Key_sampleFlag.self]
+    }
+    set {
+        self[__Key_sampleFlag.self] = newValue
+    }
+    _modify {
+        yield &self[__Key_sampleFlag.self]
+    }
+}
+------------------------------
+@__swiftmacro_7SwiftUI17EnvironmentValuesV6SampleE10sampleFlag5EntryfMp_.swift
+------------------------------
+private struct __Key_sampleFlag: SwiftUICore.EnvironmentKey {
+    @SwiftUICore.__EntryDefaultValue
+    static var defaultValue: Bool = false
+}
+------------------------------
+@__swiftmacro_7SwiftUI17EnvironmentValuesV6SampleE16__Key_sampleFlag33_79880137E01542A47A3CB88AF30E0B6FLLV12defaultValue014__EntryDefaultQ0fMa_.swift
+------------------------------
+{
+    get {
+        false
+    }
+}
+------------------------------
+@__swiftmacro_6Sample7Counter10ObservablefMm_.swift
+------------------------------
+@ObservationIgnored private let _$observationRegistrar = Observation.ObservationRegistrar()
+
+internal nonisolated func access<$s6Sample7Counter10ObservablefMm_6MemberfMu_>(
+  keyPath: KeyPath<Counter, $s6Sample7Counter10ObservablefMm_6MemberfMu_>
+) {
+  _$observationRegistrar.access(self, keyPath: keyPath)
+}
+
+internal nonisolated func withMutation<$s6Sample7Counter10ObservablefMm_6MemberfMu0_, $s6Sample7Counter10ObservablefMm_14MutationResultfMu_>(
+  keyPath: KeyPath<Counter, $s6Sample7Counter10ObservablefMm_6MemberfMu0_>,
+  _ mutation: () throws -> $s6Sample7Counter10ObservablefMm_14MutationResultfMu_
+) rethrows -> $s6Sample7Counter10ObservablefMm_14MutationResultfMu_ {
+  try _$observationRegistrar.withMutation(of: self, keyPath: keyPath, mutation)
+}
+
+private nonisolated func shouldNotifyObservers<$s6Sample7Counter10ObservablefMm_6MemberfMu1_>(_ lhs: $s6Sample7Counter10ObservablefMm_6MemberfMu1_, _ rhs: $s6Sample7Counter10ObservablefMm_6MemberfMu1_) -> Bool {
+    true
+}
+
+private nonisolated func shouldNotifyObservers<$s6Sample7Counter10ObservablefMm_6MemberfMu2_: Equatable>(_ lhs: $s6Sample7Counter10ObservablefMm_6MemberfMu2_, _ rhs: $s6Sample7Counter10ObservablefMm_6MemberfMu2_) -> Bool {
+    lhs != rhs
+}
+
+private nonisolated func shouldNotifyObservers<$s6Sample7Counter10ObservablefMm_6MemberfMu3_: AnyObject>(_ lhs: $s6Sample7Counter10ObservablefMm_6MemberfMu3_, _ rhs: $s6Sample7Counter10ObservablefMm_6MemberfMu3_) -> Bool {
+    lhs !== rhs
+}
+
+private nonisolated func shouldNotifyObservers<$s6Sample7Counter10ObservablefMm_6MemberfMu4_: Equatable & AnyObject>(_ lhs: $s6Sample7Counter10ObservablefMm_6MemberfMu4_, _ rhs: $s6Sample7Counter10ObservablefMm_6MemberfMu4_) -> Bool {
+    lhs != rhs
+}
+------------------------------
+@__swiftmacro_6Sample7CounterC5count10ObservablefMr_.swift
+------------------------------
+@ObservationTracked
+------------------------------
+@__swiftmacro_6Sample7CounterC5count18ObservationTrackedfMp_.swift
+------------------------------
+@ObservationIgnored
+private  var _count  = 0
+------------------------------
+@__swiftmacro_6Sample7CounterC5cache10ObservablefMr0_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6Sample7CounterC5count18ObservationTrackedfMa_.swift
+------------------------------
+{
+    @storageRestrictions(initializes: _count)
+    init(initialValue) {
+      _count = initialValue
+    }
+    get {
+      access(keyPath: \.count)
+      return _count
+    }
+    set {
+      guard shouldNotifyObservers(_count, newValue) else {
+        _count = newValue
+        return
+      }
+      withMutation(keyPath: \.count) {
+        _count = newValue
+      }
+    }
+    _modify {
+      access(keyPath: \.count)
+      _$observationRegistrar.willSet(self, keyPath: \.count)
+      defer {
+          _$observationRegistrar.didSet(self, keyPath: \.count)
+      }
+      yield &_count
+    }
+}
+------------------------------
+@__swiftmacro_6Sample7CounterC6_count33_79880137E01542A47A3CB88AF30E0B6FLL18ObservationIgnoredfMa_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6Sample7Counter10ObservablefMe_.swift
+------------------------------
+extension Counter: nonisolated Observation.Observable {
+}
+------------------------------
+@__swiftmacro_6Sample7CounterC5cache18ObservationIgnoredfMa_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6Sample7CounterC22_$observationRegistrar33_79880137E01542A47A3CB88AF30E0B6FLL18ObservationIgnoredfMa_.swift
+------------------------------
+
+------------------------------
+@__swiftmacro_6Sample11CounterViewV1n33_79880137E01542A47A3CB88AF30E0B6FLL5StatefMp_.swift
+------------------------------
+private var __n = SwiftUICore.State._makeStorage({
+        0
+    })
+
+@SwiftUICore._StatePropertyWrapperStorage(initialValue: "JHM2U2FtcGxlMTFDb3VudGVyVmlld1YxbjMzXzc5ODgwMTM3RTAxNTQyQTQ3QTNDQjg4QUYzMEUwQjZGTEw1U3RhdGVmTXBfMjBfaW5pdGlhbFN0b3JlZFZhbHVlX2ZNdV8=")
+private var _n: SwiftUICore.State<_>! = SwiftUICore._stateNil(of: {
+        SwiftUICore.State(initialValue: 0)
+    })
+
+@SwiftUICore._StateProjectedValue
+private var $n = SwiftUICore.State(initialValue: 0).projectedValue
+
+@SwiftUICore._StateInitialStoredValue("U3dpZnRVSUNvcmUuU3RhdGUuX21ha2VTdG9yYWdlKHsgMCB9KQ==")
+private static var $s6Sample11CounterViewV1n33_79880137E01542A47A3CB88AF30E0B6FLL5StatefMp_20_initialStoredValue_fMu_ = (SwiftUICore.State._makeStorage(initialValue: 0))
+------------------------------
+@__swiftmacro_6Sample11CounterViewV5label5StatefMp_.swift
+------------------------------
+private var _label = SwiftUICore.State<String>(initialValue: "x")
+
+@SwiftUICore._PropertyWrapperProjectedValue
+var $label = SwiftUICore.State<String>(initialValue: "x").projectedValue
+------------------------------
+@__swiftmacro_6Sample11CounterViewV1n33_79880137E01542A47A3CB88AF30E0B6FLL5StatefMa_.swift
+------------------------------
+{
+    get {
+        __n.wrappedValue
+    }
+    nonmutating set {
+        __n.wrappedValue = newValue
+    }
+}
+------------------------------
+@__swiftmacro_6Sample11CounterViewV2_n33_79880137E01542A47A3CB88AF30E0B6FLL28_StatePropertyWrapperStoragefMa_.swift
+------------------------------
+{
+    @storageRestrictions(initializes: __n)
+    init(initialValue) {
+        if initialValue == nil {
+            __n = Self.$s6Sample11CounterViewV1n33_79880137E01542A47A3CB88AF30E0B6FLL5StatefMp_20_initialStoredValue_fMu_
+        } else {
+            __n = SwiftUICore.State._makeStorage(initialValue: initialValue.wrappedValue)
+        }
+    }
+    get {
+        SwiftUICore.State(initialValue: __n.wrappedValue)
+    }
+    set {
+        if newValue != nil {
+            __n = SwiftUICore.State._makeStorage(initialValue: newValue.wrappedValue)
+        }
+    }
+}
+------------------------------
+@__swiftmacro_6Sample11CounterViewV5label5StatefMa_.swift
+------------------------------
+{
+    @storageRestrictions(initializes: _label)
+    init(initialValue) {
+        _label = SwiftUICore.State(initialValue: initialValue)
+    }
+    get {
+        _label.wrappedValue
+    }
+    nonmutating set {
+        _label.wrappedValue = newValue
+    }
+}
+------------------------------
+@__swiftmacro_6Sample11CounterViewV2$n33_79880137E01542A47A3CB88AF30E0B6FLL20_StateProjectedValuefMa_.swift
+------------------------------
+{
+    get {
+        __n.projectedValue
+    }
+}
+------------------------------
+@__swiftmacro_6Sample11CounterViewV011$s6Sample11bC76V1n33_79880137E01542A47A3CB88AF30E0B6FLL5StatefMp_20_initialStoredValue_fMu_09_79880137ghijklM1FLL013_StateInitialrS0fMa_.swift
+------------------------------
+{
+    get {
+        SwiftUICore.State._makeStorage({
+                0
+            })
+    }
+}
+------------------------------
+@__swiftmacro_6Sample11CounterViewV6$label30_PropertyWrapperProjectedValuefMa_.swift
+------------------------------
+{
+    get {
+        _label.projectedValue
+    }
+}
+------------------------------
+@__swiftmacro_6Sample0017Sampleswift_yEEFcfMX21_0_33_79880137E01542A47A3CB88AF30E0B6FLl7PreviewfMf_.swift
+------------------------------
+@available(iOS 17.0, macOS 14.0, tvOS 17.0, visionOS 1.0, watchOS 10.0, *)
+nonisolated struct $s6Sample0017Sampleswift_yEEFcfMX21_0_33_79880137E01542A47A3CB88AF30E0B6FLl7PreviewfMf_15PreviewRegistryfMu_: DeveloperToolsSupport.PreviewRegistry {
+    static var fileID: String {
+        "Sample/Sample.swift"
+    }
+    static var line: Int {
+        22
+    }
+    static var column: Int {
+        1
+    }
+
+    @MainActor static func makePreview() throws -> DeveloperToolsSupport.Preview {
+        DeveloperToolsSupport.Preview {
+            func __b_buildView(@SwiftUI.ViewBuilder body: () -> any SwiftUI.View) -> any SwiftUI.View {
+                body()
+            }
+            return __b_buildView {
+                CounterView()
+            }
+        }
+    }
+}
+------------------------------

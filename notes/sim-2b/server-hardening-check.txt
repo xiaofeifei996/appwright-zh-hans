@@ -1,0 +1,17 @@
+[12:03:51.750] handoff: server listening on 127.0.0.1:65055/app-b7.ipa
+[12:03:51.755] handoff: open livecontainer://install?url=http://127.0.0.1:65055/app-b7.ipa (canOpenURL=false)
+[12:03:51.758] handoff: open returned false
+[12:03:51.959] handoff: connection rejected: connection cap (4) reached
+[12:03:57.272] handoff: connection rejected: connection deadline exceeded
+[12:03:57.280] handoff: connection rejected: connection deadline exceeded
+[12:03:57.281] handoff: connection rejected: connection deadline exceeded
+[12:03:57.282] handoff: connection rejected: connection deadline exceeded
+[12:03:59.104] handoff: request #1 GET /app-b7.ipa -> 200 (102529B body)
+[12:03:59.110] handoff: response #1 sent: full IPA
+[12:03:59.111] handoff: stopping server (IPA served)
+[12:03:59.112] handoff: background task ended
+[12:03:59.112] handoff: server stopped
+
+host side: 5 partial-header nc connections (held 8 s), then curl x2
+curl 1: http=200 102529 B, bytes match in-app IPA
+curl 2 (after stop): connection refused

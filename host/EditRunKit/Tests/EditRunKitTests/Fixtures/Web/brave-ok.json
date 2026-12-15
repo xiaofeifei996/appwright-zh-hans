@@ -1,0 +1,140 @@
+{
+ "type": "search",
+ "query": {
+  "original": "tide api",
+  "show_strict_warning": false,
+  "is_navigational": false,
+  "country": "us"
+ },
+ "web": {
+  "type": "search",
+  "results": [
+   {
+    "title": "Tide <strong>API</strong> docs 1 &amp; examples",
+    "url": "https://api1.example.org/docs/tides",
+    "is_source_local": false,
+    "description": "<strong>Tide</strong> predictions for station 1 &amp; nearby ports, with <strong>high</strong> and low water times, heights in metres and a seven-day outlook. Data is updated every hour from the national harbour authority&#x27;s gauges, and charts can be exported as CSV for use in your own apps. Result number 1.",
+    "page_age": "2026-11-01T00:00:00",
+    "profile": {
+     "name": "Example",
+     "url": "https://api1.example.org"
+    },
+    "language": "en",
+    "family_friendly": true,
+    "meta_url": {
+     "scheme": "https",
+     "netloc": "api1.example.org",
+     "hostname": "api1.example.org",
+     "favicon": "https://imgs.example.org/f.png",
+     "path": "\u203a docs"
+    },
+    "thumbnail": {
+     "src": "https://imgs.example.org/t.jpg",
+     "original": "https://imgs.example.org/t.jpg",
+     "logo": false
+    }
+   },
+   {
+    "title": "Tide <strong>API</strong> docs 2 &amp; examples",
+    "url": "https://api2.example.org/docs/tides",
+    "is_source_local": false,
+    "description": "<strong>Tide</strong> predictions for station 2 &amp; nearby ports, with <strong>high</strong> and low water times, heights in metres and a seven-day outlook. Data is updated every hour from the national harbour authority&#x27;s gauges, and charts can be exported as CSV for use in your own apps. Result number 2.",
+    "page_age": "2026-11-02T00:00:00",
+    "profile": {
+     "name": "Example",
+     "url": "https://api2.example.org"
+    },
+    "language": "en",
+    "family_friendly": true,
+    "meta_url": {
+     "scheme": "https",
+     "netloc": "api2.example.org",
+     "hostname": "api2.example.org",
+     "favicon": "https://imgs.example.org/f.png",
+     "path": "\u203a docs"
+    },
+    "thumbnail": {
+     "src": "https://imgs.example.org/t.jpg",
+     "original": "https://imgs.example.org/t.jpg",
+     "logo": false
+    }
+   },
+   {
+    "title": "Tide <strong>API</strong> docs 3 &amp; examples",
+    "url": "https://api3.example.org/docs/tides",
+    "is_source_local": false,
+    "description": "<strong>Tide</strong> predictions for station 3 &amp; nearby ports, with <strong>high</strong> and low water times, heights in metres and a seven-day outlook. Data is updated every hour from the national harbour authority&#x27;s gauges, and charts can be exported as CSV for use in your own apps. Result number 3.",
+    "page_age": "2026-11-03T00:00:00",
+    "profile": {
+     "name": "Example",
+     "url": "https://api3.example.org"
+    },
+    "language": "en",
+    "family_friendly": true,
+    "meta_url": {
+     "scheme": "https",
+     "netloc": "api3.example.org",
+     "hostname": "api3.example.org",
+     "favicon": "https://imgs.example.org/f.png",
+     "path": "\u203a docs"
+    },
+    "thumbnail": {
+     "src": "https://imgs.example.org/t.jpg",
+     "original": "https://imgs.example.org/t.jpg",
+     "logo": false
+    }
+   },
+   {
+    "title": "Tide <strong>API</strong> docs 4 &amp; examples",
+    "url": "https://api4.example.org/docs/tides",
+    "is_source_local": false,
+    "description": "<strong>Tide</strong> predictions for station 4 &amp; nearby ports, with <strong>high</strong> and low water times, heights in metres and a seven-day outlook. Data is updated every hour from the national harbour authority&#x27;s gauges, and charts can be exported as CSV for use in your own apps. Result number 4.",
+    "page_age": "2026-11-04T00:00:00",
+    "profile": {
+     "name": "Example",
+     "url": "https://api4.example.org"
+    },
+    "language": "en",
+    "family_friendly": true,
+    "meta_url": {
+     "scheme": "https",
+     "netloc": "api4.example.org",
+     "hostname": "api4.example.org",
+     "favicon": "https://imgs.example.org/f.png",
+     "path": "\u203a docs"
+    },
+    "thumbnail": {
+     "src": "https://imgs.example.org/t.jpg",
+     "original": "https://imgs.example.org/t.jpg",
+     "logo": false
+    }
+   },
+   {
+    "title": "Tide <strong>API</strong> docs 5 &amp; examples",
+    "url": "https://api5.example.org/docs/tides",
+    "is_source_local": false,
+    "description": "<strong>Tide</strong> predictions for station 5 &amp; nearby ports, with <strong>high</strong> and low water times, heights in metres and a seven-day outlook. Data is updated every hour from the national harbour authority&#x27;s gauges, and charts can be exported as CSV for use in your own apps. Result number 5.",
+    "page_age": "2026-11-05T00:00:00",
+    "profile": {
+     "name": "Example",
+     "url": "https://api5.example.org"
+    },
+    "language": "en",
+    "family_friendly": true,
+    "meta_url": {
+     "scheme": "https",
+     "netloc": "api5.example.org",
+     "hostname": "api5.example.org",
+     "favicon": "https://imgs.example.org/f.png",
+     "path": "\u203a docs"
+    },
+    "thumbnail": {
+     "src": "https://imgs.example.org/t.jpg",
+     "original": "https://imgs.example.org/t.jpg",
+     "logo": false
+    }
+   }
+  ],
+  "family_friendly": true
+ }
+}

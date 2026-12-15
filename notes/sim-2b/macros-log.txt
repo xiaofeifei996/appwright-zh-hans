@@ -1,0 +1,18 @@
+
+=== frontend: -c -primary-file ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Bundle/Application/B009DD5D-F3D3-47DE-AA40-0774FB44983F/OnDeviceSwift.app/Samples/macros.swift -target arm64-apple-ios17.0-simulator -sdk ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Bundle/Application/B009DD5D-F3D3-47DE-AA40-0774FB44983F/OnDeviceSwift.app/SDK/iphonesimulator -resource-dir ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Bundle/Application/B009DD5D-F3D3-47DE-AA40-0774FB44983F/OnDeviceSwift.app/ResourceDir -module-name macros -Onone -swift-version 5 -module-cache-path ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Library/Caches/ModuleCache-sim -parse-as-library -in-process-plugin-server-path ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Bundle/Application/B009DD5D-F3D3-47DE-AA40-0774FB44983F/OnDeviceSwift.app/Frameworks/libSwiftInProcPluginServer.dylib -plugin-path ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Bundle/Application/B009DD5D-F3D3-47DE-AA40-0774FB44983F/OnDeviceSwift.app/Frameworks -o ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165423Z-macros-sim-warm/out.o
+=== frontend exit 0 in 918 ms, peak footprint 79 MB
+
+=== link: -arch arm64 -platform_version ios-simulator 17.0 27.2 -syslibroot ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Bundle/Application/B009DD5D-F3D3-47DE-AA40-0774FB44983F/OnDeviceSwift.app/SDK/iphonesimulator -L~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Bundle/Application/B009DD5D-F3D3-47DE-AA40-0774FB44983F/OnDeviceSwift.app/SDK/iphonesimulator/usr/lib/swift -rpath /usr/lib/swift ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165423Z-macros-sim-warm/out.o -lSystem ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Bundle/Application/B009DD5D-F3D3-47DE-AA40-0774FB44983F/OnDeviceSwift.app/ResourceDir/libclang_rt.iossim.a -fixup_chains -headerpad_max_install_names -adhoc_codesign -o ~/Library/Developer/CoreSimulator/Devices/A9C78ABB-ABBA-475C-86DB-27CF92315CF5/data/Containers/Data/Application/26F07C23-35F4-4D20-A783-EFE92E96556F/Documents/runs/2026-12-02T165423Z-macros-sim-warm/out
+=== link exit 0 in 170 ms, peak footprint 49 MB
+=== package: Macros.app bundleId=studio.blackpaw.guest.macros.b2 ipa=270264B in 3 ms
+[11:54:24.405] handoff: run tapped: bundleId=studio.blackpaw.guest.macros.b2 ipa=270264B
+[11:54:24.407] handoff: background task began
+[11:54:24.412] handoff: server listening on 127.0.0.1:62180/macros-b2.ipa
+[11:54:24.415] handoff: open livecontainer://install?url=http://127.0.0.1:62180/macros-b2.ipa (canOpenURL=false)
+[11:54:24.418] handoff: open returned false
+[11:54:25.128] handoff: request #1 GET /macros-b2.ipa -> 200 (270264B body)
+[11:54:25.132] handoff: response #1 sent: full IPA
+[11:54:25.200] handoff: request #2 GET /nope.ipa -> 404 (0B body)
+[11:54:25.202] handoff: response #2 sent (0B body)
+[11:54:28.174] handoff: app inactive
+[11:54:28.976] handoff: app background

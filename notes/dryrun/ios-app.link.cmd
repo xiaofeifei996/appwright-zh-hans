@@ -1,0 +1,1 @@
+$DEV/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -arch arm64 -platform_version ios 17.0 27.2 -syslibroot $ROOT/work/dist/slice/iphoneos -L$ROOT/work/dist/slice/iphoneos/usr/lib/swift -rpath /usr/lib/swift work/dry/slice-loop/ios-app/app.o -lSystem $DEV/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.ios.a -o work/dry/slice-loop/ios-app/app 

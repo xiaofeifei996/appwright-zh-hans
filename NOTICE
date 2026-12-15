@@ -1,0 +1,79 @@
+Appwright
+Copyright (C) 2026 Blackpaw Studio
+
+License
+-------
+Appwright embeds the LiveContainer runtime, which is licensed under the GNU Affero General
+Public License version 3 without an "or any later version" grant. The combined work, as built and
+distributed (including the app binary), is therefore licensed under AGPL-3.0-only; the full text
+is in LICENSE. Source files written by Blackpaw Studio (everything outside vendor/) are
+additionally available under AGPL-3.0-or-later.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+Affero General Public License for more details.
+
+Third-party components
+----------------------
+LiveContainer — AGPL-3.0
+  https://github.com/LiveContainer/LiveContainer (commit f7965ef83fe2)
+  Copyright the LiveContainer contributors.
+  vendor/LiveContainer/; modifications are listed in vendor/LiveContainer/PATCHES.md.
+  License: vendor/LiveContainer/LICENSES/LiveContainer-LICENSE
+
+zsign — MIT
+  https://github.com/zhlynn/zsign, as vendored by LiveContainer (vendor/LiveContainer/ZSign/).
+  Copyright (c) zhlynn.
+  License: vendor/LiveContainer/LICENSES/zsign-LICENSE
+
+litehook — MIT
+  https://github.com/opa334/litehook (LiveContainer fork, commit a7e9f599)
+  Copyright (c) 2022-2024 Lars Fröder.
+  License: vendor/LiveContainer/LICENSES/litehook-LICENSE
+
+OpenSSL — Apache-2.0
+  https://www.openssl.org, binary OpenSSL.xcframework 3.6.5000 from
+  https://github.com/krzyzanowskim/OpenSSL (fetched at build time, not committed).
+  Copyright (c) The OpenSSL Project Authors.
+  License: vendor/LiveContainer/LICENSES/OpenSSL-LICENSE.txt
+
+Runestone — MIT
+  https://github.com/simonbs/Runestone 0.5.2 (the code editor).
+  Copyright (c) 2021 Simon Støvring.
+  License: third-party-licenses/Runestone-LICENSE
+
+TreeSitterLanguages — MIT
+  https://github.com/simonbs/TreeSitterLanguages 0.1.10 (the Swift highlighting package).
+  Copyright (c) 2021 Simon Støvring.
+  License: third-party-licenses/TreeSitterLanguages-LICENSE
+
+tree-sitter — MIT
+  https://github.com/tree-sitter/tree-sitter 0.20.9 (the parsing library behind Runestone).
+  Copyright (c) 2018-2023 Max Brunsfeld.
+  License: third-party-licenses/tree-sitter-LICENSE
+
+SwiftSoup — MIT
+  https://github.com/scinfu/SwiftSoup 2.14.5 (the HTML parser behind read_page).
+  Copyright (c) 2009-2025 Jonathan Hedley, 2016-2025 Nabil Chatbi (Swift port).
+  License: third-party-licenses/SwiftSoup-LICENSE
+
+tree-sitter-swift — MIT
+  https://github.com/alex-pinkus/tree-sitter-swift (the Swift grammar inside TreeSitterLanguages).
+  Copyright (c) 2021 alex-pinkus.
+  License: third-party-licenses/tree-sitter-swift-LICENSE
+
+The on-device compiler (ToolchainKit: swift-frontend and lld, built from work/src with the patches in patches/)
+Swift compiler and swift-syntax — Apache-2.0
+  https://github.com/swiftlang/swift, https://github.com/swiftlang/swift-syntax
+  Copyright (c) Apple Inc. and the Swift project authors.
+  Licenses: third-party-licenses/Swift-LICENSE.txt, third-party-licenses/swift-syntax-LICENSE.txt
+LLVM and lld — Apache-2.0 with LLVM Exceptions
+  https://github.com/llvm/llvm-project (the Swift project's fork)
+  Copyright (c) LLVM Project contributors.
+  License: third-party-licenses/LLVM-LICENSE.txt
+cmark-gfm — BSD-2-Clause (and MIT parts, see the file)
+  https://github.com/swiftlang/swift-cmark
+  Copyright (c) 2014 John MacFarlane.
+  License: third-party-licenses/cmark-gfm-LICENSE
+
+The license texts above are bundled in the app (Settings → Acknowledgements).

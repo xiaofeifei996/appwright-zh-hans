@@ -1,0 +1,23 @@
+{
+  "metadata": {"title": "Chips", "role": "article", "roleHeading": "Pattern"},
+  "abstract": [{"type": "text", "text": "Small tags that sort things."}],
+  "primaryContentSections": [{"kind": "content", "content": [
+    {"type": "heading", "level": 2, "anchor": "best", "text": "Best practices"},
+    {"type": "paragraph", "inlineContent": [
+      {"type": "text", "text": "Prefer "},
+      {"type": "reference", "identifier": "doc://com.example.HIG/design/Human-Interface-Guidelines/badges", "isActive": true, "overridingTitle": "badges"},
+      {"type": "text", "text": " for counts."}]},
+    {"type": "aside", "style": "note", "name": "Note", "content": [{"type": "paragraph", "inlineContent": [{"type": "text", "text": "Keep labels short."}]}]},
+    {"type": "heading", "level": 3, "anchor": "sizes", "text": "Sizes"},
+    {"type": "table", "header": "row", "rows": [
+      [[{"type": "paragraph", "inlineContent": [{"type": "text", "text": "Size"}]}], [{"type": "paragraph", "inlineContent": [{"type": "text", "text": "Use"}]}]],
+      [[{"type": "paragraph", "inlineContent": [{"type": "text", "text": "Small"}]}], [{"type": "paragraph", "inlineContent": [{"type": "text", "text": "Dense lists"}]}]]]},
+    {"type": "orderedList", "items": [
+      {"content": [{"type": "paragraph", "inlineContent": [{"type": "text", "text": "Pick a size."}]}]},
+      {"content": [{"type": "paragraph", "inlineContent": [{"type": "text", "text": "Pick a color."}]}]}]},
+    {"type": "row", "numberOfColumns": 1, "columns": [{"size": 1, "content": [{"type": "paragraph", "inlineContent": [{"type": "image", "identifier": "chips.png"}]}]}]}
+  ]}],
+  "references": {
+    "doc://com.example.HIG/design/Human-Interface-Guidelines/badges": {"type": "topic", "title": "Badges", "url": "/design/human-interface-guidelines/badges"}
+  }
+}

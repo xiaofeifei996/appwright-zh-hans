@@ -1,0 +1,13 @@
+[
+  {"slug": "overview", "title": "Overview", "oneLine": "Start here: structure, system components, one accent, empty/loading/error states"},
+  {"slug": "layout-spacing", "title": "Layout & spacing", "oneLine": "Margins, stack spacing, safe areas, grids, hit targets, layouts that survive large text"},
+  {"slug": "typography", "title": "Typography", "oneLine": "Text styles, Dynamic Type, weights, monospaced digits, title display modes"},
+  {"slug": "color-dark-mode", "title": "Colour & dark mode", "oneLine": "Semantic colours, one tint, materials, Liquid Glass do's and don'ts, contrast"},
+  {"slug": "navigation", "title": "Navigation", "oneLine": "NavigationStack, TabView, toolbars, sheets with detents, search, confirmations"},
+  {"slug": "lists-forms", "title": "Lists & forms", "oneLine": "List styles, row anatomy, swipe actions, Form sections, native inputs"},
+  {"slug": "controls", "title": "Controls", "oneLine": "Picking the right control, button hierarchy and styles, pickers, menus, sliders"},
+  {"slug": "sf-symbols", "title": "SF Symbols", "oneLine": "Choosing symbols, sizing with fonts, rendering modes, variants, symbol effects"},
+  {"slug": "feedback-empty-states", "title": "Feedback & empty states", "oneLine": "ContentUnavailableView, loading and error states, haptics, alerts, copy tone"},
+  {"slug": "accessibility", "title": "Accessibility", "oneLine": "VoiceOver labels, grouping, traits, Dynamic Type, system settings, checklist"},
+  {"slug": "motion", "title": "Motion", "oneLine": "Springs, transitions, content transitions, zoom navigation, Reduce Motion"}
+]

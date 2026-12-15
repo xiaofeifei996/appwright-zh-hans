@@ -1,0 +1,711 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-haiku-5-5","id":"msg_011ChfnvFaGRwg7U3zdH1pzD","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":116,"cache_creation_input_tokens":1159,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":1159,"ephemeral_1h_input_tokens":0},"output_tokens":7,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}    }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}     }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"I'm we"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ighing whether to read the exist"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ing files first, but since"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" I"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"'ll"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" be over"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"writing both an"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"yway, I can"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" just write them without"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" checking. I"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"'m s"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ketching out a"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" tip calculator with"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" a bill amount field, a"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" tip percentage picker,"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" a people"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" st"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"epper, a round-up to"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ggle, and results for tip"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", total, and per-person am"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ounts, and I'm star"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ting to cons"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ider how"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" to model its"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" state."}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Still writing the cal"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"culator code..."}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Still"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" writing the calculator code..."}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Still writing the calculator"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" code..."}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Still writing the calculator"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" code..."}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Still writing the calculator"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" code"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"..."}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Still writing the calculator"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"'s"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" tip section..."}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Still writing the calculator"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" code..."}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Still writing the calculator"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" code..."}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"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"}       }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0      }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"tool_use","id":"toolu_01MKW9eMPwyK5uRuMYUJQrxW","name":"write_file","input":{},"caller":{"type":"direct"}}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":""}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"{\"name\": \"App."}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"swift"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"\", \"contents\": \"import"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":" SwiftUI\\n\\n@"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"main\\nstruct TipCal"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"culatorApp: App {"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"\\n    var body: some Sc"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"ene {\\n        WindowG"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"roup {\\n            Content"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"View()\\n        }\\n    }"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"\\n}\\n"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"\"}"}            }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1       }
+
+event: content_block_start
+data: {"type":"content_block_start","index":2,"content_block":{"type":"tool_use","id":"toolu_01C9Cz2ak9YjziJR3g6Cgh35","name":"write_file","input":{},"caller":{"type":"direct"}}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":""}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"{\"name\": \"Cont"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"entView.swift"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\", \"contents\": \"import SwiftU"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"I\\n\\nstruct ContentView"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":": View {\\n    @State private"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" var billText = \\\"\\\"\\n    "}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"@State private var tipPerc"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ent: Double = 18"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n    @State private var people = "}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"1\\n    @State private var ro"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"undUp = false\\n    @"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"FocusState private var billF"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ocused: Bool\\n\\n    "}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"private let presets: [Double"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"] = [10, 15,"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" 18, 20, 25"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"]\\n\\n    private var currency"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Code: String {\\n        "}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Locale.current.currency?"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":".identifier ?? \\\""}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"USD\\\"\\n    }\\n\\n    "}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"private"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" var bill: Double {"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n        let normalized = billText"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":".replacingOccurr"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ences(of: \\\",\\\", with"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":": \\\".\\\")\\n        return max"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"(Double(normalized)"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" ?? 0, 0"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":")\\n    }\\n\\n    private"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" var total: Double {\\n        "}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"// Work"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" in cents to avoid flo"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ating-point dr"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ift ("}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"e.g. 22.000"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"000004"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":")."}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n        var value"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" = bill + bill * t"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ipPercent / 100"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n        value = (value * 100"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":").rounded() / 100"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n        if roundUp {"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n            value = value.roun"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ded(.up)\\n        }"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n        return value\\n    }"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n\\n    private var tip: Double"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" {\\n        total - bill"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n    }\\n\\n    private var perP"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"erson: Double {\\n        "}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"total / Double(people)"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n    }\\n\\n    private func money("}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"_ value: Double) -"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"> String {\\n        value.form"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"atted(.currency(code"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":": currencyCode))"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n    }\\n\\n    var body: some"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" View {\\n        Navigation"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Stack {\\n            Form {"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                Section(\\\"Bill"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\\") {\\n                    H"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Stack {\\n                        Image"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"(systemName: \\\"doll"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"arsign.circle\\\")"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                            .foregroundSt"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"yle(.secondary)"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                        TextField(\\\"0"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":".00\\\", text: $billText"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":")\\n                            .keybo"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ardType(.decimalP"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ad)\\n                            .focused"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"($billFocused)\\n                "}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"            .multilineTextA"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"lignment(.trailing"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":")\\n                    }\\n                }"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n\\n                Section(\\\"Tip"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\\") {\\n                    Picker"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"(\\\"Pre"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"set\\\", selection: $tip"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Percent) {\\n                        "}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ForEach(presets,"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" id: \\\\.self) { pre"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"set in\\n                            Text(\\\""}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\\\(Int(preset))"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"%\\\").tag(preset)"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                        }\\n                    }"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                    .pickerSt"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"yle(.segmented)"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n\\n                    HStack {"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                        Sl"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ider(value: $tipP"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ercent, in: 0..."}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"50, step: 1)"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                        Text(\\\"\\\\("}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Int(tipPercent))"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"%\\\")\\n                            .monosp"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"acedDigit()\\n                "}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"            .frame(width: "}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"48, alignment: .tr"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ailing)\\n                    }"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                }\\n\\n                Section(\\\""}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Split\\\") {\\n                    St"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"epper(\\\"People:"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" \\\\(people)\\\", value: $"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"people, in: 1...20"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":")\\n                    Toggle"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"(\\\"Round total"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" up\\\", isOn: $ro"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"undUp)\\n                }"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n\\n                Section(\\\"Summ"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ary\\\") {\\n                    res"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ultRow(title"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":": \\\"Tip\\\", value:"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" money(tip), symbol"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":": \\\"perc"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ent\\\")\\n                    resultR"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ow(title: \\\"Total\\\","}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" value: money(total), symb"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ol: \\\"s"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"um\\\")"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                    if people > 1"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" {\\n                        resultR"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ow(title"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":": \\\"Per person\\\", value:"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" money(perPerson), sym"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"bol: \\\"person.2."}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"fill\\\")\\n                    }"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                }\\n                .font(."}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"body)"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n            }\\n            .navig"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ationTitle(\\\"Tip"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" Calculator\\\")\\n            ."}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"toolbar {\\n                "}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ToolbarItemGro"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"up(placement: .key"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"board) {\\n                    "}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Spacer()\\n                    "}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Button(\\\"Done\\\") {\\n                "}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"        billFocused = false"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                    }\\n                }\\n            "}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"}\\n        }\\n    }"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n\\n    private func resultRow("}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"title: String, value: String,"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" symbol: String) ->"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" some View {\\n        HStack"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" {\\n            Label(title,"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" systemImage: symbol"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":")\\n            Spacer()"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n            Text(value)"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n                .font(.body"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":".weight(.semibold"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"))\\n                .monospaced"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Digit()\\n                .cont"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"entTransition(.numeric"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Text())\\n        }\\n    }"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n}"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\n\\n#Preview {\\n    "}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ContentView()\\n}\\n"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\"}"} }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":2   }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"tool_use","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":116,"cache_creation_input_tokens":1159,"cache_read_input_tokens":0,"output_tokens":3575,"output_tokens_details":{"thinking_tokens":2216},"iterations":[{"input_tokens":116,"output_tokens":3575,"cache_read_input_tokens":0,"cache_creation_input_tokens":1159,"cache_creation":{"ephemeral_5m_input_tokens":1159,"ephemeral_1h_input_tokens":0},"type":"message","model":null}]}        }
+
+event: message_stop
+data: {"type":"message_stop" }
+

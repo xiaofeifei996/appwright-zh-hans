@@ -1,0 +1,5 @@
+{"target":"sim","sample":"macros","cache":"cold",
+ "frontend_ms":36228,"link_ms":168,
+ "frontend_maxrss_bytes":1462059008,"frontend_peak_footprint_bytes":870516008,
+ "link_maxrss_bytes":245432320,"link_peak_footprint_bytes":231490160,
+ "module_cache_kb":167192}

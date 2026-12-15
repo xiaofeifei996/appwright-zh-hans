@@ -1,0 +1,25 @@
+${toolchain_note}Automated by `scripts/sdk-index/run_update.sh`. This only adds indexes (paths, offsets and hashes, no Apple content) and moves the SDK pin; a person reviews and merges it.
+
+$rc_banner$verification
+
+## Release
+
+| | |
+|---|---|
+| Xcode | $xcode_version ($xcode_build) |
+| iOS SDK | $sdk_version |
+| .xip | $url ($xip_size bytes) |
+
+## Indexes
+
+| File | Files | Dirs | Chunks | Download | Installed |
+|---|---|---|---|---|---|
+$index_rows
+
+$pin_note
+
+## Against the previous index
+
+$report
+
+$log_section

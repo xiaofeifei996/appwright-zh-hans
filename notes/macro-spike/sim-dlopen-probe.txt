@@ -1,0 +1,18 @@
+ok   libSwiftInProcPluginServer.dylib (20.2 ms)
+     swift_inproc_plugins_handle_message = 0x104e28a50
+ok   libAppIntentsMacros.dylib (183.2 ms)
+ok   libBaseBoardMacros.dylib (2.3 ms)
+ok   libFinanceMacros.dylib (1.6 ms)
+ok   libFoundationMacros.dylib (1.7 ms)
+ok   libFoundationModelsMacros.dylib (2.9 ms)
+ok   libMMIOMacros.dylib (2.4 ms)
+ok   libObservationMacros.dylib (1.4 ms)
+ok   libPreviewsMacros.dylib (2.1 ms)
+ok   libStateReportingMacros.dylib (1.4 ms)
+ok   libSwiftDataMacros.dylib (2.1 ms)
+ok   libSwiftMacros.dylib (1.7 ms)
+ok   libSwiftSyntaxMacros.dylib (0.2 ms)
+ok   libSwiftUIMacros.dylib (2.4 ms)
+ok   libTipKitMacros.dylib (1.9 ms)
+runtime: /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.QBb8Y0/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/usr/lib/swift/libswiftCore.dylib
+images=162 swiftCore=1 failures=0

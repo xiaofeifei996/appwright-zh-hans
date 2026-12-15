@@ -1,0 +1,1 @@
+{"v":1,"seq":1,"op":"add","id":"standup","body":"Standup in 5 minutes","trigger":{"calendar":{"weekday":2,"hour":9,"minute":25},"repeats":true},"unsupported":[]}

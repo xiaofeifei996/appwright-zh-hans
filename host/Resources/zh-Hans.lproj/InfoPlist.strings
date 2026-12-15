@@ -1,0 +1,17 @@
+/* Appwright 中文权限文案 */
+
+"CFBundleDisplayName" = "Appwright";
+"NSBluetoothAlwaysUsageDescription" = "你在 Appwright 构建的应用在需要时可使用蓝牙与附近设备通信。";
+"NSCalendarsFullAccessUsageDescription" = "你在 Appwright 构建的应用在需要时可读取和修改你的日历事件。";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "你在 Appwright 构建的应用在需要时可向你的日历添加事件。";
+"NSCameraUsageDescription" = "你在 Appwright 构建的应用在需要时可使用相机。";
+"NSContactsUsageDescription" = "你在 Appwright 构建的应用在需要时可读取你的联系人。";
+"NSFaceIDUsageDescription" = "你在 Appwright 构建的应用在需要时可用面容 ID 确认是你本人。";
+"NSLocalNetworkUsageDescription" = "连接你网络中的模型服务器。你允许后，在 Appwright 构建的应用也可连接本地网络中的设备。";
+"NSLocationWhenInUseUsageDescription" = "你在 Appwright 构建的应用在打开期间、并在需要时可使用你的位置。";
+"NSMicrophoneUsageDescription" = "你在 Appwright 构建的应用在需要时可使用麦克风。";
+"NSMotionUsageDescription" = "你在 Appwright 构建的应用在需要时可使用设备的运动数据。";
+"NSPhotoLibraryAddUsageDescription" = "你在 Appwright 构建的应用在需要时可添加到你的照片图库。";
+"NSPhotoLibraryUsageDescription" = "你在 Appwright 构建的应用在需要时可使用你的照片图库。";
+"NSRemindersFullAccessUsageDescription" = "你在 Appwright 构建的应用在需要时可读取和修改你的提醒事项。";
+"NSSpeechRecognitionUsageDescription" = "你在 Appwright 构建的应用在需要时可使用语音识别。";

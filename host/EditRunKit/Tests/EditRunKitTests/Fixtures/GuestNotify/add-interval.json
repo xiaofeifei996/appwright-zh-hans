@@ -1,0 +1,1 @@
+{"v":1,"seq":1,"op":"add","id":"water","title":"Drink water","subtitle":"Hydrate","body":"Time for a glass.","sound":"default","badge":1,"trigger":{"interval":5,"repeats":false},"unsupported":[]}

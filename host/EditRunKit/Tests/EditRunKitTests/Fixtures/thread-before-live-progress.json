@@ -1,0 +1,7 @@
+{"schema":1,"model":"claude-opus-5-5","messages":[],"baselineHashes":null,"contextTokens":10,"nextSnapshot":1,
+ "requests":[{"index":0,"prompt":"p","firstMessageIndex":0,"outcome":"succeeded","usage":{"input":1,"output":2,"cacheRead":3,"cacheWrite":4},
+  "costUSD":0.5,"filesChanged":["A.swift"],"startedAt":1000,"wallTimeSeconds":2.5,
+  "log":[{"id":0,"kind":{"fileWritten":{"name":"A.swift","bytes":120}}},
+         {"id":1,"kind":{"assetWritten":{"name":"data.json","bytes":42}}},
+         {"id":2,"kind":{"build":{"succeeded":false,"errorCount":2}}},
+         {"id":3,"kind":{"build":{"succeeded":true,"errorCount":0}}}]}]}

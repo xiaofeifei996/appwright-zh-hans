@@ -1,0 +1,99 @@
+# Copy to blackpaw-studio/appwright-sdk-index as .github/workflows/sdk-index.yml (see docs/sdk-index-runner.md).
+# Weekly: detect a new Xcode release (final or release candidate; never a beta), build its SDK and Testing indexes, open a PR on the public repo.
+# The only secret is the org secret OP_SERVICE_ACCOUNT_TOKEN (dedicated vault), given to the one step that runs op.
+name: SDK index
+
+on:
+  schedule: # real runs only when the repo variable SDK_INDEX_LIVE is 'true'; otherwise dry runs
+    - cron: '17 9 * * 1' # Mondays 09:17 UTC
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Force this Xcode version (empty = detect)
+        type: string
+        default: ''
+      include_rc:
+        description: Let a release candidate count (scheduled runs always do)
+        type: boolean
+        default: true
+      dry_run:
+        description: Print the PR instead of opening it
+        type: boolean
+        default: true
+
+permissions: {}
+
+concurrency:
+  group: sdk-index
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: blackpaw-macos-tahoe-xcode-27-2 # Ghast: a fresh, ephemeral Tart macOS VM per job
+    timeout-minutes: 120
+    permissions:
+      contents: read # the frontend-kit step downloads a release asset from this (private) repo
+      issues: write # notify.sh files a failure issue here; the token reaches only that script
+    steps:
+      - name: Check out the public repo
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          repository: blackpaw-studio/appwright
+          ref: main
+          fetch-depth: 0 # open_pr cuts its branch from origin/main and verifies in a worktree
+          persist-credentials: false
+
+      - name: Set up Ruby
+        run: scripts/sdk-index/setup-ruby.sh
+
+      - name: Preflight the runner image
+        run: scripts/sdk-index/preflight.sh
+
+      - name: Install the pinned 1Password CLI
+        run: scripts/sdk-index/install-op.sh
+
+      - name: Pin blackpaw-fastlane and install its gems
+        env:
+          OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
+        run: scripts/sdk-index/fastlane_fetch.sh
+
+      # Verify compiles the samples with the app's own swift-frontend (see docs/sdk-index-runner.md). The step never
+      # fails: a missing asset or a hash mismatch exports FRONTEND_KIT_ERROR, and the PR is then a draft.
+      - name: Fetch the app's compiler (frontend kit)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KIT_REPO: ${{ github.repository }}
+        run: scripts/sdk-index/fetch_frontend_kit.sh "$RUNNER_TEMP/frontend-kit"
+
+      - name: Update the SDK index
+        env:
+          OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
+          NOTIFY_GH_TOKEN: ${{ github.token }}
+          NOTIFY_REPO: ${{ github.repository }}
+          IN_VERSION: ${{ inputs.version }}
+          # dispatch follows its input (default true); a scheduled run has no inputs and always counts RCs
+          IN_INCLUDE_RC: ${{ github.event_name != 'workflow_dispatch' || inputs.include_rc }}
+          # dispatch follows its input; a scheduled run is real only once SDK_INDEX_LIVE is 'true'
+          IN_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || github.event_name != 'workflow_dispatch' && vars.SDK_INDEX_LIVE != 'true' }}
+        run: |
+          args=()
+          [ -z "$IN_VERSION" ] || args+=(--version "$IN_VERSION")
+          [ "$IN_INCLUDE_RC" != true ] || args+=(--include-rc)
+          if [ "$IN_DRY_RUN" = true ]; then args+=(--dry-run); fi
+          scripts/sdk-index/run_update.sh ${args[@]+"${args[@]}"}
+
+      # run_update.sh reports its own failures and signals; this covers the runner killing the whole script
+      - name: Report a killed run
+        if: failure() || cancelled()
+        env:
+          NOTIFY_GH_TOKEN: ${{ github.token }}
+          NOTIFY_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          # run_update.sh leaves this marker once it has notified; $RUNNER_TEMP is per job, so it is only ever this run's
+          [ ! -e "$RUNNER_TEMP/sdk-index-notified" ] || exit 0
+          scripts/sdk-index/notify.sh "the job failed, timed out or was cancelled; run $RUN_URL"
+
+      - name: Remove the deploy key
+        if: always()
+        run: scripts/sdk-index/fastlane_fetch.sh cleanup

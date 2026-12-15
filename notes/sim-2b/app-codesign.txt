@@ -1,0 +1,9 @@
+Executable=<repo>/work/dist/sim-guests/app/unzipped/Payload/App.app/App
+Identifier=out
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20400 size=904 flags=0x20002(adhoc,linker-signed) hashes=25+0 location=embedded
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none

@@ -1,0 +1,3 @@
+self-hosted-runner:
+  labels:
+    - blackpaw-macos-tahoe-xcode-27-2 # Ghast ephemeral runner label

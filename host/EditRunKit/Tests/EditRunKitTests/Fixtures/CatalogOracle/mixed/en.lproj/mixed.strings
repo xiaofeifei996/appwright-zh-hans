@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>manual.new</key>
+	<string>Typed by hand</string>
+	<key>percent</key>
+	<string>100%% done</string>
+	<key>review.key</key>
+	<string>Needs a look</string>
+	<key>stale.key</key>
+	<string>Old text</string>
+</dict>
+</plist>
