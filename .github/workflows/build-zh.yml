@@ -101,6 +101,8 @@ jobs:
           git -C work/src/llvm-project apply "$PWD/patches/llvm-0001-lld-macho-remove-platform-killswitch.patch"
           df -h /
 
+      - name: Ensure script permissions
+        run: chmod +x scripts/*.sh scripts/*/*.sh
       - name: Build host tools
         env:
           JOBS_N: "3"
