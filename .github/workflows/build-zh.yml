@@ -18,7 +18,7 @@ concurrency:
 jobs:
   build:
     name: Build unsigned zh-Hans IPA
-    runs-on: macos-14
+    runs-on: xcode-27
     timeout-minutes: 360
 
     steps:
@@ -46,12 +46,11 @@ jobs:
       - name: Reclaim disk space
         run: |
           set -euo pipefail
-          keep=$(sudo xcode-select -p | sed 's|/Contents/Developer||')
-          for app in /Applications/Xcode*.app; do
-            [ "$app" = "$keep" ] || sudo rm -rf "$app"
-          done
-          sudo rm -rf "$HOME/Library/Developer/CoreSimulator" || true
-          sudo rm -rf /Library/Developer/CoreSimulator/Profiles/Runtimes/* || true
+          sudo rm -rf /Applications/Xcode_27.0*.app /Applications/Xcode_26*.app || true
+          sudo rm -rf /Library/Developer/CoreSimulator/Profiles/Runtimes || true
+          rm -rf "$HOME/Library/Developer/CoreSimulator" || true
+          rm -rf "$HOME/Library/Developer/Xcode/DerivedData" || true
+          brew cleanup -s || true
           df -h /
 
       - name: Install build tools
